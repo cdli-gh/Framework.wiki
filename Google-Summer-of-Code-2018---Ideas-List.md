@@ -13,9 +13,6 @@ The CDLI data comprises catalogue and text data that can be downloaded from our 
 
 
 ## Potential project ideas
-Candidates can submit their own ideas
-
-
 ### API for data retrieval on CDLI
 
 
