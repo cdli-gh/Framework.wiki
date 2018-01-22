@@ -1,6 +1,3 @@
-# Google Summer of Code 2018 - Ideas List
-
-
 ## About the Cuneiform Digital Library Initiative
 
 
