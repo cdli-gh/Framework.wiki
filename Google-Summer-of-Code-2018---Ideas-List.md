@@ -1,3 +1,5 @@
+On this page you will find project ideas for applications to the Google Summer of Code 2018. Applicants are however welcome to propose their own ideas.
+
 ## About the Cuneiform Digital Library Initiative
 The mission of the Cuneiform Digital Library Initiative (CDLI) is to collect, preserve and make available images, text and metadata of all artifacts inscribed with cuneiform and related ancient Near Eastern scripts. It is the sole project with this mission and we estimate that our 331,000 catalogue entries cover some two-thirds of all sources in collections around the world. Our data are available publicly at https://cdli.ucla.edu and our audiences comprise primarily scholars and students, but with growing numbers of informal learners.
 
