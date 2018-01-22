@@ -1,1 +1,1 @@
-Welcome to the Framework wiki!
+[Google Summer of Code - Projects ideas list](https://github.com/cdli-gh/Framework/wiki/Google-Summer-of-Code-Ideas-List-page)
