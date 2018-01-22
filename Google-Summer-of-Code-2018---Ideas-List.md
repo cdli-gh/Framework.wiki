@@ -19,9 +19,6 @@ The CDLI data comprises catalogue and text data that can be downloaded from our 
 ### CDLI corpora on CLTK/NLTK
 
 
-### Sumerian processing on CLTK/NLTK
-
-
 ### Computer vision challenge for the cuneiform script
 
 
