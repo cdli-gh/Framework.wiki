@@ -8,22 +8,16 @@ Our data
 Candidates can submit their own ideas
 
 
-### API for data retrival
+### API for data retrieval on CDLI
 
 
-### Corpora on CLTK/NLTK
+### CDLI corpora on CLTK/NLTK
 
 
-### Maybe under CLTK
+### Sumerian processing on CLTK/NLTK
 
 
-### Mayne in collaboration
-
-
-### We can mentor for CLTK
-
-
-### OCR of Cuneiform
+### Computer vision challenge for the cuneiform script
 
 
 ### Multiple layer annotations querying
@@ -32,13 +26,14 @@ Candidates can submit their own ideas
 ### Annotation viz from RDF  -> dot - > GraphViz
 
 
-### PyOracc work
+### PyOracc development
+PyOracc is a tool developed by the 
 
 
 ### Implementing design parts
 
 
-### Help in the annotation pipeline
+### Stemmer challenge for the Sumerian Language
 
 
 ### Assisting the Frankfurt team (ask for projects)
