@@ -3,7 +3,7 @@ The mission of the Cuneiform Digital Library Initiative (CDLI) is to collect, pr
 
 The CDLI, through its long history, is now part of the Assyriological discipline fabric itself. According to Google Analytics, the CDLI website is visited on average by 3,000 monthly users through 10,000 sessions and 100,000 pageviews. 78% of these users are recurring visitors. The CDLI collection and its related tools are used in varied ways, but a majority of users is seeking information about a specific text or group of texts; the CDLI informs them about where the physical document is currently located, when and where is was originally created and deposited in ancient times, what is inscribed on the artifact and where it has been published. Search results display artifact images and associated annotation when available.
 
-The CDLI currently has two research projects on the way, the [CDLI Framework Update](https://cdli.ucla.edu/?q=news/cdli-core-update and the [Machine Translation and Automated Analysis of Cuneiform Languages](https://cdli-gh.github.io/mtaac/)
+The CDLI currently has two research projects on the way, the [CDLI Framework Update](https://cdli.ucla.edu/?q=news/cdli-core-update) and the [Machine Translation and Automated Analysis of Cuneiform Languages](https://cdli-gh.github.io/mtaac/)
 
 To follow our research, see [an overview](https://cdli-gh.github.io/research_introduction.html) of the tools we use to track our work.
 
