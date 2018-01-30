@@ -13,29 +13,54 @@ The CDLI data comprises catalogue and text data that can be downloaded from our 
 
 
 ## Potential project ideas
-### API for data retrieval on CDLI
+### API for data retrieval on CDLI (easy)
+Description
+Expected outcomes
+Skills required/preferred 
+Possible mentors
+
+### CDLI corpora on CLTK/NLTK (easy)
+Description
+Expected outcomes
+Skills required/preferred 
+Possible mentors
+
+### Computer vision challenge for the cuneiform script (medium)
+Description
+Expected outcomes
+Skills required/preferred 
+Possible mentors
+
+### Multiple layer annotations querying (hard)
+Description
+Expected outcomes
+Skills required/preferred 
+Possible mentors
+
+### Annotation viz from RDF  -> dot - > GraphViz (hard)
+Description
+Expected outcomes
+Skills required/preferred 
+Possible mentors
+
+### PyOracc development (medium)
+Description
+Expected outcomes
+Skills required/preferred 
+Possible mentors
 
 
-### CDLI corpora on CLTK/NLTK
+### Functionalities enhancement (easy)
+Design implementation
+Description
+Expected outcomes
+Skills required/preferred 
+Possible mentors
+
+### Stemmer challenge for the Sumerian Language (medium)
+Description
+Expected outcomes
+Skills required/preferred 
+Possible mentors
 
 
-### Computer vision challenge for the cuneiform script
-
-
-### Multiple layer annotations querying
-
-
-### Annotation viz from RDF  -> dot - > GraphViz
-
-
-### PyOracc development
-PyOracc is a tool developed by the 
-
-
-### Implementing design parts
-
-
-### Stemmer challenge for the Sumerian Language
-
-
-### Assisting the Frankfurt team (ask for projects)
