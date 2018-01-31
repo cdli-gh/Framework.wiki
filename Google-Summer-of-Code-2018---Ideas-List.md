@@ -1,7 +1,7 @@
 On this page you will find project ideas for applications to the Google Summer of Code 2018. Applicants are however welcome to propose their own ideas.
 
 ## About the Cuneiform Digital Library Initiative
-The mission of the Cuneiform Digital Library Initiative (CDLI) is to collect, preserve and make available images, text and metadata of all artifacts inscribed with cuneiform and related ancient Near Eastern scripts. It is the sole project with this mission and we estimate that our 331,000 catalogue entries cover some two-thirds of all sources in collections around the world. Our data are available publicly at https://cdli.ucla.edu and our audiences comprise primarily scholars and students, but with growing numbers of informal learners.
+The mission of the Cuneiform Digital Library Initiative (CDLI) is to collect, preserve and make available images, text and metadata of all artifacts inscribed with cuneiform and related ancient Near Eastern scripts. It is the sole project with this mission and we estimate that our 334,000 catalogue entries cover some two-thirds of all sources in collections around the world. Our data are available publicly at https://cdli.ucla.edu and our audiences comprise primarily scholars and students, but with growing numbers of informal learners.
 
 The CDLI, through its long history, is now part of the Assyriological discipline fabric itself. According to Google Analytics, the CDLI website is visited on average by 3,000 monthly users through 10,000 sessions and 100,000 pageviews. 78% of these users are recurring visitors. The CDLI collection and its related tools are used in varied ways, but a majority of users is seeking information about a specific text or group of texts; the CDLI informs them about where the physical document is currently located, when and where is was originally created and deposited in ancient times, what is inscribed on the artifact and where it has been published. Search results display artifact images and associated annotation when available.
 
@@ -9,7 +9,7 @@ The CDLI currently has two research projects on the way, the [CDLI Framework Upd
 
 To follow our research, see [an overview](https://cdli-gh.github.io/research_introduction.html) of the tools we use to track our work.
 
-The CDLI data comprises catalogue (340 000 entries) and text data that can be downloaded from our [Github data repository](https://github.com/cdli-gh/data), images which can be harvested or obtained on demand (including higher resolution images, for research purposes only) and textual annotations which are currently being prepared by the [MTAAC research team](https://cdli-gh.github.io/mtaac/about/).
+The CDLI data comprises catalogue and text data that can be downloaded from our [Github data repository](https://github.com/cdli-gh/data), images which can be harvested or obtained on demand (including higher resolution images, for research purposes only) and textual annotations which are currently being prepared by the [MTAAC research team](https://cdli-gh.github.io/mtaac/about/).
 
 
 ## Potential project ideas
