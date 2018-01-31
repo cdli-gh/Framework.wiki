@@ -64,3 +64,6 @@ Skills required/preferred
 Possible mentors
 
 
+### Your own project (easy-medium-hard)
+We are interested in expanding our capacity in processing, analyzing and distributing (including accessibility and visualization) of our catalog and textual derived data. If you have an idea of which the deliverable could be reused either to reproduce your research or employed for further developpements in the disciplines of Assyriology, Computational Linguistics and Computer Science, reach out to us and we can work on preparing a project suitable for GSoC.
+
