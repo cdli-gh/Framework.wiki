@@ -15,7 +15,7 @@ The CDLI data comprises catalogue (340 000 entries) and text data that can be do
 ## Potential project ideas
 
  * [API for data retrieval](#api-for-data-retrieval-on-cdli-easy)
- * [Integrating CDLI corpora to CLTK/NLTK](#)
+ * [Integrating CDLI corpora to CLTK/NLTK](#integrating-cdli-corpora-to-cltknltk-easy)
  * [Computer vision challenge for the cuneiform script](#)
  * [Multiple layer annotations querying](#)
  * [Textual annotations visualization](#)
