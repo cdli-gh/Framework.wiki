@@ -49,18 +49,18 @@ One of the challenges here is to deal with the fact that the cuneiform corpus is
 
 This work can be done for a specific language (Sumerian or Akkadian) or all languages, or for a specific corpus, as long as developpement is thought with the expansion to the whole corpus of cuneiform texts in mind. 
 
-Getting started: 
+Getting started:  
 - [NLTK](http://www.nltk.org/) 
 - [CLTK](https://github.com/cltk/cltk)
 - [How to add a corpus to the CLTK](https://github.com/cltk/cltk/wiki/How-to-add-a-corpus-to-the-CLTK)
 - [CDLI textual data and catalogue](https://github.com/cdli-gh/data)
 
-Tasks:
+Tasks:  
 - Choose which methods should be implemented (with justification)
 - Develop a system for corpus versioning and integration to the CLTK
 - Implement, test and fine-tune the chosen methods.
 
-Outcomes: 
+Outcomes:  
 The deliverables of the projects are a chosen corpus accessible to the CTLK, chosen basic NLP function available to apply to the corpus and a whole field of research finally getting access to primary, essential tools to process their primary sources.
 
 Skills required/preferred: 
@@ -69,33 +69,33 @@ Skills required/preferred:
 - Interest in Natural Language Processing
 - Interest in Sumerian and or Akkadian
 
-Possible mentors:
+Possible mentors:  
 - Émilie Pagé-Perron
 
 ### Computer vision challenge for the cuneiform script (medium)
 -Add description here-
 
 
-Outcomes:
+Outcomes:  
 
 
-Skills required/preferred:
+Skills required/preferred:  
 
 
-Possible mentors: 
+Possible mentors:   
 - Saurabh Trikande
 
 ### Multiple layer annotations querying (hard)
 -Add description here-
 
 
-Outcomes:
+Outcomes:  
 
 
-Skills required/preferred:
+Skills required/preferred:  
 
 
-Possible mentors: 
+Possible mentors:   
 - Émilie Pagé-Perron
 - Christian Chiarcos
 
@@ -103,13 +103,13 @@ Possible mentors:
 -Add description here-
 
 
-Outcomes:
+Outcomes:  
 
 
-Skills required/preferred:
+Skills required/preferred:  
 
 
-Possible mentors: 
+Possible mentors:   
 - Émilie Pagé-Perron
 - Christian Chiarcos
 
@@ -117,18 +117,18 @@ Possible mentors:
 -Add description here-
 
 
-Outcomes:
+Outcomes:  
 
 
-Skills required/preferred:
+Skills required/preferred:  
 
 
-Possible mentors: 
-- Jayanth
+Possible mentors:   
+- Jayanth 
 - Émilie Pagé-Perron
 
 
-### Granular temporal management and visualization (easy)
+### Granular temporal data management (easy)
 CDLI is currently improving the complexity of it's data model, structuring the data further to better leverage relationships. One very important classification aspect of cuneiform sources is dating information. Historical periods can be subdivided using the rulers that reigned and the dates provided on the texts. Depending on the period, texts can bear year name, month names and day. At this time, the date is encoded in a text field of the CDLI catalogue as the following: RN.Y.M.D (Royal name, year, month, day). The royal name is spelled in full with conventional English designations, with “--” for lost information, “00” when information was not given by  the scribe. Month intercalations were designated by scribes with "min," “the second,” or "diri," “extra.” A question mark following a space after the full date notation records doubts about any one, or all of the preceding RN.Y.M.D slots. We are considering expanding data information to include dynasty/era. 
 
 The candidate should keep in mind that since we are fevelopping an annotation pipeline, annotations providing information about the date should be compatible with the processing of dating information already extracted manually and available in the catalogue data.
@@ -142,7 +142,8 @@ Task:
 - Prepare views to navigate usefully the dating information
 
 
-Outcomes: 
+Outcomes:  
+- Search and display capabilities integrating granular temporal data   
 
 
 Skills required/preferred: 
@@ -169,7 +170,7 @@ Task:
 - Integrate the chosen technology with out data outputs
 - Fine tune the displays, interlinking data further and increasing interactivity
 
-Outcomes: 
+Outcomes:   
 - One or more display usable to discover and browse data in new and interactive ways
 
 
