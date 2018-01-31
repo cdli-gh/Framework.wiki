@@ -122,7 +122,7 @@ Getting started:
 - [CDLI textual data and catalogue](https://github.com/cdli-gh/data)
 - [Description of catalogue fields](https://cdli.ucla.edu/?q=cdli-search-information)
 
-Task: 
+Tasks: 
 - Convert existing data to the new data model
 - Extend the search engine to handle dating information
 - Prepare views to navigate usefully the dating information
