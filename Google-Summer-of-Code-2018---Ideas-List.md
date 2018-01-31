@@ -30,7 +30,8 @@ The CDLI data comprises catalogue (340 000 entries) and text data that can be do
 Description (2-5 sentences)
 Expected outcomes
 Skills required/preferred 
-Possible mentors
+Possible mentors: 
+- Émilie Pagé-Perrom
 
 ### Integrating CDLI corpora to CLTK/NLTK (easy)
 Developing new tools and resources for research is amazing but even more when it is reusable and uses recognized standards. There currently exist no off-the-shelf tool to perform basic natural language processing tasks on cuneiform transliteration such as calculating average text length, line length, tokens (words, signs) frequencies, etc. Those are the most basic operations one should have access to perform to start evaluating a corpus for further processing ans analysis.  
@@ -39,7 +40,7 @@ One of the challenges here is to deal with the fact that the cuneiform corpus is
 
 This work can be done for a specific language (Sumerian or Akkadian) or all languages, or for a specific corpus, as long as developpement is thought with the expansion to the whole corpus of cuneiform texts in mind. 
 
-Getting started : 
+Getting started: 
 - [NLTK](http://www.nltk.org/) 
 - [CLTK](https://github.com/cltk/cltk)
 - [How to add a corpus to the CLTK](https://github.com/cltk/cltk/wiki/How-to-add-a-corpus-to-the-CLTK)
@@ -50,13 +51,14 @@ Tasks:
 - Develop a system for corpus versioning and integration to the CLTK
 - Implement, test and fine-tune the chosen methods.
 
-Outcomes : 
+Outcomes: 
 The deliverables of the projects are a chosen corpus accessible to the CTLK, chosen basic NLP function available to apply to the corpus and a whole field of research finally getting access to primary, essential tools to process their primary sources.
 
 Skills required/preferred: 
 - Familiarity with Python
 - Familiarity with the NLTK and the CLTK
 - Interest in Natural Language Processing
+- Interest in Sumerian and or Akkadian
 
 Possible mentors:
 - Jayanth
@@ -87,12 +89,65 @@ Skills required/preferred
 Possible mentors
 
 
-### Functionalities enhancement (easy)
-Design implementation
+### Granular temporal management and visualization (easy)
+CDLI is currently improving the complexity of it's data model, structuring the data further to better leverage relationships. One very important classification aspect of cuneiform sources is dating information. Historical periods can be subdivided using the rulers that reigned and the dates provided on the texts. Depending on the period, texts can bear year name, month names and day. At this time, the date is encoded in a text field of the CDLI catalogue as the following: RN.Y.M.D (Royal name, year, month, day). The royal name is spelled in full with conventional English designations, with “--” for lost information, “00” when information was not given by  the scribe. Month intercalations were designated by scribes with "min," “the second,” or "diri," “extra.” A question mark following a space after the full date notation records doubts about any one, or all of the preceding RN.Y.M.D slots. We are considering expanding data information to include dynasty/era. 
+
+The candidate should keep in mind that since we are fevelopping an annotation pipeline, annotations providing information about the date should be compatible with the processing of dating information already extracted manually and available in the catalogue data.
+Getting started: 
+- [CDLI textual data and catalogue](https://github.com/cdli-gh/data)
+- [Description of catalogue fields](https://cdli.ucla.edu/?q=cdli-search-information)
+
+Task: 
+- Convert existing data to the new data model
+- Extend the search engine to handle dating information
+- Prepare views to navigate usefully the dating information
+
+
+Outcomes: 
+
+
+Skills required/preferred: 
+- Familiarity with Relational data or structured data, and PHP
+- Familiarity with HTML and CSS
+- Familiarity with the Sumerian and Akkadian languages
+
+Possible mentors:
+- Émilie Pagé-Perron
+
+
+
+### Stemmer challenge for the Sumerian Language (medium)
 Description
 Expected outcomes
 Skills required/preferred 
 Possible mentors
+
+### Temporal and geographic viz (easy)
+CDLI is currently improving the complexity of it's data model, structuring the data further to better leverage relationships. One very important classification aspect of cuneiform sources is dating information. Historical periods can be subdivided using the rulers that reigned and the dates provided on the texts. Depending on the period, texts can bear year name, month names and day. At this time, the date is encoded in a text field of the CDLI catalogue as the following: RN.Y.M.D (Royal name, year, month, day). The royal name is spelled in full with conventional English designations, with “--” for lost information, “00” when information was not given by  the scribe. Month intercalations were designated by scribes with "min," “the second,” or "diri," “extra.” A question mark following a space after the full date notation records doubts about any one, or all of the preceding RN.Y.M.D slots. We are considering expanding data information to include dynasty/era. 
+
+The candidate should keep in mind that since we are fevelopping an annotation pipeline, annotations providing information about the date should be compatible with the processing of dating information already extracted manually and available in the catalogue data.
+Getting started: 
+- [CDLI textual data and catalogue](https://github.com/cdli-gh/data)
+- [Description of catalogue fields](https://cdli.ucla.edu/?q=cdli-search-information)
+
+Task: 
+- Convert existing data to the new data model
+- Extend the search engine to handle dating information
+- Prepare views to navigate usefully the dating information
+
+
+Outcomes: 
+
+
+Skills required/preferred: 
+- Familiarity with Relational data or structured data, and PHP
+- Familiarity with HTML and CSS
+- Familiarity with the Sumerian and Akkadian languages
+
+Possible mentors:
+- Émilie Pagé-Perron
+
+
 
 ### Stemmer challenge for the Sumerian Language (medium)
 Description
