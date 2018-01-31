@@ -27,11 +27,20 @@ The CDLI data comprises catalogue (340 000 entries) and text data that can be do
 
 
 ### API for data retrieval on CDLI (easy)
-Description (2-5 sentences)
-Expected outcomes
-Skills required/preferred 
+-Add description here-
+
+
+Outcomes:
+
+
+Skills required/preferred:
+
+
 Possible mentors: 
 - Émilie Pagé-Perrom
+
+
+
 
 ### Integrating CDLI corpora to CLTK/NLTK (easy)
 Developing new tools and resources for research is amazing but even more when it is reusable and uses recognized standards. There currently exist no off-the-shelf tool to perform basic natural language processing tasks on cuneiform transliteration such as calculating average text length, line length, tokens (words, signs) frequencies, etc. Those are the most basic operations one should have access to perform to start evaluating a corpus for further processing ans analysis.  
@@ -61,32 +70,62 @@ Skills required/preferred:
 - Interest in Sumerian and or Akkadian
 
 Possible mentors:
-- Jayanth
 - Émilie Pagé-Perron
 
 ### Computer vision challenge for the cuneiform script (medium)
-Description
-Expected outcomes
-Skills required/preferred 
-Possible mentors
+-Add description here-
+
+
+Outcomes:
+
+
+Skills required/preferred:
+
+
+Possible mentors: 
+- Saurabh Trikande
 
 ### Multiple layer annotations querying (hard)
-Description
-Expected outcomes
-Skills required/preferred 
-Possible mentors
+-Add description here-
+
+
+Outcomes:
+
+
+Skills required/preferred:
+
+
+Possible mentors: 
+- Émilie Pagé-Perron
+- Christian Chiarcos
 
 ### Annotation viz from RDF  -> dot - > GraphViz (hard)
-Description
-Expected outcomes
-Skills required/preferred 
-Possible mentors
+-Add description here-
+
+
+Outcomes:
+
+
+Skills required/preferred:
+
+
+Possible mentors: 
+- Émilie Pagé-Perron
+- Christian Chiarcos
 
 ### PyOracc development (medium)
-Description
-Expected outcomes
-Skills required/preferred 
-Possible mentors
+-Add description here-
+
+
+Outcomes:
+
+
+Skills required/preferred:
+
+
+Possible mentors: 
+- Jayanth
+- Émilie Pagé-Perron
 
 
 ### Granular temporal management and visualization (easy)
@@ -115,46 +154,33 @@ Possible mentors:
 - Émilie Pagé-Perron
 
 
-
-### Stemmer challenge for the Sumerian Language (medium)
-Description
-Expected outcomes
-Skills required/preferred 
-Possible mentors
-
 ### Temporal and geographic viz (easy)
-CDLI is currently improving the complexity of it's data model, structuring the data further to better leverage relationships. One very important classification aspect of cuneiform sources is dating information. Historical periods can be subdivided using the rulers that reigned and the dates provided on the texts. Depending on the period, texts can bear year name, month names and day. At this time, the date is encoded in a text field of the CDLI catalogue as the following: RN.Y.M.D (Royal name, year, month, day). The royal name is spelled in full with conventional English designations, with “--” for lost information, “00” when information was not given by  the scribe. Month intercalations were designated by scribes with "min," “the second,” or "diri," “extra.” A question mark following a space after the full date notation records doubts about any one, or all of the preceding RN.Y.M.D slots. We are considering expanding data information to include dynasty/era. 
+CDLI has rich geographical and temporal data at disposal. At this time this information is not fully exploited. Although we are working on our data schema and model, a challenge lie in the full exploitation of the new relationships and depths we are converting our data to. 
 
-The candidate should keep in mind that since we are fevelopping an annotation pipeline, annotations providing information about the date should be compatible with the processing of dating information already extracted manually and available in the catalogue data.
+This data should be presented to users in a fun and interactive manner, giving them a new way to browse and discover information and visualizing texts using new angles of approach. The temporal and geographical data can and should be coupled with other information such as text genre, language, word frequency comparison, imagination is the limit, as long as the combination can be useful for research.
+
 Getting started: 
 - [CDLI textual data and catalogue](https://github.com/cdli-gh/data)
 - [Description of catalogue fields](https://cdli.ucla.edu/?q=cdli-search-information)
 
 Task: 
-- Convert existing data to the new data model
-- Extend the search engine to handle dating information
-- Prepare views to navigate usefully the dating information
-
+- Identify potential user cases
+- Choose the most accessible visualization plugins for each chosen display
+- Integrate the chosen technology with out data outputs
+- Fine tune the displays, interlinking data further and increasing interactivity
 
 Outcomes: 
+- One or more display usable to discover and browse data in new and interactive ways
 
 
 Skills required/preferred: 
-- Familiarity with Relational data or structured data, and PHP
+- Familiarity with JS
+- Familiarity with JSON structured data
 - Familiarity with HTML and CSS
-- Familiarity with the Sumerian and Akkadian languages
+- Familiarity with accessibility principles
 
 Possible mentors:
 - Émilie Pagé-Perron
-
-
-
-### Stemmer challenge for the Sumerian Language (medium)
-Description
-Expected outcomes
-Skills required/preferred 
-Possible mentors
-
 
 ### Your own project (easy-medium-hard)
 We are interested in expanding our capacity in processing, analyzing and distributing (including visualization and accessibility) of our catalog and textual derived data. If you have an idea of which the deliverable could be reused either to reproduce your research or employed for further developpements in the disciplines of Assyriology, Computational Linguistics or Computer Science, reach out to us and we can work on preparing a project suitable for GSoC.
