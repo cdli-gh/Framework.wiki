@@ -9,21 +9,45 @@ The CDLI currently has two research projects on the way, the [CDLI Framework Upd
 
 To follow our research, see [an overview](https://cdli-gh.github.io/research_introduction.html) of the tools we use to track our work.
 
-The CDLI data comprises catalogue and text data that can be downloaded from our [Github data repository](https://github.com/cdli-gh/data), images which can be harvested or obtained on demand (including higher resolution images, for research purposes only) and textual annotations which are currently being prepared by the [MTAAC research team](https://cdli-gh.github.io/mtaac/about/).
+The CDLI data comprises catalogue (340 000 entries) and text data that can be downloaded from our [Github data repository](https://github.com/cdli-gh/data), images which can be harvested or obtained on demand (including higher resolution images, for research purposes only) and textual annotations which are currently being prepared by the [MTAAC research team](https://cdli-gh.github.io/mtaac/about/).
 
 
 ## Potential project ideas
 ### API for data retrieval on CDLI (easy)
-Description
+Description (2-5 sentences)
 Expected outcomes
 Skills required/preferred 
 Possible mentors
 
 ### CDLI corpora on CLTK/NLTK (easy)
-Description
-Expected outcomes
-Skills required/preferred 
-Possible mentors
+Developing new tools and resources for research is amazing but even more when it is reusable and uses recognized standards. There currently exist no off-the-shelf tool to perform basic natural language processing tasks on cuneiform transliteration such as calculating average text length, line length, tokens (words, signs) frequencies, etc. Those are the most basic operations one should have access to perform to start evaluating a corpus for further processing ans analysis.  
+
+One of the challenges here is to deal with the fact that the cuneiform corpus is always evolving: We know less about the Sumerian and Akkadian languages than Hindi or Ancient Geek so each new research can bring improvements to the corpus. the Classical language toolkit (CLTK) deals with fixed versions of corpora, so a process must be set up to address this particularity of our corpus.
+
+This work can be done for a specific language (Sumerian or Akkadian) or all languages, or for a specific corpus, as long as developpement is thought with the expansion to the whole corpus of cuneiform texts in mind. 
+
+Getting started : 
+- [NLTK](http://www.nltk.org/) 
+- [CLTK](https://github.com/cltk/cltk)
+- [How to add a corpus to the CLTK](https://github.com/cltk/cltk/wiki/How-to-add-a-corpus-to-the-CLTK)
+- [CDLI textual data and catalogue](https://github.com/cdli-gh/data)
+
+Tasks:
+- Choose which methods should be implemented (with justification)
+- Develop a system for corpus versioning and integration to the CLTK (See CLTK instructions here https://github.com/cltk/cltk/wiki/How-to-add-a-corpus-to-the-CLTK) 
+- Implement, test and fine-tune the chosen methods.
+
+Outcomes : 
+The deliverables of the projects are a chosen corpus accessible to the CTLK, chosen basic NLP function available to apply to the corpus and a whole field of research finally getting access to primary, essential tools to process their primary sources.
+
+Skills required/preferred: 
+- Familiarity with Python
+- Familiarity with the NTTK
+- Interest in Natural Language processing
+
+Possible mentors:
+- Jayanth
+- Émilie Pagé-Perron
 
 ### Computer vision challenge for the cuneiform script (medium)
 Description
