@@ -24,8 +24,24 @@ The CDLI data comprises catalogue and text data that can be downloaded from our 
 
 
 
+
 ### API for data retrieval on CDLI (easy)
--Add description here-
+Since inception, CDLI has endeavored to be a community driven initiative with contributors all around the world. Over the course of time our database has grown and has been extensively used in other projects in the discipline. Currently such efforts require manual interventions to share relevant data. As part of this project we would be breaking grounds with data sharing in field of Assyriology. This would enable accessibility of CDLI data for academic research projects, linguistic research and digital humanities projects as a self-service. As part of this project we plan to offer the data in multiple formats (including XML, RDF, JSON) for the clients thru well documented APIs. 
+
+This project will be a stepping stone towards [Linked Open Data](https://hcommons.org/deposits/item/hc:14973/) as all our data would be linkable using [RDF Format](https://www.w3.org/RDF/). Linked Open Data has been applied in different fields - including the humanities, and language sciences, however Linked Open Data, including Linguistic Linked Open Data, is almost absent from the field of Assyriology. This would benefit and encourage initiatives like [Modref project](https://hal.archives-ouvertes.fr/hal-01578878/document) (which provides linked data from the CDLI along with two other digital libraries) and the [British Museum Research Space service](http://dlib.nyu.edu/awdl/isaw/isaw-papers/7/) (which includes cuneiform objects). These services offer a [Sparql](https://collection.britishmuseum.org/sparql) endpoint to query their catalogue metadata which is formalized using the [CIDOC-CRM](http://www.cidoc-crm.org/) ontology (An ontology is designed to handle the classification and description of material culture artifacts). Linking CDLI with these services will permit the user to query artifacts of a diverse nature across multiple collections.
+
+The scope of the project is as follows:
+Minimal viable product:
+- Understand the catalog and vocab data to be made available thru API.
+- Restructure the databases if needed.
+- Design and implement the API and retrieval services. 
+- Test throughput and latency requirements.
+- Document the API in github.
+
+If time permits:
+- Design and integration with [ePSD2](http://psd.museum.upenn.edu/epsd/nepsd-frame.html) and/or [British Museum Research Space service](http://dlib.nyu.edu/awdl/isaw/isaw-papers/7/) and/or [Modref project](https://hal.archives-ouvertes.fr/hal-01578878/document)
+
+
 
 
 Outcomes:
@@ -35,7 +51,10 @@ Skills required/preferred:
 
 
 Possible mentors: 
-- Émilie Pagé-Perrom
+- Émilie Pagé-Perron
+- Saurabh Trikande
+
+
 
 
 
