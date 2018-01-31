@@ -16,10 +16,11 @@ The CDLI data comprises catalogue (340 000 entries) and text data that can be do
 
  * [API for data retrieval](#api-for-data-retrieval-on-cdli-easy)
  * [Integrating CDLI corpora to CLTK/NLTK](#integrating-cdli-corpora-to-cltknltk-easy)
- * [Computer vision challenge for the cuneiform script](#)
- * [Multiple layer annotations querying](#)
- * [Textual annotations visualization](#)
- * [Textual data validation](#)
+ * [Computer vision challenge for the cuneiform script](#computer-vision-challenge-for-the-cuneiform-script-medium)
+ * [Multiple layer annotations querying](#multiple-layer-annotations-querying-hard)
+ * [RDF Textual annotations visualization using dot and GraphViz](#annotation-viz-from-rdf----dot----graphviz-hard)
+ * [Granular temporal data management](#granular-temporal-data-management-easy)
+ * [Temporal and geographic viz](#temporal-and-geographic-viz-easy)
  * [Catalogue and text data visualization](#)
  * [Sumerian Stemmer challenge](#)
  * [Your own project](#)
@@ -112,21 +113,6 @@ Skills required/preferred:
 Possible mentors:   
 - Émilie Pagé-Perron
 - Christian Chiarcos
-
-### PyOracc development (medium)
--Add description here-
-
-
-Outcomes:  
-
-
-Skills required/preferred:  
-
-
-Possible mentors:   
-- Jayanth 
-- Émilie Pagé-Perron
-
 
 ### Granular temporal data management (easy)
 CDLI is currently improving the complexity of it's data model, structuring the data further to better leverage relationships. One very important classification aspect of cuneiform sources is dating information. Historical periods can be subdivided using the rulers that reigned and the dates provided on the texts. Depending on the period, texts can bear year name, month names and day. At this time, the date is encoded in a text field of the CDLI catalogue as the following: RN.Y.M.D (Royal name, year, month, day). The royal name is spelled in full with conventional English designations, with “--” for lost information, “00” when information was not given by  the scribe. Month intercalations were designated by scribes with "min," “the second,” or "diri," “extra.” A question mark following a space after the full date notation records doubts about any one, or all of the preceding RN.Y.M.D slots. We are considering expanding data information to include dynasty/era. 
