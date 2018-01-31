@@ -21,8 +21,6 @@ The CDLI data comprises catalogue (340 000 entries) and text data that can be do
  * [RDF Textual annotations visualization using dot and GraphViz](#annotation-viz-from-rdf----dot----graphviz-hard)
  * [Granular temporal data management](#granular-temporal-data-management-easy)
  * [Temporal and geographic viz](#temporal-and-geographic-viz-easy)
- * [Catalogue and text data visualization](#)
- * [Sumerian Stemmer challenge](#)
  * [Your own project](#)
 
 
