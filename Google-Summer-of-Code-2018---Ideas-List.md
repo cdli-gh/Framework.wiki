@@ -9,7 +9,7 @@ The CDLI currently has two research projects on the way, the [CDLI Framework Upd
 
 To follow our research, see [an overview](https://cdli-gh.github.io/research_introduction.html) of the tools we use to track our work.
 
-The CDLI data comprises catalogue and text data that can be downloaded from our [Github data repository](https://github.com/cdli-gh/data), images which can be obtained on demand and textual annotations which are currently being prepared by the [MTAAC research team](https://cdli-gh.github.io/mtaac/about/).
+The CDLI data comprises catalogue and text data that can be downloaded from our [Github data repository](https://github.com/cdli-gh/data), images which can be harvested or obtained on demand (including higher resolution images, for research purposes only) and textual annotations which are currently being prepared by the [MTAAC research team](https://cdli-gh.github.io/mtaac/about/).
 
 
 ## Potential project ideas
