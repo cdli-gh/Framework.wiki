@@ -15,7 +15,7 @@ The CDLI data comprises catalogue (340 000 entries) and text data that can be do
 ## Potential project ideas
 
  * [API for data retrieval](#api-for-data-retrieval-on-cdli-easy)
- * [Integrate CDLI corpora to CLTK/NLTK](#)
+ * [Integrating CDLI corpora to CLTK/NLTK](#)
  * [Computer vision challenge for the cuneiform script](#)
  * [Multiple layer annotations querying](#)
  * [Textual annotations visualization](#)
@@ -32,7 +32,7 @@ Expected outcomes
 Skills required/preferred 
 Possible mentors
 
-### Integrate CDLI corpora to CLTK/NLTK (easy)
+### Integrating CDLI corpora to CLTK/NLTK (easy)
 Developing new tools and resources for research is amazing but even more when it is reusable and uses recognized standards. There currently exist no off-the-shelf tool to perform basic natural language processing tasks on cuneiform transliteration such as calculating average text length, line length, tokens (words, signs) frequencies, etc. Those are the most basic operations one should have access to perform to start evaluating a corpus for further processing ans analysis.  
 
 One of the challenges here is to deal with the fact that the cuneiform corpus is always evolving: We know less about the Sumerian and Akkadian languages than Hindi or Ancient Geek so each new research can bring improvements to the corpus. the Classical language toolkit (CLTK) deals with fixed versions of corpora, so a process must be set up to address this particularity of our corpus.
