@@ -34,7 +34,7 @@ Getting started :
 
 Tasks:
 - Choose which methods should be implemented (with justification)
-- Develop a system for corpus versioning and integration to the CLTK (See CLTK instructions here https://github.com/cltk/cltk/wiki/How-to-add-a-corpus-to-the-CLTK) 
+- Develop a system for corpus versioning and integration to the CLTK
 - Implement, test and fine-tune the chosen methods.
 
 Outcomes : 
@@ -42,8 +42,8 @@ The deliverables of the projects are a chosen corpus accessible to the CTLK, cho
 
 Skills required/preferred: 
 - Familiarity with Python
-- Familiarity with the NTTK
-- Interest in Natural Language processing
+- Familiarity with the NLTK and the CLTK
+- Interest in Natural Language Processing
 
 Possible mentors:
 - Jayanth
