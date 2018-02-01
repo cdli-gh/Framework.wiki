@@ -23,25 +23,27 @@ The CDLI data comprises catalogue and text data that can be downloaded from our 
  * [Your own project](#your-own-project-bring-em-on)
 
 ### API for data retrieval on CDLI (easy)
-Since inception, CDLI has endeavored to be a community driven initiative with contributors all around the world. Over the course of time our database has grown and has been extensively used in other projects in the discipline. Currently such efforts require manual interventions to share relevant data. As part of this project we would be breaking grounds with data sharing in field of Assyriology. This would enable accessibility of CDLI data for academic research projects, linguistic research and digital humanities projects as a self-service. As part of this project we plan to offer the data in multiple formats (including XML, RDF, JSON) for the clients thru well documented APIs. 
+Since inception, CDLI has endeavored to be a community driven initiative with contributors all around the world. Over the course of time our database has grown and has been extensively used in other projects in various fields of research, including computer science and computational linguistics. Our data is generally accessible to humans but only partially to machines. One of our short term goals is to break ground of data sharing in our field. This would enable accessibility of CDLI data for academic research projects, linguistic research and digital humanities projects as a self-service. Our data must be available to clients in multiple machine-actionable formats, (including XML-RDF,turtle, JSON and csv) through a well documented API. 
 
-This project will be a stepping stone towards [Linked Open Data](https://hcommons.org/deposits/item/hc:14973/) as all our data would be linkable using [RDF Format](https://www.w3.org/RDF/). Although Linked Open Data has been applied in fields of humanities, and language sciences however its use in field of Assyriology is almost absent. The same is true for Linguistic Linked Open Data in this regards. This would benefit and encourage initiatives like [Modref project](https://hal.archives-ouvertes.fr/hal-01578878/document) (which provides linked data from the CDLI along with two other digital libraries) and the [British Museum Research Space service](http://dlib.nyu.edu/awdl/isaw/isaw-papers/7/) (which includes cuneiform objects). These services offer a [Sparql](https://collection.britishmuseum.org/sparql) endpoint to query their catalogue metadata which intern formalized using the [CIDOC-CRM](http://www.cidoc-crm.org/) ontology (An ontology is designed to handle the classification and description of material culture artifacts). Linking CDLI with these services will permit the user to query artifacts of a diverse nature across multiple collections.
+This project will be a stepping stone towards providing all of our data as [Linked Open Data](https://hcommons.org/deposits/item/hc:14973/) using the [RDF Format](https://www.w3.org/RDF/). Although Linked Open Data has been applied in fields of humanities, and language sciences however its use in field of Assyriology is almost absent. This would benefit and encourage initiatives like [Modref project](https://hal.archives-ouvertes.fr/hal-01578878/document) (which provides linked data from the CDLI along with two other digital libraries) and the [British Museum Research Space service](http://dlib.nyu.edu/awdl/isaw/isaw-papers/7/) (which includes cuneiform objects). These services offer a [Sparql](https://collection.britishmuseum.org/sparql) endpoint to query their catalogue metadata which is formalized using the [CIDOC-CRM](http://www.cidoc-crm.org/) ontology (An ontology is designed to handle the classification and description of entities). We already have set up a successful proof of concept (paper "in print", May 2018) which will serve as a blue print to integrate the technologies to the CDLI infrastructure.
+
+The scope of the project is to prepare catalogue ( eg. entities like material, provenience, textual genre, museum collection, etc.) and dictionary data output suitable for linking with linked open data. 
 
 #### Outcomes:
 
 Minimal viable product:
-- Understand the catalog and vocab data to be made available thru API.
+- Understand the catalog and vocabulary data to be made available thru API.
 - Restructure the databases if needed.
 - Design and implement the API and retrieval services. 
 - Test throughput and latency requirements.
-- Document the APIs in github.
+- Document the API in github.
 
 If time permits:
-- Design and integration with [ePSD2](http://psd.museum.upenn.edu/epsd/nepsd-frame.html) and/or [British Museum Research Space service](http://dlib.nyu.edu/awdl/isaw/isaw-papers/7/) and/or [Modref project](https://hal.archives-ouvertes.fr/hal-01578878/document)
+- Design and integration with [electronic Pensylvenia Sumerian Dictionary 1 or 2](http://psd.museum.upenn.edu/epsd/nepsd-frame.html) and/or [British Museum Research Space service](http://dlib.nyu.edu/awdl/isaw/isaw-papers/7/) and/or [Modref project](https://hal.archives-ouvertes.fr/hal-01578878/document)
 
 #### Skills required/preferred:
 - Solid understanding of data structures.
-- Familiarity with MVC design and php.
+- Familiarity with MVC design and PHP.
 - Desire and eagerness to learn service oriented architecture.
 - Interest in Linked open data
 #### Possible mentors: 
