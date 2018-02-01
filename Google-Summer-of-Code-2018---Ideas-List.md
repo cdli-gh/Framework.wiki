@@ -82,15 +82,15 @@ The deliverable of this projects is to make available a chosen corpus in CTLK an
 - Saurabh Trikande
 
 ### Computer vision challenge for the cuneiform script (hard)
-Unlike other obsolete-language digital libraries combining text and artifact image, the current system used by CDLI requires user to absorb visual and text information simultaneously to interpret the mapping between them. Experts in cuneiform studies are usually able to discern this mapping only for their areas of expertise; non-experts and informal learners, on the other hand, have no direct means of affiliating image and annotation content. This poses a core challenge for CDLI project to make fundamental contribution to the question of cuneiform paleography, and more broadly to define new approaches to deal with the dilemma of automatically hyperlinking existing text annotation with corresponding delineation in image. With the advent of image processing methodologies, this text-image hyperlink concern can now be addressed with reasonable performance. This would involve building models using machine learning algorithms specifically trained over a large training set to understand the underlying structure in the tablet images so as to optimally perform image segmentation. 
+The current display system used at CDLI requires user reading a text to absorb visual and text information simultaneously to interpret the mapping between them since image and transliteration are shown side by side (example: https://cdli.ucla.edu/P423472). Experts in cuneiform studies are usually able to discern this mapping only for their areas of expertise; non-experts and informal learners, on the other hand, have no direct means of affiliating image and annotation content. This poses a core challenge for CDLI project to make fundamental contribution to the question of cuneiform paleography, and more broadly to define new approaches to deal with the dilemma of automatically hyperlinking existing text annotation with corresponding delineation in images. With the advent of image processing methodologies, this text-image hyperlink concern can now be addressed with reasonable performance. This would involve building models using machine learning algorithms specifically trained over a large training set to understand the underlying structure in the tablet images so as to optimally perform image segmentation. 
 
 Image processing would not only let-go manual segmentation labor but also will enhance the system to have robust tagging mechanisms for further additions to the library. Previous research in this domain has been focused around accurately detecting and localizing boundaries in natural scenes using local image measurements that involved analyzing brightness, color, and texture associated with natural boundaries. However, in regards to ancient cuneiform artifacts, this problem involves learning from three-dimensional, in the majority of cases damaged tablets, which increases the noise in the training algorithm.
 
 #### Outcomes:
-The goal of this POC research project involves developing machine learning models which ingest cuneiform text and image to generate segments equivalent to the number of lines of transliteration. Appropriate segment indexing should enable us to further map the text and segments. This would require the student to formulate, test and evaluate strategies for line-by-line, and section-by-section encoding of cuneiform artifact image co-ordinates.
+The goal of this proof of concept research project involves developing machine learning models which ingest cuneiform text and image to generate segments equivalent to the number of lines of transliteration. Appropriate segment indexing should enable us to further map the text and segments. This would require the student to formulate, test and evaluate strategies for line-by-line, and section-by-section encoding of cuneiform artifact image coordinates.
 
 #### Skills required/preferred: 
-- Interest in Computer Vision and Machine Learning (Some prior background is preferred).
+- Interest in Computer Vision and Machine Learning (Some prior background preferred).
 - Proficiency in python.
 - Research experience is a plus. 
 - Passion to thrive in ambiguity. 
@@ -98,10 +98,9 @@ The goal of this POC research project involves developing machine learning model
 
 #### Possible mentors:   
 - Saurabh Trikande
-- Jayanth Jaiswal
 
 ### Multiple layer annotations querying (hard)
-There is currently no accessible tool available to seamlessly integrate into a website for querying through multiple layers of linguistic annotations (morphology, syntax and semantics). The best standalone tool we have found is [ANNIS](https://github.com/korpling/ANNIS), a complete and robust corpus analysis tool. ANNIS is an excellent example of desired functionalities however it has some limitations when wanting to provide an accessible interface with seamless experience. In addition, we want to query our data in  RDF format for flexibility and further integration into linked open data toolbox for computational linguisitcs. 
+There is currently no accessible tool available to seamlessly integrate into a website for querying through multiple layers of linguistic annotations (morphology, syntax and semantics). The best standalone web tool we have found is [ANNIS](https://github.com/korpling/ANNIS), a complete and robust corpus analysis tool. ANNIS is an excellent example of desired functionalities however it has some limitations when wanting to provide an accessible interface with a seamless experience. In addition, we want to query our data in RDF format for flexibility and further integration into a linked open data toolbox for computational linguistics. 
 
 Getting started:  
 - [Krause, Thomas & Zeldes, Amir (2016): ANNIS3: A new architecture for generic corpus query and visualization. in: Digital Scholarship in the Humanities 2016](http://dsh.oxfordjournals.org/content/31/1/118)
@@ -125,17 +124,15 @@ Feature to search through combined linguistic annotations and basic display inte
 - Émilie Pagé-Perron
 - Christian Chiarcos
 
-
 ### Textual annotations viz (hard)
-As part of the MTAAC project, we are producing rich textual annotations, both manually and automatically. Soon, 68 000 thousands texts will be enriched with morphological, syntactic and semantic annotations. Those annotations are stored in CDLI-CoNLL format and exploitable in RDF format to be manipulated as a graph. GraphViz enables the visualisation of graph data by generating svg images. As an intermediary, dot language is ideal to represent the visual aspects of a graph. 
-This technology must be integrated into CDLI platform to enable users to visualize linguistic information about the texts at hand for research and teaching purposes. 
+As part of the MTAAC project, we are producing rich textual annotations, both manually and automatically. Soon, 68 thousand texts will be enriched with morphological, syntactic and semantic annotations. Those annotations are stored in CDLI-CoNLL format and exploitable in RDF format to be manipulated as a graph. GraphViz enables the visualisation of graph data by generating svg images. As an intermediary, the dot language is ideal to simplify the notation of the visual representation of a graph. This technology must be integrated into the CDLI platform to enable users to visualize linguistic information about the texts at hand for research and teaching purposes. 
 
 Getting started :
 - [DOT graph language](https://en.wikipedia.org/wiki/DOT_(graph_description_language))
 - [GraphViz library](https://www.graphviz.org/)
 
 #### Outcomes:  
-The resulting deliverable is a novel visualization of linguistic annotations (specifically syntax and semantics attached to a text) in clear and helpful svg representation. 
+The resulting deliverable is a novel visualization system for linguistic annotations (specifically syntax and semantics attached to a text) in clear and helpful svg representation. 
 #### Skills required/preferred:
 - Familiarity with linked open data
 - Knowledge of PHP
@@ -144,9 +141,9 @@ The resulting deliverable is a novel visualization of linguistic annotations (sp
 - Christian Chiarcos
 
 ### Granular temporal data management (easy)
-CDLI is currently improving complexity of it's data model, structuring the data to enable leveraging relationships. One salient classification aspect of cuneiform sources is dating information. Historical periods can be subdivided using rulers that reigned and corresponding dates provided on the texts. Depending on the period, texts can bear year name, month names and day.  Currently the date is encoded in a text field of the CDLI catalogue as follows: RN.Y.M.D (Royal name, year, month, day). Royal name is spelled in full with conventional English designations, with “--” for lost information, “00” when information was not given by  the scribe. Month intercalations were designated by scribes with "min," “the second,” or "diri," “extra.” A question mark following a space after the full date notation records doubts about any one, or all of the preceding RN.Y.M.D slots. We are considering expanding date information to include dynasty/era. 
+CDLI is currently improving the complexity of its data model, structuring the data to enable the full leveraging of relationships. One salient classification aspect of cuneiform sources is dating information. Historical periods can be subdivided using rulers that reigned and corresponding dates provided on the texts. Depending on the period, texts can bear year name, month names and day. Currently, the date is encoded in a text field of the CDLI catalogue as follows: RN.Y.M.D (Royal name, year, month, day). Royal name is spelled in full with conventional English designations, with “--” for lost information, “00” when information was not given by  the scribe. Month intercalations were designated by scribes with "min," “the second,” or "diri," “extra.” A question mark following a space after the full date notation records doubts about any one, or all of the preceding RN.Y.M.D slots. We are considering expanding date information to include dynasty/era. 
 
-Candidate's design should accommodate requirements for an annotation pipeline currently being developed. Annotations providing information about the date should be compatible with processing of preexisting dating information extracted manually and available in catalogue data.
+Candidate's design should accommodate the requirements for an annotation pipeline currently being developed. Annotations providing information about the date should be compatible with processing of preexisting dating information extracted manually and available in catalogue data.
 
 Getting started: 
 - [CDLI textual data and catalogue](https://github.com/cdli-gh/data)
@@ -167,9 +164,9 @@ Tasks:
 
 
 ### Temporal and geographic viz (easy)
-CDLI has rich geographical and temporal data at its disposal. At this time this information is not fully utilized. Although we are working on our data schema and model, there are significant challenges in exploiting new relationships.
+CDLI has rich geographical and temporal data at its disposal. At this time this information is not fully utilized. Although we are working on improving our data schema, there are significant challenges in exploiting the new relationships available.
 
-This data should be presented to users in an interactive manner, giving them a new way to browse and discover information. The temporal and geographical data can be coupled with other information such as text genre, language, word frequency comparison and displayed thru a novel visualization technique. 
+Temporal and geographical data should be presented to users in an interactive manner, giving them a new way to browse and discover information. The temporal and geographical data can be coupled with other information such as text genre, language, word frequency comparison and displayed through a novel visualization technique. 
 
 Getting started: 
 - [CDLI textual data and catalogue](https://github.com/cdli-gh/data)
