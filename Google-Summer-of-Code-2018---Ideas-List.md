@@ -120,8 +120,8 @@ Feature to search through combined linguistic annotations and basic display inte
 - Interest in Linked Open Data
 - Familiarity with Sparql
 #### Possible mentors:
-Émilie Pagé-Perron
-Christian Chiarcos
+- Émilie Pagé-Perron
+- Christian Chiarcos
 
 
 ### Textual annotations viz (hard)
@@ -138,8 +138,8 @@ The resulting deliverable is a novel visualization of linguistic annotations (sp
 - Familiarity with linked open data
 - Knowledge of PHP
 #### Possible mentors:
-Émilie Pagé-Perron
-Christian Chiarcos
+- Émilie Pagé-Perron
+- Christian Chiarcos
 
 ### Granular temporal data management (easy)
 CDLI is currently improving complexity of it's data model, structuring the data to enable leveraging relationships. One salient classification aspect of cuneiform sources is dating information. Historical periods can be subdivided using rulers that reigned and corresponding dates provided on the texts. Depending on the period, texts can bear year name, month names and day.  Currently the date is encoded in a text field of the CDLI catalogue as follows: RN.Y.M.D (Royal name, year, month, day). Royal name is spelled in full with conventional English designations, with “--” for lost information, “00” when information was not given by  the scribe. Month intercalations were designated by scribes with "min," “the second,” or "diri," “extra.” A question mark following a space after the full date notation records doubts about any one, or all of the preceding RN.Y.M.D slots. We are considering expanding date information to include dynasty/era. 
