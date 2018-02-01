@@ -190,6 +190,6 @@ Task:
 - Émilie Pagé-Perron
 
 ### Your own project (Bring em' on.!)
-We are interested in expanding our technological work  in processing, analyzing and distributing (including visualization and accessibility) of our catalog and textual derived data. If you have an idea which could be reused either to reproduce your research or enhance further developments in the disciplines of Assyriology, Computational Linguistics or Computer Science, reach out to us and we can work on preparing a project suitable for GSoC.
+We are interested in expanding our technological fathom  in processing, analyzing and distributing (including visualization and accessibility) of our catalog and textual derived data. If you have an idea which could be reused either to reproduce your research or enhance further developments in the disciplines of Assyriology, Computational Linguistics or Computer Science, reach out to us and we can work on preparing a project suitable for GSoC.
 
 cdli@ucla.edu
