@@ -84,17 +84,17 @@ Unlike other obsolete-language digital libraries combining text and artifact ima
 
 Image processing would not only let-go manual segmentation labor but also will enhance the system to have robust tagging mechanisms for further additions to the library. Previous research in this domain has been focused around accurately detecting and localizing boundaries in natural scenes using local image measurements that involved analyzing brightness, color, and texture associated with natural boundaries. However, in regards to ancient cuneiform artifacts, this problem involves learning from three-dimensional, in the majority of cases damaged tablets, which increases the noise in the training algorithm.
 
-Outcomes:
+#### Outcomes:
 The goal of this POC research project involves developing machine learning models which ingest cuneiform text and image to generate segments equivalent to the number of lines of transliteration. Appropriate segment indexing should enable us to further map the text and segments. This would require the student to formulate, test and evaluate strategies for line-by-line, and section-by-section encoding of cuneiform artifact image co-ordinates.
 
-Skills required/preferred: 
+#### Skills required/preferred: 
 - Interest in Computer Vision and Machine Learning (Some prior background is preferred).
 - Proficiency in python.
 - Research experience is a plus. 
 - Passion to thrive in ambiguity. 
 - Openness to ideas and experimentation instincts.
 
-Possible mentors:   
+#### Possible mentors:   
 - Saurabh Trikande
 - Jayanth Jaiswal
 
