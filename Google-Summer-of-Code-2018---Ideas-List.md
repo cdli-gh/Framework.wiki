@@ -45,7 +45,7 @@ If time permits:
 - Solid understanding of data structures.
 - Familiarity with MVC design and PHP.
 - Desire and eagerness to learn service oriented architecture.
-- Interest in Linked open data
+- Interest in Linked open data.
 #### Possible mentors: 
 - Émilie Pagé-Perron
 - Saurabh Trikande
@@ -53,7 +53,7 @@ If time permits:
 ### Integrating CDLI corpora to CLTK/NLTK (easy)
 This project aims at developing new tools and resources for research with emphasis on re-usability and use of recognized standards. Currently there is no off-the-shelf tool to perform and undertake basic natural language processing tasks on cuneiform transliteration such as calculating average text length, line length, tokens (words, signs) frequencies, etc. Those are the most basic operations one should have access to perform to start evaluating a corpus for further processing and automated analysis.  
 
-One of the challenges at CDLI is to deal with the fact that the cuneiform corpus is always evolving: We know less about the Sumerian and Akkadian languages than Hindi or Ancient Geek so each new research brings improvements and is a value addition to the existing corpus. Currently  [Classical language toolkit](http://cltk.org/)(CLTK) deals with fixed versions of corpora. As part of this project, CLTK needs to be extended to address the particularity of our corpus.
+One of the challenges at CDLI is to deal with the fact that the cuneiform corpus is always evolving: we know less about the Sumerian and Akkadian languages than Hindi or Ancient Greek so each new research endeavor brings improvements and is a value addition to the existing corpus. Currently, the [Classical language toolkit](http://cltk.org/)(CLTK) deals with fixed versions of corpora. As part of this project, CLTK needs to be extended to address the particularity of our corpus.
 
 This work can be done for a specific language (Sumerian or Akkadian) OR all languages OR for a specific temporal corpus. The design should be modular to enable expansion to the whole corpus in the realm of cuneiform texts.
 
@@ -64,16 +64,16 @@ Getting started:
 - [CDLI textual data and catalogue](https://github.com/cdli-gh/data)
 
 Tasks:  
-- Choose which methods should be implemented (with justification)
+- Choose which NLP methods should be implemented (with justification).
 - Design and develop a system for corpus versioning and its integration into the CLTK.
 - Implement and test chosen objectives.
 
 #### Outcomes:  
-The deliverable of this projects is to enable a chosen corpus in CTLK with NLP functionalities. The modular design would enable future expansion to rest of the corpus. This will empower entire cuneiform research community with access to essential tools for linguistic analysis.
+The deliverable of this projects is to make available a chosen corpus in CTLK and also provide NLP functionalities. The modular design would enable future expansion to rest of the corpus. This will empower the entire cuneiform research community with access to essential tools for linguistic analysis.
 
 #### Skills required/preferred: 
 - Familiarity with Python
-- Familiarity with the NLTK and the CLTK
+- Familiarity with the NLTK
 - Interest in Natural Language Processing
 - Interest in Sumerian and or Akkadian
 
