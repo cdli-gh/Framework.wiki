@@ -79,16 +79,24 @@ The deliverable of this projects is to enable a chosen corpus in CTLK with NLP f
 - Émilie Pagé-Perron
 - Saurabh Trikande
 
-### Computer vision challenge for the cuneiform script (medium)
--Add description here-
+### Computer vision challenge for the cuneiform script (hard)
+Unlike other obsolete-language digital libraries combining text and artifact image, the current system used by CDLI requires user to absorb visual and text information simultaneously to interpret the mapping between them. Experts in cuneiform studies are usually able to discern this mapping only for their areas of expertise; non-experts and informal learners, on the other hand, have no direct means of affiliating image and annotation content. This poses a core challenge for CDLI project to make fundamental contribution to the question of cuneiform paleography, and more broadly to define new approaches to deal with the dilemma of automatically hyperlinking existing text annotation with corresponding delineation in image. With the advent of image processing methodologies, this text-image hyperlink concern can now be addressed with reasonable performance. This would involve building models using machine learning algorithms specifically trained over a large training set to understand the underlying structure in the tablet images so as to optimally perform image segmentation. 
 
-Outcomes:  
+Image processing would not only let-go manual segmentation labor but also will enhance the system to have robust tagging mechanisms for further additions to the library. Previous research in this domain has been focused around accurately detecting and localizing boundaries in natural scenes using local image measurements that involved analyzing brightness, color, and texture associated with natural boundaries. However, in regards to ancient cuneiform artifacts, this problem involves learning from three-dimensional, in the majority of cases damaged tablets, which increases the noise in the training algorithm.
 
-Skills required/preferred:  
+Outcomes:
+The goal of this POC research project involves developing machine learning models which ingest cuneiform text and image to generate segments equivalent to the number of lines of transliteration. Appropriate segment indexing should enable us to further map the text and segments. This would require the student to formulate, test and evaluate strategies for line-by-line, and section-by-section encoding of cuneiform artifact image co-ordinates.
 
+Skills required/preferred: 
+- Interest in Computer Vision and Machine Learning (Some prior background is preferred).
+- Proficiency in python.
+- Research experience is a plus. 
+- Passion to thrive in ambiguity. 
+- Openness to ideas and experimentation instincts.
 
 Possible mentors:   
 - Saurabh Trikande
+- Jayanth Jaiswal
 
 ### Multiple layer annotations querying (hard)
 There is currently no accessible tool available to seamlessly integrate into a website for querying through multiple layers of linguistic annotations (morphology, syntax and semantics). The best standalone tool we have found is [ANNIS](https://github.com/korpling/ANNIS), a complete and robust corpus analysis tool. ANNIS is an excellent example of desired functionalities however it has some limitations when wanting to provide an accessible interface with seamless experience. In addition, we want to query our data in  RDF format for flexibility and further integration into linked open data toolbox for computational linguisitcs. 
