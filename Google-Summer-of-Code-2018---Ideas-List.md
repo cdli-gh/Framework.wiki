@@ -15,9 +15,9 @@ The CDLI data comprises catalogue and text data that can be downloaded from our 
 
  * [API for data retrieval](#api-for-data-retrieval-on-cdli-easy)
  * [Integrating CDLI corpora to CLTK/NLTK](#integrating-cdli-corpora-to-cltknltk-easy)
- * [Computer vision challenge for the cuneiform script](#computer-vision-challenge-for-the-cuneiform-script-medium)
+ * [Computer vision challenge for the cuneiform script](#computer-vision-challenge-for-the-cuneiform-script-hard)
  * [Multiple layer annotations querying](#multiple-layer-annotations-querying-hard)
- * [RDF Textual annotations visualization using dot and GraphViz](#annotation-viz-from-rdf----dot----graphviz-hard)
+ * [RDF Textual annotations visualization using dot and GraphViz](#textual-annotations-viz-hard)
  * [Granular temporal data management](#granular-temporal-data-management-easy)
  * [Temporal and geographic viz](#temporal-and-geographic-viz-easy)
  * [Your own project](#your-own-project-easy-medium-hard)
@@ -189,7 +189,7 @@ Task:
 #### Possible mentors:
 - Émilie Pagé-Perron
 
-### Your own project (Bring em' on.!)
+### Your own project (Bring em' on!)
 We are interested in expanding our technological fathom  in processing, analyzing and distributing (including visualization and accessibility) of our catalog and textual derived data. If you have an idea which could be reused either to reproduce your research or enhance further developments in the disciplines of Assyriology, Computational Linguistics or Computer Science, reach out to us and we can work on preparing a project suitable for GSoC.
 
 cdli@ucla.edu
