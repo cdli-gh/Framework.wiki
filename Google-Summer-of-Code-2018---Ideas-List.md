@@ -103,32 +103,54 @@ Possible mentors:
 - Saurabh Trikande
 
 ### Multiple layer annotations querying (hard)
--Add description here-
+There is currently no accessible tool available to seamlessly integrate into a website for querying through multiple layers of linguistic annotations (morphology, syntax and semantics). The best standalone tool we have found is [ANNIS](https://github.com/korpling/ANNIS), a complete and robust corpus analysis tool. ANNIS is an excellent example of the functionalities we are looking for but it also has some limitations when wanting to provide an accessible interface but also a seamless experience. In addition, we want to query our data in the RDF format for added flexibility and to expand the linked open data toolbox for computational linguisitcs. 
 
 
+Getting started:  
+- [Krause, Thomas & Zeldes, Amir (2016): ANNIS3: A new architecture for generic corpus query and visualization. in: Digital Scholarship in the Humanities 2016 (31)](http://dsh.oxfordjournals.org/content/31/1/118)
+-  [Sparql query language](https://www.w3.org/TR/rdf-sparql-query/)
+[Virtuoso Sparql endpoint](http://vos.openlinksw.com/owiki/wiki/VOS/)
+
+
+Tasks:  
+Setup a sparql endpoint
+Define sparql query chunks to provide search for all layers of annotations
+Assemble and test the search system
+Prepare basic textual results display for humans
+Prepare basic RDF output (XML, Turtle, JSON) for machines
+
+Outcomes:
+Feature to search through combined linguistic annotations and basic display integration to the current results display
+
+Skills required/preferred:
+Familiarity with natural language annotation
+Interest in Linked Open Data
+Familiarity with Sparql
+
+Possible mentors:
+Émilie Pagé-Perron
+Christian Chiarcos
+
+
+### Textual annotations viz (hard)
+As part of the MTAAC project, we are producing rich textual annotations, both manually and automatically. Soon, 68 000 thousands texts will be enriched with morphological, syntactic and semantic annotations. Those annotations are stored in CDLI-CoNLL format and exploitable in the RDF format, to they can be manipulated as a graph. GraphViz enables the visualisation of graph data by generating svg images. As an intermediary, the dot language is ideal to represent the visual aspects of a graph. 
+This technology must be integrated into the CDLI platform so users can visualize linguistic information about the texts at hand, for research and teaching purposes. 
+Getting started :
+[DOT graph language](https://en.wikipedia.org/wiki/DOT_(graph_description_language))
+[GraphViz library](https://www.graphviz.org/)
+ 
 Outcomes:  
+The resulting deliverable is the visualization of linguistic annotations, specifically syntax and semantics, attached to a text, in clear and helpful svg representation.
 
 
-Skills required/preferred:  
+Skills required/preferred:
+Familiarity with linked open data
+Knowledge of PHP
 
 
-Possible mentors:   
-- Émilie Pagé-Perron
-- Christian Chiarcos
-
-### Annotation viz from RDF  -> dot - > GraphViz (hard)
--Add description here-
-
-
-Outcomes:  
-
-
-Skills required/preferred:  
-
-
-Possible mentors:   
-- Émilie Pagé-Perron
-- Christian Chiarcos
+Possible mentors:
+Émilie Pagé-Perron
+Christian Chiarcos
 
 ### Granular temporal data management (easy)
 CDLI is currently improving the complexity of it's data model, structuring the data further to better leverage relationships. One very important classification aspect of cuneiform sources is dating information. Historical periods can be subdivided using the rulers that reigned and the dates provided on the texts. Depending on the period, texts can bear year name, month names and day. At this time, the date is encoded in a text field of the CDLI catalogue as the following: RN.Y.M.D (Royal name, year, month, day). The royal name is spelled in full with conventional English designations, with “--” for lost information, “00” when information was not given by  the scribe. Month intercalations were designated by scribes with "min," “the second,” or "diri," “extra.” A question mark following a space after the full date notation records doubts about any one, or all of the preceding RN.Y.M.D slots. We are considering expanding data information to include dynasty/era. 
