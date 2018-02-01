@@ -20,7 +20,7 @@ The CDLI data comprises catalogue and text data that can be downloaded from our 
  * [RDF Textual annotations visualization using dot and GraphViz](#textual-annotations-viz-hard)
  * [Granular temporal data management](#granular-temporal-data-management-easy)
  * [Temporal and geographic viz](#temporal-and-geographic-viz-easy)
- * [Your own project](#your-own-project-easy-medium-hard)
+ * [Your own project](#your-own-project-bring-em-on)
 
 ### API for data retrieval on CDLI (easy)
 Since inception, CDLI has endeavored to be a community driven initiative with contributors all around the world. Over the course of time our database has grown and has been extensively used in other projects in the discipline. Currently such efforts require manual interventions to share relevant data. As part of this project we would be breaking grounds with data sharing in field of Assyriology. This would enable accessibility of CDLI data for academic research projects, linguistic research and digital humanities projects as a self-service. As part of this project we plan to offer the data in multiple formats (including XML, RDF, JSON) for the clients thru well documented APIs. 
