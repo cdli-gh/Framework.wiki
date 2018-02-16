@@ -188,6 +188,11 @@ Task:
 #### Possible mentors:
 - Émilie Pagé-Perron
 
+### Other ideas
+- A converter to C-ATF format from multiple other formats such as ORACC-ATF, bdts format, etc.  
+- Implementation in Boostrap of our amazing new UX design  
+
+
 ### Your own project (Bring em' on!)
 We are interested in expanding our technological fathom in processing, analyzing and distributing (including visualization and accessibility) of our catalog and textual derived data. If you have an idea which could be reused either to reproduce your research or enhance further developments in the disciplines of Assyriology, Computational Linguistics or Computer Science, reach out to us and we can work on preparing together a project suitable for you, CDLI and GSoC.
 
