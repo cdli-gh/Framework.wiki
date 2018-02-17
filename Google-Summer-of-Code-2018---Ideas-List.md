@@ -191,6 +191,7 @@ Task:
 ### Other ideas
 - A converter to C-ATF format from multiple other formats such as ORACC-ATF, bdts format, etc.  
 - Implementation in Boostrap of our amazing new UX design  
+- Create a scripted pipeline for the image processing of raw scans of artifacts and scans of line art to the final version images for archival and for display on the web
 
 
 ### Your own project (Bring em' on!)
