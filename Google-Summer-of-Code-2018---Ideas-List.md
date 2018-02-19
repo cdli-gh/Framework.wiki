@@ -9,7 +9,7 @@ CDLI is a collaboration of developers, language scientists, machine learning eng
 
 To follow our research, see [an overview](https://cdli-gh.github.io/research_introduction.html) of the tools we use to track our work.
 
-The CDLI data comprises catalogue and text data that can be downloaded from our [Github data repository](https://github.com/cdli-gh/data), images which can be harvested or obtained on demand (including higher resolution images, for research purposes only) and textual annotations which are currently being prepared by the [MTAAC research team](https://cdli-gh.github.io/mtaac/about/).
+The CDLI offers catalogue and text data that are downloadable from our [Github data repository](https://github.com/cdli-gh/data), image files that can be simply harvested online or obtained on demand (including higher resolution images, for research purposes only), and textual annotations that are currently being prepared by the [MTAAC research team](https://cdli-gh.github.io/mtaac/about/).
 
 ## Potential project ideas
 
@@ -23,35 +23,35 @@ The CDLI data comprises catalogue and text data that can be downloaded from our 
  * [Your own project](#your-own-project-bring-em-on)
 
 ### API for data retrieval on CDLI (easy)
-Since inception, CDLI has endeavored to be a community driven initiative with contributors all around the world. Over the course of time our database has grown and has been extensively used in other projects in various fields of research, including computer science and computational linguistics. Our data is generally accessible to humans but only partially to machines. One of our short term goals is to break ground of data sharing in our field. This would enable accessibility of CDLI data for academic research projects, linguistic research and digital humanities projects as a self-service. Our data must be available to clients in multiple machine-actionable formats, (including XML-RDF,turtle, JSON and csv) through a well documented API. 
+Since its inception, CDLI has endeavored to be a community-driven initiative with global contributors. Over the course of time, our database has grown and been extensively used in other projects in various fields of research, including computer science and computational linguistics. Our data are generally accessible to humans, but only partially to machines. One of our short-term goals is to implement data sharing in our field. This would enable self-service access to CDLI data for academic research projects, particularly linguistic research and digital humanities projects. In this, our data must be available to clients in multiple machine-actionable formats (including XML-RDF,turtle, JSON and csv) through a well documented API. 
 
-This project will be a stepping stone towards providing all of our data as [Linked Open Data](https://hcommons.org/deposits/item/hc:14973/) using the [RDF Format](https://www.w3.org/RDF/). Although Linked Open Data has been applied in fields of humanities, and language sciences however its use in field of Assyriology is almost absent. This would benefit and encourage initiatives like [Modref project](https://hal.archives-ouvertes.fr/hal-01578878/document) (which provides linked data from the CDLI along with two other digital libraries) and the [British Museum Research Space service](http://dlib.nyu.edu/awdl/isaw/isaw-papers/7/) (which includes cuneiform objects). These services offer a [Sparql](https://collection.britishmuseum.org/sparql) endpoint to query their catalogue metadata which is formalized using the [CIDOC-CRM](http://www.cidoc-crm.org/) ontology (An ontology is designed to handle the classification and description of entities). We already have set up a successful proof of concept (paper "in print", May 2018) which will serve as a blue print to integrate the technologies to the CDLI infrastructure.
+This project will be a launch pad to provide all of our data as [Linked Open Data](https://hcommons.org/deposits/item/hc:14973/) using the [RDF Format](https://www.w3.org/RDF/). Although Linked Open Data has been applied in humanities fields and language sciences, its use in the field of Assyriology is almost non-existent. This would benefit and encourage initiatives like [Modref project](https://hal.archives-ouvertes.fr/hal-01578878/document) (providing linked data from the CDLI along with two other digital libraries) and the [British Museum Research Space service](http://dlib.nyu.edu/awdl/isaw/isaw-papers/7/) (including cuneiform text artifacts). These services offer a [Sparql](https://collection.britishmuseum.org/sparql) endpoint to query their catalogue metadata that are formalized using the [CIDOC-CRM](http://www.cidoc-crm.org/) ontology (an ontology is designed to handle the classification and description of entities). We have already set up a successful proof of concept (paper "in print", May 2018), that will serve as a blueprint to integrate the technologies to CDLI's infrastructure.
 
-The scope of the project is to prepare catalogue ( eg. entities like material, provenience, textual genre, museum collection, etc.) and dictionary data output suitable for linking with linked open data. 
+The scope of the project is to prepare catalogue (for example, entities like material, provenience, text genre, museum collection, etc.) and dictionary data output suitable for linking with linked open data. 
 
 #### Outcomes:
 
 Minimal viable product:
-- Understand the catalog and vocabulary data to be made available thru API.
-- Restructure the databases if needed.
-- Design and implement the API and retrieval services. 
+- Understand the catalogue and vocabulary data to be made available through API.
+- Restructure the databases where needed.
+- Design and implement API and retrieval services. 
 - Test throughput and latency requirements.
 - Document the API in github.
 
 If time permits:
-- Design and integration with [electronic Pensylvenia Sumerian Dictionary 1 or 2](http://psd.museum.upenn.edu/epsd/nepsd-frame.html) and/or [British Museum Research Space service](http://dlib.nyu.edu/awdl/isaw/isaw-papers/7/) and/or [Modref project](https://hal.archives-ouvertes.fr/hal-01578878/document)
+- Design and integration with the [electronic Pennsylvania Sumerian Dictionary](http://psd.museum.upenn.edu/epsd/nepsd-frame.html), the [British Museum Research Space service](http://dlib.nyu.edu/awdl/isaw/isaw-papers/7/), and/or the [Modref project](https://hal.archives-ouvertes.fr/hal-01578878/document)
 
 #### Skills required/preferred:
-- Solid understanding of data structures.
+- Firm understanding of data structures.
 - Familiarity with MVC design and PHP.
 - Desire and eagerness to learn service oriented architecture.
-- Interest in Linked open data.
+- Interest in linked open data.
 #### Possible mentors: 
 - Émilie Pagé-Perron
 - Saurabh Trikande
 
 ### Integrating CDLI corpora to CLTK/NLTK (easy)
-This project aims at developing new tools and resources for research with emphasis on re-usability and use of recognized standards. Currently there is no off-the-shelf tool to perform and undertake basic natural language processing tasks on cuneiform transliteration such as calculating average text length, line length, tokens (words, signs) frequencies, etc. Those are the most basic operations one should have access to perform to start evaluating a corpus for further processing and automated analysis.  
+This project seeks to develop new tools and resources for research, with emphasis on re-usability and use of recognized standards. Currently, there is no off-the-shelf tool to perform and undertake basic natural language processing tasks on cuneiform transliterations such as calculating average text length, line length, tokens (words, signs) frequencies, etc. Those are the most basic operations one should have access to in able to start evaluating a corpus for further processing and automated analysis.  
 
 One of the challenges at CDLI is to deal with the fact that the cuneiform corpus is always evolving: we know less about the Sumerian and Akkadian languages than Hindi or Ancient Greek so each new research endeavor brings improvements and is a value addition to the existing corpus. Currently, the [Classical language toolkit](http://cltk.org/)(CLTK) deals with fixed versions of corpora. As part of this project, CLTK needs to be extended to address the particularity of our corpus.
 
