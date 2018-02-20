@@ -50,7 +50,7 @@ If time permits:
 - Émilie Pagé-Perron
 - Saurabh Trikande
 
-### Integrating CDLI corpora to CLTK/NLTK (easy)
+### Integrating CDLI corpora to CLTK/NLTK (easy) *popular*
 This project seeks to develop new tools and resources for research, with emphasis on re-usability and use of recognized standards. Currently, there is no off-the-shelf tool to undertake basic natural language processing tasks on cuneiform transliterations such as calculating average text length, line length, tokens (words, signs) frequencies, etc. Those are the most basic operations one should have access to in able to start evaluating a corpus for further processing and automated analysis.  
 
 One of the challenges at CDLI is to deal with the fact that the cuneiform corpus is always evolving: we know less about the Sumerian and Akkadian languages than we do about Hindi or Ancient Greek, so each new research endeavor brings improvements and adds value to the existing corpus. Currently, the [Classical language toolkit](http://cltk.org/)(CLTK) deals with fixed versions of corpora. As part of this project, CLTK needs to be extended to address the particularity of our corpus.
