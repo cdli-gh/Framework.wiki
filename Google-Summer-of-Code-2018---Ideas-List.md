@@ -139,7 +139,7 @@ The resulting deliverable is a novel visualization system for linguistic annotat
 - Émilie Pagé-Perron
 - Christian Chiarcos
 
-### Granular temporal data management (easy)
+### Granular temporal data management (_Accepted_)
 CDLI is currently improving the complexity of its data model, structuring the data to enable the full leveraging of relationships. One salient classification aspect of cuneiform sources is dating information. Historical periods can be subdivided based on the identification of rulers and corresponding dates provided in the texts. Depending on the period, texts can bear year name(s), month name(s), and day(s). Currently, the date is encoded in a text field of the CDLI catalogue as follows: RN.Y.M.D (Royal name, year [numbers 1ff.], month [numbers 1-13], day [numbers 1-30]). Royal name is spelled in full with conventional English designations, with “--” for lost information, “00” when information was not given by the scribe. Month intercalations were designated by scribes with "min," "the second," or "diri," "extra." A question mark following a space after the full date notation records doubts about any one, or all of the preceding RN.Y.M.D slots. We are considering expanding date information to include dynasty/era.
 
 The candidate's design should accommodate the requirements for an annotation pipeline currently being developed. Annotations providing information about the date should be compatible with processing of preexisting dating information extracted manually and available in catalogue data.
