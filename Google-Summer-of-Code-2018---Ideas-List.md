@@ -158,8 +158,10 @@ Tasks:
 - Familiarity with relational data or structured data, and PHP.
 - Familiarity with HTML and CSS.
 - Familiarity with the Sumerian and Akkadian languages.
-#### Possible mentors:
+#### Mentors:
 - Émilie Pagé-Perron
+- [Jayanth](https://people.stanford.edu/jayanthj/)
+- Saurabh Trikande
 
 ### Temporal and geographic viz (easy)
 CDLI has rich geographical and temporal data at its disposal. Currently, this information is not fully utilized. Although we are working to improve our data schema, there are significant challenges in exploiting the new relationships available.
