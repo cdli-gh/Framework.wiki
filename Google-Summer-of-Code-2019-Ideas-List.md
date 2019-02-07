@@ -60,7 +60,7 @@ A feature to search through combined linguistic annotations and basic display in
 - Familiarity with Sparql.
 #### Possible mentors:
 - Émilie Pagé-Perron
-- Christian Chiarcos
+- Niko Schenk
 
 ### Textual annotations viz (hard)
 As part of the MTAAC project, we are producing rich textual annotations, both manually and automatically. Soon, 68,000 texts will be enriched with morphological, syntactic and semantic annotations. Those annotations are stored in CDLI-CoNLL format and exploitable in RDF format to be manipulated as a graph. GraphViz enables the visualisation of graph data by generating svg images. As an intermediary, the dot language is ideal to simplify the notation of the visual representation of a graph. This technology must be integrated into the CDLI platform to enable users to visualize linguistic information about the texts at hand for research and teaching purposes.
