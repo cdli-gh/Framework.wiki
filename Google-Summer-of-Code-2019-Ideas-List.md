@@ -17,6 +17,7 @@ The CDLI offers catalogue and text data that are downloadable from our [Github d
  * [Multiple layer annotations querying](#multiple-layer-annotations-querying-hard)
  * [RDF Textual annotations visualization using dot and GraphViz](#textual-annotations-viz-hard)
  * [Temporal and geographic viz](#temporal-and-geographic-viz-easy)
+ * [Neural Machine Translation for Sumerian and English](#neural-sum-eng-hard)
  * [Your own project](#your-own-project-bring-em-on)
 
 ### Computer vision challenge for the cuneiform script (hard) *very popular*
@@ -108,6 +109,37 @@ Task:
 - A converter to C-ATF format from multiple other formats such as ORACC-ATF, BDTNS format, etc.  
 - Implementation in Bootstrap of our new UX design.  
 - Create a scripted pipeline for processing of raw scans of artifacts and scans of line art to the final version images for archival storage and web display.
+
+
+### Neural Machine Translation for Sumerian/English 
+As part of the MTAAC project, we host a small collection of aligned English-Sumerian phrase pairs. 
+Your task is to train a neural network-based encode-decoder architecture for English-Sumerian Machine Translation
+in order to support experts in cuneiform studies with automated translations.
+
+Getting started: 
+- Open NMT: (http://opennmt.net/)
+- Link to sentence-aligned data: TODO
+
+
+#### Your Tasks & Desired (Minimum) Outcomes:   
+
+- Implement a neural network-based encoder-decoder framework for Sumerian/English bidirectional machine translation.
+- Train and evaluate different models and architectures on standard train/development/test splits.
+- Experiment with all possible hyperparameter settings to obtain the best performance.
+- Experiment with different embedding representations.
+- Visualize learning behaviour of the models.
+- Perform a quantitative and qualitative evaluation of the translations.
+- Visualize the attention activity of the model.
+- Develop techniques to augment the sparse training data by semi supervised data acquisition in order to boost the overall performance of the trained models. 
+
+#### Skills required/preferred: 
+- Familiarity with Python, Keras, 
+- Familiarity with (deep) neural networks, RNNs, LSTMs, CNNs
+
+#### Possible mentors:
+- Émilie Pagé-Perron
+- Niko Schenk
+
 
 
 ### Your own project (bring 'em on!)
