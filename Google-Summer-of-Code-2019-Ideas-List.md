@@ -17,7 +17,7 @@ The CDLI offers catalogue and text data that are downloadable from our [Github d
  * [Multiple layer annotations querying](#multiple-layer-annotations-querying-hard)
  * [RDF Textual annotations visualization using dot and GraphViz](#textual-annotations-viz-hard)
  * [Temporal and geographic viz](#temporal-and-geographic-viz-easy)
- * [Neural Machine Translation for Sumerian and English](#neural-sum-eng-hard)
+ * [Neural Machine Translation for Sumerian and English](#neural-machine-translation-for-sumerian-english-hard)
  * [Your own project](#your-own-project-bring-em-on)
 
 ### Computer vision challenge for the cuneiform script (hard) *very popular*
@@ -111,7 +111,7 @@ Task:
 - Create a scripted pipeline for processing of raw scans of artifacts and scans of line art to the final version images for archival storage and web display.
 
 
-### Neural Machine Translation for Sumerian/English 
+### Neural Machine Translation for Sumerian English (hard)
 As part of the MTAAC project, we host a small collection of aligned English-Sumerian phrase pairs. 
 Your task is to train a neural network-based encode-decoder architecture for English-Sumerian Machine Translation
 in order to support experts in cuneiform studies with automated translations.
