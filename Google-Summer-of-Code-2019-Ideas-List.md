@@ -132,8 +132,11 @@ Getting started:
 - Develop techniques to augment the sparse training data by semi supervised data acquisition in order to boost the overall performance of the trained models. 
 
 #### Skills required/preferred: 
-- Familiarity with Python, Keras, 
-- Familiarity with (deep) neural networks, RNNs, LSTMs, CNNs
+- Familiarity with Python
+- Familiarity with deep learning libraries, keras, tensorflow.
+- Familiarity with (deep) neural networks, RNNs, LSTMs, CNNs, hyperparameters, stochastic optimization methods.
+- Familiarity with training and evaluating statistical language models.
+- Knowledge of visualization techniques for model evaluation.
 
 #### Possible mentors:
 - Émilie Pagé-Perron
