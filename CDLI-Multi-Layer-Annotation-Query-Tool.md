@@ -1,4 +1,5 @@
 
+
 # Multi-Layer Annotation Query Tool - GSoC 2019 with CDLI
 In this summer I worked with CDLI to build a Multi-Layer Annotation Query Tool. Using this tool, Multi-Layered Annotated data can be queried easily. 
 
@@ -19,7 +20,7 @@ The objective of the project was to build a tool so that corpus with multiple la
 ## About the project
 In a Linguistic Corpus, we usually have annotations for the data so that we can understand the data. But as we progress, it is extended to multiple layers of annotations for the same data. These multiple annotations provide different aspects of information about the same data. With the increase in the number of layers of annotation, it becomes highly difficult to search by specifying various conditions for this type of data. 
 
-[CQP4RDF](https://github.com/acoli-repo/cqp4rdf/) can make querying the data over multiple layers of annotations quite easy. The annotation files are converted to RDF files using which the annotation Graph is constructed and then the data is queried over the graph using SPARQL which is a query language used to query over a graph. Seeing the difficulty of the SPARQL language, our tool uses the syntax of CQL(Corpus Query Language) commonly used to query the corpus. CQL is easy to understand and therefore used to build the query. SPARQL is widely used to query over the graph. CQP4RDF builds the bridge between both of them. The CQL query is then converted to SPARQL which would then query over the graph of the annotations which we have using the files.
+[CQP4RDF](https://github.com/acoli-repo/cqp4rdf/) can make querying the data over multiple layers of annotations quite easy. The annotation files are converted to RDF files using which the annotation Graph is constructed and then the data is queried over the graph using SPARQL which is a query language used to query over a graph. Seeing the difficulty of the SPARQL language, our tool uses the syntax of CQP(Corpus Query Processor) commonly used to query the corpus. CQP is easy to understand and therefore used to build the query. SPARQL is widely used to query over the graph. CQP4RDF builds the bridge between both of them. The CQP query is then converted to SPARQL which would then query over the graph of the annotations which we have using the files.
 
 Also, with the responsive GUI for the query generator tool, it would be really easy to build the CQP query and query the corpus. It would be really easy even for non-technical professionals to build the CQP query. Also, the CQP4RDF tool has been generalized so that it can be easily configured to any other corpus with any other field.    
 
@@ -80,7 +81,7 @@ Also, with the responsive GUI for the query generator tool, it would be really e
     - The proximity between words can also be defined.
     - Queries can be generated which can even query in the semantic tree of a sentence.
 - #### Limitations
-    - One of the limitations of the project is that we have broken the rule for CQP. This was done to decrease the complexity of the tool and ease of the user. By default, the words in CQL are sequential and are in order. But we have removed this constraint and the words are not in relation. Instead, if the words have to be linearly linked then a `nextWord` dependency in the dependency section. This process has been automated in the Query Generator GUI which automatically adds the `nextWord` dependency. For eg:-
+    - One of the limitations of the project is that we have broken the rule for CQP. This was done to decrease the complexity of the tool and ease of the user. By default, the words in CQP are sequential and are in order. But we have removed this constraint and the words are not in relation. Instead, if the words have to be linearly linked then a `nextWord` dependency in the dependency section. This process has been automated in the Query Generator GUI which automatically adds the `nextWord` dependency. For eg:-
     - `[conll:UPOSTAG="NOUN"] [conll:UPOSTAG="VERB"]` in CQP means a NOUN followed by a VERB.
     - `[conll: UPOSTAG="NOUN"] [conll: UPOSTAG="VERB"]` in our tool means a sentence with NOUN and VERB with no linear dependency.
     - If we want them to be continuous, then a dependency has to be added. `w1:[conll:UPOSTAG="NOUN"] w2:[conll:UPOSTAG="VERB"] :: (w1.nif:nextWord=w2)` means NOUN followed by a VERB.
