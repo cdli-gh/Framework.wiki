@@ -76,7 +76,7 @@ Through this project, temporal and geographical data are presented to users in a
 - Added tooltip to Bar and Donut Chart
 - Document the code
 - Change the radial scale of the Radar chart
-- Add noscript fallback images and texts to be displayed when js is disabled
+- Add `noscript` fallback images and texts to be displayed when js is disabled
 - Sort periods in the line chart
 
 ## Results
