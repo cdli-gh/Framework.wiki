@@ -27,7 +27,7 @@ Also, with the responsive GUI for the query generator tool, it would be really e
 ## Team
 - [Sagar](https://github.com/sagar-sehgal) - Student Developer
 - [Max Ionov](https://github.com/max-ionov) - Mentor
-- [Ilya Khaith](https://uni-frankfurt.academia.edu/IlyaKhait) - Mentor
+- [Ilya Khait](https://uni-frankfurt.academia.edu/IlyaKhait) - Mentor
 
 ## Technologies Used
 - SPARQL
