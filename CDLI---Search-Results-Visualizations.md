@@ -79,9 +79,13 @@ Through this project, temporal and geographical data are presented to users in a
 - Add noscript fallback images and texts to be displayed when js is disabled
 - Sort periods in the line chart
 
+### Results
+
 ### Contributions
 - Link to my PRs goes here
 - But, Our GitLab repo is private. How can I include those links???
+
+### Bonus tasks
 
 ### Strengths and limitations
 
