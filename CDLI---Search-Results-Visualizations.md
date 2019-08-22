@@ -105,8 +105,12 @@ Through this project, temporal and geographical data are presented to users in a
 ![Advanced Search Results](https://github.com/cdli-gh/images/blob/master/advanced%20search/advanced%20search.png)
 
 ## Contributions
-- Link to my PRs goes here
-- But, Our GitLab repo is private. How can I include those links???
+My major contributions during GSoC can be found in the following links
+* https://gitlab.com/cdli/framework/merge_requests/21
+* https://gitlab.com/cdli/framework/merge_requests/17
+* https://gitlab.com/cdli/framework/merge_requests/16
+
+Some other contributions can be found [here](https://gitlab.com/cdli/framework/merge_requests?scope=all&utf8=%E2%9C%93&state=merged&author_username=amaaniqbal).
 
 ## Bonus tasks
 
