@@ -133,5 +133,9 @@ This GSoC project will help the CDLI users in getting a quick and clear understa
 The ability to statistically visualize a very large historical corpus will also aid CDLI in garnering further interest from academics and general audiences.
 
 ## Future plans
+I plan to be a long-time contributor to CDLI and wish to mentor the organization in coming year events if given the opportunity. I would also be available in case any help is required with further improving my current project or in general with any task which falls under any of my areas of expertise. 
 
 ## Experience
+I had an amazing experience during GSoC 2019 with CDLI. My mentors were very helpful and supportive. They guided me with whatever help I required and suggested various ways in which I could improve my work so that it can be helpful to a large number of CDLI users including those who are differently-abled. 
+
+Further, I also learned a lot about D3.js and most of the related things which can be done with the power of D3.js.
