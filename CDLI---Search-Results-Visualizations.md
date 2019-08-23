@@ -59,7 +59,7 @@ Through this project, temporal and geographical data are presented to users in a
 - Make the table in artifacts page responsive (not a viz task)
 
 ### Week 10
-- Due to the addition of some components to the map, most of the work of the last week came to this Bonus week
+- Complete the addition of remaining components to the map
 - Integrate all the viz into the advanced search results page
 
 ### Week 11
