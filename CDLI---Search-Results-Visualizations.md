@@ -119,6 +119,13 @@ Some other contributions can be found [here](https://gitlab.com/cdli/framework/m
 * Add Select dropdown feature to toggle between different categories in the Line Chart
 
 ## Strengths and limitations
+In this GSoC project, 6 different visualizations along with a general stats page have been constructed, all of which are responsive to screen sizes. Appropriate fallback images together with a friendly text message had also been added to be displayed when a user has disabled JavaScript, which is a requirement to toggle all the visualizations since they are built on top of D3.js, a JavaScript Library.
+
+Apart from that, few selections of attributes combination have also been specified as a `select` dropdown in the Line Chart and the Choropleth Map so that our users can view different combinations of attributes in the same visualization easily.
+
+Although the queries to retrieve data from the database are optimized in the best way possible from my side, there is still a scope of little improvements by minimizing the time and space tradeoffs at a few places for one or two visualizations.
+
+Further, the set of attributes used currently can only explain the information about certain categories of data selected to be used on the visualization via the voting done on this [Google form](https://docs.google.com/forms/d/13gl6IEAslV6nRi_9c-Ay7lcTZfST9iYG5rxKgE83-C0/). It would be better to try other remaining attributes available in our CDLI database too in order to provide more information to our users in a visual, easy and interactive way. 
 
 ## Usecases
 
