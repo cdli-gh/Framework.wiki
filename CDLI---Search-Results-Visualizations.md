@@ -113,6 +113,10 @@ My major contributions during GSoC can be found in the following links
 Some other contributions can be found [here](https://gitlab.com/cdli/framework/merge_requests?scope=all&utf8=%E2%9C%93&state=merged&author_username=amaaniqbal).
 
 ## Bonus tasks
+* Revamp UI of the framework
+* Develop Bar Chart
+* Add Zoom In/Out and Reset feature to the Choropleth Map
+* Add Select dropdown feature to toggle between different categories in the Line Chart
 
 ## Strengths and limitations
 
