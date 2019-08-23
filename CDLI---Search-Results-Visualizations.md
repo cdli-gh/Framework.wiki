@@ -128,6 +128,9 @@ Although the queries to retrieve data from the database are optimized in the bes
 Further, the set of attributes used currently can only explain the information about certain categories of data selected to be used on the visualization via the voting done in this [Google form](https://docs.google.com/forms/d/13gl6IEAslV6nRi_9c-Ay7lcTZfST9iYG5rxKgE83-C0/). It would be better to try other remaining attributes available in our CDLI database too in order to provide more information to our users in a visual, easy and interactive way. 
 
 ## Usecases
+This GSoC project will help the CDLI users in getting a quick and clear understanding of the information about the artifacts related to their searches. The visualizations will help the user in analyzing large volumes of artifacts related data in an understandable and coherent way, which in turn helps them draw conclusions and insights without going through entire data which is almost impossible (as we currently have 334,540 artifacts and 1,538,442 publications). This will save the time of visitors to our site and help them identify emerging trends in the data. Without these graphical representations, relationships & patterns within digital assets and highly correlated parameters cannot be identified. Also, the human brain tends to process visual information far more easily than written information, providing faster comprehension of relationships and longer remembrance of data statistics.
+
+The ability to statistically visualize a very large historical corpus will also aid CDLI in garnering further interest from academics and general audiences.
 
 ## Future plans
 
