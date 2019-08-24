@@ -5,6 +5,7 @@ The project aims to build and train a neural network-based encode-decoder archit
 ## Team
 
 Ravneet Punia - Student Developer
+
 Niko Schenk - Mentor
 
 ## Objective Completed
