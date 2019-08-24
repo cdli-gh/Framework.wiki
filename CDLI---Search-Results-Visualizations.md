@@ -20,28 +20,41 @@ Through this project, temporal and geographical data are presented to users in a
 6. Document the entire code written during GSoC 2019
 7. Add `noscript` fallbacks to be displayed when js is disabled
 
-
 ## Results
 ### Stats Page
 ![Stats Page](https://github.com/cdli-gh/images/blob/master/stats/stats.png)
 
+***
+
 ### Bar Chart
 ![Bar Chart](https://github.com/cdli-gh/images/blob/master/viz/bar.png)
+
+***
 
 ### Donut Chart
 ![Donut Chart](https://github.com/cdli-gh/images/blob/master/viz/donut.png)
 
+***
+
 ### Radar Chart
 ![Radar Chart](https://github.com/cdli-gh/images/blob/master/viz/radar.png)
+
+***
 
 ### Line Chart
 ![Line Chart](https://github.com/cdli-gh/images/blob/master/viz/line.png)
 
+***
+
 ### Dendrogram Chart
 ![Dendrogram Chart](https://github.com/cdli-gh/images/blob/master/viz/dendrogram.png)
 
+***
+
 ### Choropleth Map
 ![Choropleth Map](https://github.com/cdli-gh/images/blob/master/viz/choropleth.png)
+
+***
 
 ### Advanced Search Results
 ![Advanced Search Results](https://github.com/cdli-gh/images/blob/master/advanced%20search/advanced%20search.png)
