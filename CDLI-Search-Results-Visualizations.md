@@ -96,3 +96,7 @@ I plan to be a long-time contributor to CDLI and wish to mentor the organization
 I had an amazing experience during GSoC 2019 with CDLI. My mentors were very helpful and supportive. They guided me with whatever help I required and suggested various ways in which I could improve my work so that it can be helpful to a large number of CDLI users including those who are differently-abled. 
 
 Further, I also learned a lot about D3.js and most of the related things which can be done with the power of D3.js.
+
+## Team
+* Developer - [Amaan Iqbal](https://www.amaaniqbal.com)
+* Mentors - Émilie Pagé-Perron, Rune Rattenborg, Shraddha Manchekar
