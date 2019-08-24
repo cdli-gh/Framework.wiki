@@ -23,6 +23,4 @@ Niko Schenk - Mentor
 2. Making bidirectional Model, Sumerian to English as well as English to Sumerian
 3. Publishing a research paper about the current implementation.
 
-## Possible 
-
 ### Link for the Source Code: https://github.com/cdli-gh/Machine-Translation
