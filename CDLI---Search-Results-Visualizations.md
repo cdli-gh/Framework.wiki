@@ -78,6 +78,8 @@ In this GSoC project, 6 different visualizations along with a general stats page
 
 Apart from that, few selections of attributes combination have also been specified as a `select` dropdown in the Line Chart and the Choropleth Map so that our users can view different combinations of attributes in the same visualization easily.
 
+Besides that, an important aspect of this project is that the code is written in a very modular way so that it can easily be generalized to new attributes without many difficulties.
+
 Although the queries to retrieve data from the database are optimized in the best way possible from my side, there is still a scope of little improvements by minimizing the time and space tradeoffs at a few places for one or two visualizations.
 
 Further, the set of attributes used currently can only explain the information about certain categories of data selected to be used on the visualization via the voting done in this [Google form](https://docs.google.com/forms/d/13gl6IEAslV6nRi_9c-Ay7lcTZfST9iYG5rxKgE83-C0/). It would be better to try other remaining attributes available in our CDLI database too in order to provide more information to our users in a visual, easy and interactive way. 
