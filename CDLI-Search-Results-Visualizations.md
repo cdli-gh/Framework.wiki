@@ -99,4 +99,4 @@ Further, I also learned a lot about D3.js and most of the related things which c
 
 ## Team
 * Developer - [Amaan Iqbal](https://www.amaaniqbal.com)
-* Mentors - Émilie Pagé-Perron, [Rune Rattenborg](https://katalog.uu.se/profile/?id=N18-1120), Shraddha Manchekar
+* Mentors - [Émilie Pagé-Perron](mailto:epp@ucla.edu), [Rune Rattenborg](https://katalog.uu.se/profile/?id=N18-1120), Shraddha Manchekar
