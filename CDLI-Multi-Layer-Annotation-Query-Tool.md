@@ -41,32 +41,27 @@ Also, with the responsive GUI for the query generator tool, it would be really e
 - HTML
 
 ## Important Links
-- Query generator
-    - https://github.com/cdli-gh/Multilayer-Annotation-Query-Tool (repo)
-    - https://cdli-gh.github.io/Multilayer-Annotation-Query-Tool/ (demo link)
-- CQP4RDF
-    - https://github.com/acoli-repo/cqp4rdf
-- CDLI instance of CQP4RDF
-    - https://github.com/cdli-gh/cqp4rdf
+- [Query Generator Repository](https://github.com/cdli-gh/Multilayer-Annotation-Query-Tool)
+- [Query Generator Demo](https://cdli-gh.github.io/Multilayer-Annotation-Query-Tool/)
+- [CQP4RDF](https://github.com/acoli-repo/cqp4rdf)
+- [CDLI instance of CQP4RDF](https://github.com/cdli-gh/cqp4rdf)
      
 ## Contributions
 - My main task for the summer was to build the Query Builder GUI for the CQP Query. It can be seen here:-
-    - https://github.com/cdli-gh/Multilayer-Annotation-Query-Tool/
-    - The tutorial for using the GUI can be seen here:- **LINK HERE**
+    - [Github Repository of the Query Builder](https://github.com/cdli-gh/Multilayer-Annotation-Query-Tool/)
+    - [Tutorial for Query Generator GUI](https://github.com/cdli-gh/Multilayer-Annotation-Query-Tool/blob/master/TUTORIAL.md)
 - This Query Builder was integrated with the CQP4RDF project. The CQP4RDF project was made more configurable and was also dockerized. My contributions to CQP4RDF can be seen here:-
-    -  https://github.com/acoli-repo/cqp4rdf/pulls?utf8=%E2%9C%93&q=author%3Asagar-sehgal (All PRs)
+    -  [My Pull Requests](https://github.com/acoli-repo/cqp4rdf/pulls?utf8=%E2%9C%93&q=author%3Asagar-sehgal)
  - Since the CQP4RDF, is a generalized version, a version specifically for CDLI was developed. The link for the CDLI version repository is:-
-     - https://github.com/cdli-gh/cqp4rdf
+     - [CDLI Instance of CQP4RDF](https://github.com/cdli-gh/cqp4rdf)
 - Also, the CDLI version of CQP4RDF has been integrated with CDLI framework. The link for the PR is:- **LINK HERE**
 - Improving the CDLI-CoNLL-to-CoNLLU-Converter tool 
-    - **Issues**
-        - https://github.com/cdli-gh/CDLI-CoNLL-to-CoNLLU-Converter/issues?utf8=%E2%9C%93&q=is%3Aissue+author%3Asagar-sehgal 
-    - **Pull Requests**
-        - https://github.com/cdli-gh/CDLI-CoNLL-to-CoNLLU-Converter/pulls?q=is%3Apr+author%3Asagar-sehgal
+    - [Issues](https://github.com/cdli-gh/CDLI-CoNLL-to-CoNLLU-Converter/issues?utf8=%E2%9C%93&q=is%3Aissue+author%3Asagar-sehgal) 
+    - [Pull Requests](https://github.com/cdli-gh/CDLI-CoNLL-to-CoNLLU-Converter/pulls?q=is%3Apr+author%3Asagar-sehgal)
 - Some of the contributions in the data with CDLI:-
-     - https://github.com/cdli-gh/mtaac_gold_corpus/pull/5
+     - [Some corrections in data](https://github.com/cdli-gh/mtaac_gold_corpus/pull/5)
 -  Making the installation of the framework easy, installation instructions were added:- 
-     - https://gitlab.com/cdli/framework/merge_requests/11
+     - [Pull Rquest](https://gitlab.com/cdli/framework/merge_requests/11)
 
 ## Strengths and Limitations
 - #### Strengths
