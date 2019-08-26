@@ -48,7 +48,7 @@ The goal of the project involves developing a system:
 - The main deciding factor for the model to recognise cuneiform characters is it's shape. Currently 78 cuneiform signs were manually cropped from cuneiform svg line drawings from CDLI's [downloads](). These signs were then augmented using the following operations: elastic distortion, scaling in x or y(stretching), and rotation. The problem is these operations are not applied for individual wedges, but for the whole sign. But in many real cases for a particular cuneiform sign, wedge shapes could be drastically different even for the same wedge class across different cuneiform tablets.
   A method that could take care of this problem (augment in svg format?) could help the model learn better ie; create more variations for individual characters.
 
-- Apply a cuneiform language model to improve the detection as described above.
+- Apply a cuneiform language model to improve the detection as described in the about section.
 
 ## Future Plans 
 
