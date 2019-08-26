@@ -10,7 +10,7 @@ I formulated my project as an object (line/sign) detection and classification ta
 
 Firstly ad-hoc/traditional image processing techniques were used for line and sign detection. It works relatively well for line detection on clean and properly scribed cuneiform tablets. But it is not good for Sign detection (ridge detection and connect components). It is very complex to make image processing techniques understand which wedges belong to which cuneiform signs.
 
-I then looked at object detection models that would help with character detection. Most of the high performance state of the art object detection models are supervised which required labelled datasets. CDLI did not have annotated 2d images (class names with coordinates) and manually annotating them would take a lot of time. To take care of this I created synthetic cuneiform images with annotations that looked as realistically as possible which was then used for training the model.
+I then looked at object detection models that would help with character detection. Most of the high performance state of the art object detection models are supervised which required labelled datasets. CDLI did not have annotated 2d images (class names with coordinates) and manually annotating them would take a lot of time. To take care of this I created synthetic cuneiform images with annotations that looked as realistically as possible which was then used for training the model. A blender script was developed to automate this process. 
 
 The goal of the project involves developing a system:
 1. That takes as input: Cuneiform transliterated text and image to generate segments equivalent to the number of lines of transliteration. Appropriate segment indexing should enable us to further map the text and segments. 
@@ -22,7 +22,7 @@ The goal of the project involves developing a system:
 - Generating synthetic cuneiform images using the templates on blender.
 - Detecting lines containing cuneiform characters on 2d images.
   - Detection using ad-hoc/traditional image processing techniques.
-  - Detection using deep learning based techniques (Mask-RCNN)
+  - Detection using deep learning based techniques ([Mask-RCNN](https://github.com/matterport/Mask_RCNN))
   - Mapping cuneiform image line to corresponding transliterated text line (currently only works when supplied with individual atf files and hence not pushed. Need to make it work with pyoracc on cdliatf_unblocked.atf)
 - Detecting individual cuneiform characters on 2d images using deep learning techniques.  
 
@@ -41,7 +41,7 @@ The goal of the project involves developing a system:
 ## Important Links
 
 - [Wiki link for more detailed explanation of the methods used](https://github.com/cdli-gh/Cuneiform-OCR/wiki)
-- [CODE LINK](https://github.com/cdli-gh/Cuneiform-OCR)
+- ## [CODE LINK](https://github.com/cdli-gh/Cuneiform-OCR)
 
 ## Possible Improvements 
 
