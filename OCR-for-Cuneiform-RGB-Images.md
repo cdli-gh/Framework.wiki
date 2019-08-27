@@ -28,7 +28,7 @@ The goal of the project involves developing a system:
 
 ## Team
 - Vishal - Student Developer
-- [Jayanth Jaiswal](https://github.com/jayanthjaiswal) - Mentor
+- [Jayanth](https://github.com/jayanthjaiswal) - Mentor
 - [Ilya Khait](https://uni-frankfurt.academia.edu/IlyaKhait) - Mentor
 
 ## Technologies Used
