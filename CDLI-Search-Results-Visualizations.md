@@ -5,6 +5,14 @@ CDLI has rich geographical and temporal data at its disposal. Previously, this i
 
 Through this project, temporal and geographical data are presented to users in an interactive manner, giving them a new way to browse and discover information. The temporal and geographical data are coupled with other information such as text genre, language, region in which they were discovered and periods, and displayed through D3.js, a JavaScript library for producing dynamic, interactive data visualizations in web browsers.
 
+## Contributions
+My major contributions during GSoC can be found in the following links
+* https://gitlab.com/cdli/framework/merge_requests/21
+* https://gitlab.com/cdli/framework/merge_requests/17
+* https://gitlab.com/cdli/framework/merge_requests/16
+
+Some other contributions can be found [here](https://gitlab.com/cdli/framework/merge_requests?scope=all&utf8=%E2%9C%93&state=merged&author_username=amaaniqbal).
+
 ## Objectives Accomplished
 1. Create Pluggable visualizations for search results using D3.js
     * Bar Chart
@@ -58,14 +66,6 @@ Through this project, temporal and geographical data are presented to users in a
 
 ### Advanced Search Results
 ![Advanced Search Results](https://github.com/cdli-gh/images/blob/master/advanced%20search/advanced%20search.png)
-
-## Contributions
-My major contributions during GSoC can be found in the following links
-* https://gitlab.com/cdli/framework/merge_requests/21
-* https://gitlab.com/cdli/framework/merge_requests/17
-* https://gitlab.com/cdli/framework/merge_requests/16
-
-Some other contributions can be found [here](https://gitlab.com/cdli/framework/merge_requests?scope=all&utf8=%E2%9C%93&state=merged&author_username=amaaniqbal).
 
 ## Bonus tasks
 * Revamp UI of the framework
