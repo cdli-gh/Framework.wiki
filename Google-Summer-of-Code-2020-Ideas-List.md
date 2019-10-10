@@ -1,0 +1,91 @@
+On this page you will find project ideas for applications to the Google Summer of Code 2019. We encourage creativity; applicants are welcome to propose their own ideas in CDLI realm.
+
+## About the Cuneiform Digital Library Initiative
+The Cuneiform Digital Library Initiative (CDLI) is driven by the mission to enable collection, preservation and accessibility of information— image files, textual annotation, and metadata—concerning all ancient Near Eastern artifacts inscribed with cuneiform. With over 334,000 artifacts in our catalogue, we house information about approximately two-thirds of all sources from cuneiform collections around the world. Our data are publicly available at https://cdli.ucla.edu, and our audience comprises primarily scholars, students, museum staff, and informal learners. 
+
+Through its long history, CDLI is now integral to the Assyriological discipline fabric itself. It is used as a tertiary source, a data hub and a research data repository. Based on Google Analytics reports, CDLI's website is visited on average by 3,000 monthly users in 10,000 sessions and 100,000 pageviews. 78% of these users are recurring visitors. The majority of users access CDLI collections and associated tools seeking information about a specific text or group of texts; insofar as these are available to us, CDLI has authoritative records about where the physical document is currently located, when and where is was originally created and deposited in ancient times, what is inscribed on the artifact and where it has been published. Search results display artifact images and associated linguistic annotations when available.
+
+CDLI is a collaboration of developers, language scientists, machine learning engineers and cuneiform specialists who are creating a software infrastructure to process and analyze curated data. To this effect, we are actively developing two projects: [Framework Update](https://cdli.ucla.edu/?q=news/cdli-core-update) and [Machine Translation and Automated Analysis of Cuneiform Languages](https://cdli-gh.github.io/mtaac/). As part of these endeavors, we are building a natural language processing platform to empower specialists of ancient languages to undertake translation of Sumerian language texts, thus enabling data-driven study of the languages, culture, history, economy and politics of ancient Near Eastern civilizations. In this platform we are focusing on data normalization using Linked Open Data to foster best practices in data exchange, standardization and integration with other projects in digital humanities and computational philology.
+
+The CDLI offers catalogue and text data that are downloadable from our [Github data repository](https://github.com/cdli-gh/data), image files that can be simply harvested online or obtained on demand (including higher resolution images, for research purposes only), and textual annotations that are currently being prepared by the [MTAAC research team](https://cdli-gh.github.io/mtaac/about/).  
+
+See our issues tracker so see what is going on at CDLI
+https://gitlab.com/cdli/framework/issues
+
+
+
+## Potential project ideas
+
+* [Accessibility audit and enhancement](#accessibility-audit-and-enhancement)
+* [Revamp CDLI tablet apps (Apple and Android)] (#revamp-cdli-tablet-apps-apple-and-android)
+*
+*
+*
+* [Your own project](#your-own-project-bring-em-on)
+
+
+### Accessibility audit and enhancement
+CDLI has been spending a lot of energy on developing it's new Framework to share it's data and tools to the public. One thing we are concerned about is the overall accessibility of the information we share. The concern is to make sure we can cater do differently abled users: be it in terms of vision, steadiness of hand, cognition, etc.
+
+The Framework repo is https://gitlab.com/cdli/framework  
+branch: phoenix/develop
+
+
+Outcomes:
+The student's deliverable would come in two parts: a complete audit of the cdli interface, and the implementation of changes in the code and interface to increase accessibility where possible, based on the audit. Most pages should hit A in the WCAG ladder, and AA in other cases.
+
+
+Skills required/preferred:
+- Some knowledge or interest in researching accessibility standards
+- Proficiency in HTML/CSS (we use Bootstrap 4 with sass)
+- Some basic knowledge of PHP
+- Strong interest in UX/UI
+- Detailed oriented
+
+Possible mentors:
+Émilie Pagé-Perron (epp@ucla.edu)
+
+
+### Revamp CDLI tablet apps (Apple and Android)
+CDLI always tries to find new ways to reach out to different and varied audiences. One way we do this is through our mobile application which provide daily
+
+Read more about CDLI Tablet here: https://cdli.ucla.edu/?q=cdli-tablet
+
+####Current repo links:
+https://github.com/cdli-gh/CDLI-Android-Application  
+https://github.com/cdli-gh/ios-cdli-tablet  
+https://github.com/cdli-gh/flutter_app  
+
+####App stores links:
+https://play.google.com/store/apps/details?id=com.cdlisolutions.cdli.cdlitablet  
+https://apps.apple.com/us/app/cdli-tablet/id636437023?ls=1  
+
+
+####Outcomes:
+After choosing an open-source UI software development kit such as Flutter or React Native, the student will develop a new version of our mobile applications that will include actual existing functionalities. Extra new functionalities will be decided upon with mentor and can be implemented if there is enough time.
+
+
+Skills required/preferred:
+- Experience in coding mobile apps
+- Experience with UI/UX
+- Loves beautiful design and immersive experiences
+
+Possible mentors:
+Ilya Khait (ekh.itd@gmail.com)
+
+
+
+### Other ideas
+- A converter to C-ATF format from multiple other formats such as ORACC-ATF, BDTNS format, etc.  
+- Implementation in Bootstrap of our new UX design.  
+- Create a scripted pipeline for processing of raw scans of artifacts and scans of line art to the final version images for archival storage and web display.
+
+
+
+
+
+
+### Your own project (bring 'em on!)
+We are interested in expanding our technological capabilities in processing, analyzing and distributing (including visualization and accessibility) our catalogue and textual derived data. If you have an idea that could be reused either to reproduce your research or enhance further developments in the disciplines of Assyriology, Computational Linguistics or Computer Science, reach out to us and we can work together on preparing a project suitable for you, CDLI and GSoC.
+
+cdli@ucla.edu
