@@ -17,8 +17,8 @@ https://gitlab.com/cdli/framework/issues
 ## Potential project ideas
 
 * [Accessibility audit and enhancement](#accessibility-audit-and-enhancement)
-* [Revamp CDLI tablet apps (Apple and Android)] (#revamp-cdli-tablet-apps-apple-and-android)
-*
+* [Revamp CDLI tablet apps (Apple and Android)](#revamp-cdli-tablet-apps-apple-and-android)
+* [Text editor for ATF cuneiform]
 *
 *
 * [Your own project](#your-own-project-bring-em-on)
@@ -73,6 +73,10 @@ Skills required/preferred:
 Possible mentors:
 Ilya Khait (ekh.itd@gmail.com)
 
+### Wraping up and integration of our Text editor for ATF cuneiform
+Intro
+Outcomes
+Skills required/preferred
 
 
 ### Other ideas
