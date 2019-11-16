@@ -1,4 +1,9 @@
-On this page you will find project ideas for applications to the Google Summer of Code 2019. We encourage creativity; applicants are welcome to propose their own ideas in CDLI realm.
+On this page you will find project ideas for applications to the Google Summer of Code 2020. We encourage creativity; applicants are welcome to propose their own ideas in CDLI realm.
+
+At the end of the summer, we need to instantiate our new Framework (beta version) for testing by users. *Any project that help us get there will have priority.* Domains of development concern design implementation, functionalities implementation (mostly PHP but some Python tasks), deployment scripts improvement and testing, etc. 
+
+See our issues tracker so see what is going on at CDLI https://gitlab.com/cdli/framework/issues
+
 
 ## About the Cuneiform Digital Library Initiative
 The Cuneiform Digital Library Initiative (CDLI) is driven by the mission to enable collection, preservation and accessibility of information— image files, textual annotation, and metadata—concerning all ancient Near Eastern artifacts inscribed with cuneiform. With over 334,000 artifacts in our catalogue, we house information about approximately two-thirds of all sources from cuneiform collections around the world. Our data are publicly available at https://cdli.ucla.edu, and our audience comprises primarily scholars, students, museum staff, and informal learners. 
@@ -8,10 +13,6 @@ Through its long history, CDLI is now integral to the Assyriological discipline 
 CDLI is a collaboration of developers, language scientists, machine learning engineers and cuneiform specialists who are creating a software infrastructure to process and analyze curated data. To this effect, we are actively developing two projects: [Framework Update](https://cdli.ucla.edu/?q=news/cdli-core-update) and [Machine Translation and Automated Analysis of Cuneiform Languages](https://cdli-gh.github.io/mtaac/). As part of these endeavors, we are building a natural language processing platform to empower specialists of ancient languages to undertake translation of Sumerian language texts, thus enabling data-driven study of the languages, culture, history, economy and politics of ancient Near Eastern civilizations. In this platform we are focusing on data normalization using Linked Open Data to foster best practices in data exchange, standardization and integration with other projects in digital humanities and computational philology.
 
 The CDLI offers catalogue and text data that are downloadable from our [Github data repository](https://github.com/cdli-gh/data), image files that can be simply harvested online or obtained on demand (including higher resolution images, for research purposes only), and textual annotations that are currently being prepared by the [MTAAC research team](https://cdli-gh.github.io/mtaac/about/).  
-
-See our issues tracker so see what is going on at CDLI
-https://gitlab.com/cdli/framework/issues
-
 
 
 ## Potential project ideas
@@ -25,7 +26,7 @@ https://gitlab.com/cdli/framework/issues
 
 
 ### Accessibility audit and enhancement
-CDLI has been spending a lot of energy on developing it's new Framework to share it's data and tools to the public. One thing we are concerned about is the overall accessibility of the information we share. The concern is to make sure we can cater do differently abled users: be it in terms of vision, steadiness of hand, cognition, etc.
+CDLI has been spending a lot of energy on developing it's new Framework to share its data and tools to the public. One thing we are concerned about is the overall accessibility of the information we share. The concern is to make sure we can cater do differently abled users: be it in terms of vision, steadiness of hand, cognition, etc.
 
 The Framework repo is https://gitlab.com/cdli/framework  
 branch: phoenix/develop
@@ -73,7 +74,7 @@ Skills required/preferred:
 Possible mentors:
 Ilya Khait (ekh.itd@gmail.com)
 
-### Wraping up and integration of our Text editor for ATF cuneiform
+### Wrapping up and integration of our Text editor for ATF cuneiform
 Intro
 Outcomes
 Skills required/preferred
