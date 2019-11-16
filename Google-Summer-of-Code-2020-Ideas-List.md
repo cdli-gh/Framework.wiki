@@ -1,6 +1,6 @@
 On this page you will find project ideas for applications to the Google Summer of Code 2020. We encourage creativity; applicants are welcome to propose their own ideas in CDLI realm.
 
-At the end of the summer, we need to instantiate our new Framework (beta version) for testing by users. *Any project that help us get there will have priority.* Domains of development concern design implementation, functionalities implementation (mostly PHP but some Python tasks), deployment scripts improvement and testing, etc. 
+At the end of the summer, we need to instantiate our new Framework (beta version) for testing by users. **Any project that help us get there will have priority.** Domains of development concern design implementation, functionalities implementation (mostly PHP but some Python tasks), deployment scripts improvement and testing, etc. 
 
 Our design can be found here: https://app.zeplin.io/project/5cd250d2e18bd568686fa597/dashboard  
 The framework code is here: https://gitlab.com/cdli/framework  
