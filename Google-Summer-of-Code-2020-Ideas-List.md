@@ -6,7 +6,7 @@ Our design can be found here: https://app.zeplin.io/project/5cd250d2e18bd568686f
 The framework code is here: https://gitlab.com/cdli/framework  
 Reach out to get a copy of the database for testing!  
 
-See our issues tracker so see what is going on at CDLI https://gitlab.com/cdli/framework/issues  
+See our issues tracker for tasks: https://gitlab.com/cdli/framework/issues  
 
 ## About the Cuneiform Digital Library Initiative
 The Cuneiform Digital Library Initiative (CDLI) is driven by the mission to enable collection, preservation and accessibility of information— image files, textual annotation, and metadata—concerning all ancient Near Eastern artifacts inscribed with cuneiform. With over 334,000 artifacts in our catalogue, we house information about approximately two-thirds of all sources from cuneiform collections around the world. Our data are publicly available at https://cdli.ucla.edu, and our audience comprises primarily scholars, students, museum staff, and informal learners. 
