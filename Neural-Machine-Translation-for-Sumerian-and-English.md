@@ -13,7 +13,7 @@ Niko Schenk - Mentor
 2. Implementation of the neural network-based encoder-decoder framework for Sumerian - English machine translation.
 3. Experimenting with different word embeddings, Word2Vec, GLoVe embeddings.
 4. Also exterminated with pre-trained embeddings from Wikipedia corpus. Archived better performance then learned from the dataset itself.    
-5. Implemented transformers encoder-decoder model for Neural Machine Translation task, with exact configuration as suggested in the paper by Google.
+5. Implemented transformers for Neural Machine Translation task, with exact configuration as suggested in the paper by Google.
 6. Implemented custom 2 layer encoder-decoder model for Neural Machine Translation task. Archived better performance then transform Model.
 7. Calculated BLEU score for every model architecture with tuning hyperparameter to boost the overall accuracy. 
 8. Visualizing the attention activity of both models discussed above.
