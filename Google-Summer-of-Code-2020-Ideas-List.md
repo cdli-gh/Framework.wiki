@@ -23,6 +23,13 @@ The CDLI offers catalogue and text data that are downloadable from our [Github d
 * [Accessibility audit and enhancement](#accessibility-audit-and-enhancement)
 * [Revamp CDLI tablet apps (Apple and Android)](#revamp-cdli-tablet-apps-apple-and-android)
 * [Text editor for ATF cuneiform]
+* Bibliography management and display
+* Journals management and display
+* Design Integration
+* Finalizing main search and developing the advanced search
+*
+*
+*
 *
 *
 * [Your own project](#your-own-project-bring-em-on)
