@@ -28,7 +28,7 @@ The CDLI offers catalogue and text data that are downloadable from our [Github d
 * Design Integration
 * Finalizing main search and developing the advanced search
 * Translating the whole Ur III corpus 
-*
+* Image processing pipeline: from raw to archival and web
 *
 *
 *
