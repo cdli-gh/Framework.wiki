@@ -27,7 +27,7 @@ The CDLI offers catalogue and text data that are downloadable from our [Github d
 * Journals management and display
 * Design Integration
 * Finalizing main search and developing the advanced search
-*
+* Translating the whole Ur III corpus 
 *
 *
 *
