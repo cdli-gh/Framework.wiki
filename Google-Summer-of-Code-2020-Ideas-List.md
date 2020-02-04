@@ -25,13 +25,12 @@ The CDLI offers catalogue and text data that are downloadable from our [Github d
 * [Journals management and display](#journals-management-and-display)
 * [Design Integration](#design-integration)
 * [Finalizing main search and developing the advanced search](#finalizing-main-search-and-developing-the-advanced-search)
-* [Prepare the search results display, expanded and compact](#)
+* [Prepare the search results display, expanded and compact](#prepare-the-search-results-display-expanded-and-compact)
 * [Translating the whole Ur III corpus ](#translating-the-whole-ur-iii-corpus)
 * [Image processing pipeline: from raw to archival and web](#image-processing-pipeline-from-raw-to-archival-and-web)
 * [Score generation, browsing, and display from text witnesses](#score-generation-browsing-and-display-from-text-witnesses)
 * [Accessibility audit and enhancement](#accessibility-audit-and-enhancement)
 * [Revamp CDLI tablet apps (Apple and Android)](#revamp-cdli-tablet-apps-apple-and-android)
-* [Text editor for ATF cuneiform](#)
 * [Other Ideas](#)
 * [Your own project](#your-own-project-bring-em-on)
 
@@ -45,6 +44,8 @@ The CDLI offers catalogue and text data that are downloadable from our [Github d
 ## Prepare the search results display, expanded and compact
 ## Translating the whole Ur III corpus 
 ## Image processing pipeline: from raw to archival and web
+- Create a scripted pipeline for processing of raw scans of artifacts and scans of line art to the final version images for archival storage and web display.
+
 ## Score generation, browsing, and display from text witnesses
 
 ## Accessibility audit and enhancement
@@ -67,6 +68,7 @@ Skills required/preferred:
 
 Possible mentors:
 Émilie Pagé-Perron (epp@ucla.edu)
+Amaan Iqbal (amaaniqbal2786@gmail.com)
 
 
 ## Revamp CDLI tablet apps (Apple and Android)
@@ -96,17 +98,11 @@ Skills required/preferred:
 Possible mentors:
 Ilya Khait (ekh.itd@gmail.com)
 
-## Wrapping up and integration of our Text editor for ATF cuneiform
-Intro
-Outcomes
-Skills required/preferred
+
 
 
 ## Other ideas
 - A converter to C-ATF format from multiple other formats such as ORACC-ATF, BDTNS format, etc.  
-- Implementation in Bootstrap of our new UX design.  
-- Create a scripted pipeline for processing of raw scans of artifacts and scans of line art to the final version images for archival storage and web display.
-
 
 
 ## Your own project (bring 'em on!)
