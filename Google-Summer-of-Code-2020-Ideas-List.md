@@ -64,7 +64,9 @@ Outcomes:
 
 
 Skills required/preferred:
-
+- Relational DBs
+- PHP & HTML
+- CakePHP
 
 Possible mentors:
 Émilie Pagé-Perron (epp@ucla.edu)
@@ -81,6 +83,7 @@ Skills required/preferred:
 
 
 Possible mentors:
+
 Émilie Pagé-Perron (epp@ucla.edu)
 
 ## Design Integration
