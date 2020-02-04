@@ -20,14 +20,15 @@ The CDLI offers catalogue and text data that are downloadable from our [Github d
 
 # List of potential project ideas
 
-* [Extend authorization/authentication system](#)
-* [Bibliography management and display](#)
-* [Journals management and display](#)
-* [Design Integration](#)
-* [Finalizing main search and developing the advanced search](#)
-* [Translating the whole Ur III corpus ](#)
-* [Image processing pipeline: from raw to archival and web](#)
-* [Score generation, browsing, and display from text witnesses](#)
+* [Extend authorization/authentication system](#extend-authorizationauthentication-system)
+* [Bibliography management and display](#bibliography-management-and-display)
+* [Journals management and display](#journals-management-and-display)
+* [Design Integration](#design-integration)
+* [Finalizing main search and developing the advanced search](#finalizing-main-search-and-developing-the-advanced-search)
+* [Prepare the search results display, expanded and compact](#)
+* [Translating the whole Ur III corpus ](#translating-the-whole-ur-iii-corpus)
+* [Image processing pipeline: from raw to archival and web](#image-processing-pipeline-from-raw-to-archival-and-web)
+* [Score generation, browsing, and display from text witnesses](#score-generation-browsing-and-display-from-text-witnesses)
 * [Accessibility audit and enhancement](#accessibility-audit-and-enhancement)
 * [Revamp CDLI tablet apps (Apple and Android)](#revamp-cdli-tablet-apps-apple-and-android)
 * [Text editor for ATF cuneiform](#)
