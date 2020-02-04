@@ -46,20 +46,21 @@ issues:
 Outcomes:
 When this challenge is complete, authentication will be set up in full and access to pages which are already built will be set properly, and documentation will explain other programmers how to implement proper access to the new methods they will implement.
 
-
 Skills required/preferred:
 - PHP & HTML
 - CakePHP
 - 2FA
 
 Possible mentors:
-Émilie Pagé-Perron (epp@ucla.edu)
+Émilie Pagé-Perron
 
 ## Bibliography management and display
+The CDLI is moving away from its older flat database and for the occasion has designed a full model for bibliographical data management. This challenge concerns in the first place the conception of the management pages for this data, and in second the display of bibliographical data. 
+
 issue:
 
 
-Outcomes:
+Outcomes: A
 
 
 
@@ -69,7 +70,8 @@ Skills required/preferred:
 - CakePHP
 
 Possible mentors:
-Émilie Pagé-Perron (epp@ucla.edu)
+Adam Anderson
+Émilie Pagé-Perron
 
 ## Journals management and display
 issue:
@@ -83,8 +85,8 @@ Skills required/preferred:
 
 
 Possible mentors:
-
-Émilie Pagé-Perron (epp@ucla.edu)
+Laura Hawkins
+Émilie Pagé-Perron
 
 ## Design Integration
 issue:
@@ -98,7 +100,7 @@ Skills required/preferred:
 
 
 Possible mentors:
-Émilie Pagé-Perron (epp@ucla.edu)
+Émilie Pagé-Perron
 
 ## Finalizing main search and developing the advanced search
 issue:
@@ -112,7 +114,8 @@ Skills required/preferred:
 
 
 Possible mentors:
-Émilie Pagé-Perron (epp@ucla.edu)
+Willis Monroe
+Émilie Pagé-Perron
 
 ## Prepare the search results display, expanded and compact
 issue:
@@ -126,7 +129,7 @@ Skills required/preferred:
 
 
 Possible mentors:
-Émilie Pagé-Perron (epp@ucla.edu)
+Émilie Pagé-Perron
 
 ## Translating the whole Ur III corpus 
 issue:
@@ -140,12 +143,35 @@ Skills required/preferred:
 
 
 Possible mentors:
-Émilie Pagé-Perron (epp@ucla.edu)
+Émilie Pagé-Perron
 
 ## Image processing pipeline: from raw to archival and web
 - Create a scripted pipeline for processing of raw scans of artifacts and scans of line art to the final version images for archival storage and web display.
 
+issue:
+
+
+Outcomes:
+
+
+
+Skills required/preferred:
+
 ## Score generation, browsing, and display from text witnesses
+issue:
+
+
+Outcomes:
+
+
+
+Skills required/preferred:
+
+Possible mentors:
+Gábor Zólyomi 
+Szilvia Sovegjarto
+Émilie Pagé-Perron
+
 
 ## Accessibility audit and enhancement
 CDLI has been spending a lot of energy on developing it's new Framework to share its data and tools to the public. One thing we are concerned about is the overall accessibility of the information we share. The concern is to make sure we can cater do differently abled users: be it in terms of vision, steadiness of hand, cognition, etc.
@@ -166,7 +192,7 @@ Skills required/preferred:
 - Detailed oriented
 
 Possible mentors:
-Émilie Pagé-Perron (epp@ucla.edu)
+Émilie Pagé-Perron
 Amaan Iqbal (amaaniqbal2786@gmail.com)
 
 
