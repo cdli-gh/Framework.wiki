@@ -17,6 +17,20 @@ CDLI is a collaboration of developers, language scientists, machine learning eng
 
 The CDLI offers catalogue and text data that are downloadable from our [Github data repository](https://github.com/cdli-gh/data), image files that can be simply harvested online or obtained on demand (including higher resolution images, for research purposes only), and textual annotations that are currently being prepared by the [MTAAC research team](https://cdli-gh.github.io/mtaac/about/).  
 
+# Potential mentors
+
+* Émilie Pagé-Perron Domain specialist / Web design / NLP
+* Ilya Khait Domain specialist / NLP
+* Niko Schenk NLP / ML
+* Max Ionov NLP / ML
+* Amaan Iqbal Web design
+* Willis Monroe Domain specialist/ NLP 
+* Klaus Wagensonner Domain specialist / visual assets management
+* Adam Anderson Domain specialist / bibliography
+* Laura Hawkins Domain specialist /journals
+* Gábor Zólyomi  Domain specialist /scores management
+* Szilvia Sovegjarto Domain specialist /scores management
+
 
 # List of potential project ideas
 
@@ -51,8 +65,6 @@ Skills required/preferred:
 - CakePHP
 - 2FA
 
-Possible mentors:
-Émilie Pagé-Perron
 
 ## Bibliography management and display
 The CDLI is moving away from its older flat database and for the occasion has designed a full model for bibliographical data management. This challenge concerns in the first place the conception of the management pages for this data, and in second the display of bibliographical data. 
@@ -69,10 +81,6 @@ Skills required/preferred:
 - PHP & HTML
 - CakePHP
 
-Possible mentors:
-Adam Anderson
-Émilie Pagé-Perron
-
 ## Journals management and display
 issue:
 
@@ -83,10 +91,6 @@ Outcomes:
 
 Skills required/preferred:
 
-
-Possible mentors:
-Laura Hawkins
-Émilie Pagé-Perron
 
 ## Design Integration
 issue:
@@ -113,10 +117,6 @@ Outcomes:
 Skills required/preferred:
 
 
-Possible mentors:
-Willis Monroe
-Émilie Pagé-Perron
-
 ## Prepare the search results display, expanded and compact
 issue:
 
@@ -142,9 +142,6 @@ Outcomes:
 Skills required/preferred:
 
 
-Possible mentors:
-Émilie Pagé-Perron
-
 ## Image processing pipeline: from raw to archival and web
 - Create a scripted pipeline for processing of raw scans of artifacts and scans of line art to the final version images for archival storage and web display.
 
@@ -166,11 +163,6 @@ Outcomes:
 
 
 Skills required/preferred:
-
-Possible mentors:
-Gábor Zólyomi 
-Szilvia Sovegjarto
-Émilie Pagé-Perron
 
 
 ## Accessibility audit and enhancement
