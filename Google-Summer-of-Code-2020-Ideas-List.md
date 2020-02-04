@@ -56,22 +56,88 @@ Possible mentors:
 Émilie Pagé-Perron (epp@ucla.edu)
 
 ## Bibliography management and display
+issue:
 
+
+Outcomes:
+
+
+
+Skills required/preferred:
+
+
+Possible mentors:
+Émilie Pagé-Perron (epp@ucla.edu)
 
 ## Journals management and display
+issue:
 
+
+Outcomes:
+
+
+
+Skills required/preferred:
+
+
+Possible mentors:
+Émilie Pagé-Perron (epp@ucla.edu)
 
 ## Design Integration
+issue:
 
+
+Outcomes:
+
+
+
+Skills required/preferred:
+
+
+Possible mentors:
+Émilie Pagé-Perron (epp@ucla.edu)
 
 ## Finalizing main search and developing the advanced search
+issue:
 
+
+Outcomes:
+
+
+
+Skills required/preferred:
+
+
+Possible mentors:
+Émilie Pagé-Perron (epp@ucla.edu)
 
 ## Prepare the search results display, expanded and compact
+issue:
 
+
+Outcomes:
+
+
+
+Skills required/preferred:
+
+
+Possible mentors:
+Émilie Pagé-Perron (epp@ucla.edu)
 
 ## Translating the whole Ur III corpus 
+issue:
 
+
+Outcomes:
+
+
+
+Skills required/preferred:
+
+
+Possible mentors:
+Émilie Pagé-Perron (epp@ucla.edu)
 
 ## Image processing pipeline: from raw to archival and web
 - Create a scripted pipeline for processing of raw scans of artifacts and scans of line art to the final version images for archival storage and web display.
@@ -133,6 +199,7 @@ Ilya Khait (ekh.itd@gmail.com)
 
 ## Other ideas
 - A converter to C-ATF format from multiple other formats such as ORACC-ATF, BDTNS format, etc.  
+- Develop the browsing pages
 
 
 ## Your own project (bring 'em on!)
