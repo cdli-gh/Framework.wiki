@@ -155,8 +155,14 @@ Outcomes:
 Skills required/preferred:
 
 ## Score generation, browsing, and display from text witnesses
-issue:
+Transliterations of cuneiform texts that are witnesses to literary compositions have encoded line numbers for the associated composition. Based on those line numbers, it it possible to generate "scores" or list of the same line of a composition but from different documents in which they appear.
 
+The current system can be found here:
+https://cdli.ucla.edu/tools/scores/partitur-index.html
+
+This task entails preparing a main index page of compositions and a single composition view page which will display the score for that particular composition, and the associated translation.
+
+issue:https://gitlab.com/cdli/framework/issues/147
 
 Outcomes:
 
@@ -175,18 +181,12 @@ branch: phoenix/develop
 Outcomes:
 The student's deliverable would come in two parts: a complete audit of the cdli interface, and the implementation of changes in the code and interface to increase accessibility where possible, based on the audit. Most pages should hit A in the WCAG ladder, and AA in other cases.
 
-
 Skills required/preferred:
 - Some knowledge or interest in researching accessibility standards
 - Proficiency in HTML/CSS (we use Bootstrap 4 with sass)
 - Some basic knowledge of PHP
 - Strong interest in UX/UI
 - Detailed oriented
-
-Possible mentors:
-Émilie Pagé-Perron
-Amaan Iqbal (amaaniqbal2786@gmail.com)
-
 
 ## Revamp CDLI tablet apps (Apple and Android)
 CDLI always tries to find new ways to reach out to different and varied audiences. One way we do this is through our mobile application which provide daily
@@ -202,21 +202,13 @@ https://github.com/cdli-gh/flutter_app
 https://play.google.com/store/apps/details?id=com.cdlisolutions.cdli.cdlitablet  
 https://apps.apple.com/us/app/cdli-tablet/id636437023?ls=1  
 
-
 ### Outcomes:
 After choosing an open-source UI software development kit such as Flutter or React Native, the student will develop a new version of our mobile applications that will include actual existing functionalities. Extra new functionalities will be decided upon with mentor and can be implemented if there is enough time.
-
 
 Skills required/preferred:
 - Experience in coding mobile apps
 - Experience with UI/UX
 - Loves beautiful design and immersive experiences
-
-Possible mentors:
-Ilya Khait (ekh.itd@gmail.com)
-
-
-
 
 ## Other ideas
 - A converter to C-ATF format from multiple other formats such as ORACC-ATF, BDTNS format, etc.  
