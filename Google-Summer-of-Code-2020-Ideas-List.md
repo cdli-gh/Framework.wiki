@@ -76,17 +76,17 @@ CDLI always tries to find new ways to reach out to different and varied audience
 
 Read more about CDLI Tablet here: https://cdli.ucla.edu/?q=cdli-tablet
 
-###Current repo links:
+### Current repo links:
 https://github.com/cdli-gh/CDLI-Android-Application  
 https://github.com/cdli-gh/ios-cdli-tablet  
 https://github.com/cdli-gh/flutter_app  
 
-###App stores links:
+### App stores links:
 https://play.google.com/store/apps/details?id=com.cdlisolutions.cdli.cdlitablet  
 https://apps.apple.com/us/app/cdli-tablet/id636437023?ls=1  
 
 
-###Outcomes:
+### Outcomes:
 After choosing an open-source UI software development kit such as Flutter or React Native, the student will develop a new version of our mobile applications that will include actual existing functionalities. Extra new functionalities will be decided upon with mentor and can be implemented if there is enough time.
 
 
