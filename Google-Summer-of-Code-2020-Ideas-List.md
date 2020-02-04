@@ -67,19 +67,18 @@ Skills required/preferred:
 
 
 ## Bibliography management and display
-The CDLI is moving away from its older flat database and for the occasion has designed a full model for bibliographical data management. This challenge concerns in the first place the conception of the management pages for this data, and in second the display of bibliographical data. 
+The CDLI is moving away from its older flat database and for the occasion has designed a full model for bibliographic data management. This challenge concerns in the first place the conception of the management pages for this data, and in second the display of bibliographic data. 
 
-issue:
+issue: https://gitlab.com/cdli/framework/issues/122 
 
-
-Outcomes: A
-
+Outcomes: Public pages should display authors, publications, associated atifacts and vice versa. Admin pages will allow add, edit, delete and the association to artifacts. 
 
 
 Skills required/preferred:
 - Relational DBs
 - PHP & HTML
 - CakePHP
+- Bibtex format
 
 ## Journals management and display
 issue:
