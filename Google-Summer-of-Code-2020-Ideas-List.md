@@ -48,18 +48,31 @@ When this challenge is complete, authentication will be set up in full and acces
 
 
 Skills required/preferred:
-
+- PHP & HTML
+- CakePHP
+- 2FA
 
 Possible mentors:
 Émilie Pagé-Perron (epp@ucla.edu)
 
-
 ## Bibliography management and display
+
+
 ## Journals management and display
+
+
 ## Design Integration
+
+
 ## Finalizing main search and developing the advanced search
+
+
 ## Prepare the search results display, expanded and compact
+
+
 ## Translating the whole Ur III corpus 
+
+
 ## Image processing pipeline: from raw to archival and web
 - Create a scripted pipeline for processing of raw scans of artifacts and scans of line art to the final version images for archival storage and web display.
 
