@@ -205,4 +205,4 @@ Ilya Khait (ekh.itd@gmail.com)
 ## Your own project (bring 'em on!)
 We are interested in expanding our technological capabilities in processing, analyzing and distributing (including visualization and accessibility) our catalogue and textual derived data. If you have an idea that could be reused either to reproduce your research or enhance further developments in the disciplines of Assyriology, Computational Linguistics or Computer Science, reach out to us and we can work together on preparing a project suitable for you, CDLI and GSoC.
 
-cdli@ucla.edu
+epp@ucla.edu
