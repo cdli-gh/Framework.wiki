@@ -71,7 +71,7 @@ The CDLI is moving away from its older flat database and for the occasion has de
 
 issue: https://gitlab.com/cdli/framework/issues/122 
 
-Outcomes: Public pages should display authors, publications, associated atifacts and vice versa. Admin pages will allow add, edit, delete and the association to artifacts. 
+Outcomes: Public pages should display authors, publications, associated artifacts and vice versa. Admin pages will allow add, edit, delete and the association to artifacts. 
 
 
 Skills required/preferred:
