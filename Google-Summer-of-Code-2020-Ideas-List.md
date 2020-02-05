@@ -49,7 +49,7 @@ The CDLI offers catalogue and text data that are downloadable from our [Github d
 * [Score generation, browsing, and display from text witnesses](#score-generation-browsing-and-display-from-text-witnesses)
 * [Accessibility audit and enhancement](#accessibility-audit-and-enhancement)
 * [Revamp CDLI tablet apps (Apple and Android)](#revamp-cdli-tablet-apps-apple-and-android)
-* [Other Ideas](#)
+* [Other Ideas](#sumerian---english-machine-translation-hard)
 * [Your own project](#your-own-project-bring-em-on)
 
 # Description of potential projects 
