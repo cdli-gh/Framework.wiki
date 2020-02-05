@@ -78,26 +78,23 @@ Outcomes: Index and individual publication views (also showing associated artifa
 Skills required/preferred: ,Relational DBs, PHP & HTML, CakePHP, Bibtex format
 
 ## Journals management and display
+The CDLI hosts four journals, two peer-reviewed journals (CDL Journal and CDL Bulletin), the CDL Pre-prints repository and the CDL Notes. The journals are currently handled in Drupal, we need to develop the required controllers and views to manage and display the contents of the journals. We will be using latex templates for the CDLJ and CDLB soo. The bibliography must be link with the general bibliography of the cdli. 
 
 issue: TBD
 
+Outcomes: Full management and display of the four CDL journals.
 
-Outcomes:
-
-
-
-Skills required/preferred:
+Skills required/preferred: PHP (CakePHP)/MVC, HTML, publication process
 
 
 ## Design Integration
-issue:
+Our new design (https://scene.zeplin.io/project/5cd250d2e18bd568686fa597) has only partially been integrated to the interface of the new framework. This challenge will include both writing the css in sass for all elements of the design, styling existing pages and creating templates for generic pages to be used by anyone developing new features to the framrwork.
 
+Issues: https://gitlab.com/cdli/framework/issues?label_name%5B%5D=ux  
 
-Outcomes:
+Outcomes: Full integration of the design into the framework.  
 
-
-
-Skills required/preferred:
+Skills required/preferred: CSS/SASS, HTML, JS, Accessibility / WCAG guidelines, UX/UI design  
 
 
 
