@@ -2,7 +2,7 @@ On this page you will find project ideas for applications to the Google Summer o
 
 At the end of the summer, we need to instantiate our new Framework (beta version) for testing by users. **Any project that help us get there will have priority.** Domains of development concern design implementation, functionalities implementation (mostly PHP but some Python tasks), deployment scripts improvement and testing, etc. 
 
-Our design can be found here: https://app.zeplin.io/project/5cd250d2e18bd568686fa597/dashboard  
+Our design can be found here: https://scene.zeplin.io/project/5cd250d2e18bd568686fa597
 The framework code is here: https://gitlab.com/cdli/framework  
 Reach out to get a copy of the database for testing!  
 
