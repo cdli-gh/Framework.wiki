@@ -2,11 +2,11 @@ On this page you will find project ideas for applications to the Google Summer o
 
 At the end of the summer, we need to instantiate our new Framework (beta version) for testing by users. **Any project that help us get there will have priority.** Domains of development concern design implementation, functionalities implementation (mostly PHP but some Python tasks), deployment scripts improvement and testing, etc. 
 
-Our design can be found here: https://scene.zeplin.io/project/5cd250d2e18bd568686fa597
-The framework code is here: https://gitlab.com/cdli/framework  
-Reach out to get a copy of the database for testing!  
-
-See our issues tracker for tasks: https://gitlab.com/cdli/framework/issues  
+Our design can be found here: https://scene.zeplin.io/project/5cd250d2e18bd568686fa597  
+The framework code is here: https://gitlab.com/cdli/framework   
+Reach out to get a copy of the database for testing!    
+ 
+See our issues tracker for tasks: https://gitlab.com/cdli/framework/issues    
 
 # About the Cuneiform Digital Library Initiative
 The Cuneiform Digital Library Initiative (CDLI) is driven by the mission to enable collection, preservation and accessibility of information— image files, textual annotation, and metadata—concerning all ancient Near Eastern artifacts inscribed with cuneiform. With over 334,000 artifacts in our catalogue, we house information about approximately two-thirds of all sources from cuneiform collections around the world. Our data are publicly available at https://cdli.ucla.edu, and our audience comprises primarily scholars, students, museum staff, and informal learners. 
@@ -32,7 +32,7 @@ The CDLI offers catalogue and text data that are downloadable from our [Github d
 * Szilvia Sovegjarto Domain specialist /scores management
 * David Wong Web Design (full stack)
 * Ravneet Punia NLP / ML
-* Sagar Sehgal NLP / Web design (front end)
+* Sagar Sehgal NLP / LOD / Web design (front end)
 * Aman Biswas Web design (front end)
 
 # List of potential project ideas
