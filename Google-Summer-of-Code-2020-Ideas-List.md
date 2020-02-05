@@ -19,18 +19,21 @@ The CDLI offers catalogue and text data that are downloadable from our [Github d
 
 # Potential mentors
 
-* Émilie Pagé-Perron Domain specialist / Web design / NLP
+* Émilie Pagé-Perron Domain specialist / Web design (full stack) / NLP
 * Ilya Khait Domain specialist / NLP
 * Niko Schenk NLP / ML
 * Max Ionov NLP / ML
-* Amaan Iqbal Web design
+* Amaan Iqbal Web design (front end)
 * Willis Monroe Domain specialist/ NLP 
 * Klaus Wagensonner Domain specialist / visual assets management
 * Adam Anderson Domain specialist / bibliography
 * Laura Hawkins Domain specialist /journals
 * Gábor Zólyomi  Domain specialist /scores management
 * Szilvia Sovegjarto Domain specialist /scores management
-* David Wong Web Design
+* David Wong Web Design (full stack)
+* Ravneet Punia NLP / ML
+* Sagar Sehgal NLP / Web design (front end)
+* Aman Biswas Web design (front end)
 
 # List of potential project ideas
 
@@ -127,8 +130,7 @@ Outcomes:
 Skills required/preferred:
 
 
-Possible mentors:
-Émilie Pagé-Perron
+
 
 ## Translating the whole Ur III corpus 
 issue:
@@ -139,6 +141,23 @@ Outcomes:
 
 
 Skills required/preferred:
+
+## Sumerian - English Machine Translation (HARD)
+
+As part of the MTAAC project, the organization host a lot of Sumerian data comprising 1.5 million transliteration lines and 10K parallel lines corpus (approx). We already developed a neural network-based encode-decoder architecture for English-Sumerian Machine Translation, but that leverages the parallel dataset only, which is not sufficient to achieve state of the art results.
+Your task is to learn cross-lingual language models using the monolingual data and train the above language model using the parallel data. 
+
+Getting started:
+Cross-lingual Language Model [https://arxiv.org/pdf/1901.07291.pdf]
+
+Link for the Dataset: ... to come
+
+Your Tasks & Desired (Minimum) Outcomes:
+Train and evaluate different models and architectures on standard train/development/test splits.
+Experiment with all possible hyperparameter settings to obtain the best performance.
+Perform a quantitative and qualitative evaluation of the translations.
+Visualize the attention activity of the model.
+Better accuracy than the previous year model.
 
 
 ## Image processing pipeline: from raw to archival and web
