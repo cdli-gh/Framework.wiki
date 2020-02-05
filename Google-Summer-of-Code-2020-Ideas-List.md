@@ -88,7 +88,7 @@ Skills required/preferred: PHP (CakePHP)/MVC, HTML, publication process
 
 
 ## Design Integration
-Our new design (https://scene.zeplin.io/project/5cd250d2e18bd568686fa597) has only partially been integrated to the interface of the new framework. This challenge will include both writing the css in sass for all elements of the design, styling existing pages and creating templates for generic pages to be used by anyone developing new features to the framrwork.
+Our new design (https://scene.zeplin.io/project/5cd250d2e18bd568686fa597) has only partially been integrated to the interface of the new framework. This challenge will include both writing the css in sass for all elements of the design, styling existing pages and creating templates for generic pages to be used by anyone developing new features to the framework.
 
 Issues: https://gitlab.com/cdli/framework/issues?label_name%5B%5D=ux  
 
@@ -99,38 +99,37 @@ Skills required/preferred: CSS/SASS, HTML, JS, Accessibility / WCAG guidelines, 
 
 
 ## Finalizing main search and developing the advanced search
-issue:
+We already have a search controller but not all features have been implemented and search queries must be heavily optimized. See Controller here: https://gitlab.com/cdli/framework/-/blob/phoenix/develop/app/cake/src/Controller/AdvancedSearchController.php
 
+Issues:
+https://gitlab.com/cdli/framework/issues/37  
+https://gitlab.com/cdli/framework/issues/48  
 
-Outcomes:
+Outcomes: Arrays of results from simple and advanced search will give best results based on search query, custom rules and search features at a respectable short wait time. 
 
-
-
-Skills required/preferred:
+Skills required/preferred: different search methods (eg elasticsearch), PHP, CakePHP, Regex... 
 
 
 ## Prepare the search results display, expanded and compact
-issue:
+Users must be able to view results in expanded and compact version with all information displayed properly. This also includes setting up downloads for the data in various formats including csv, pdf, xlsx, and rdf. This task does not include styling with css but requires that all data be interlinked and precisely displaying in the proper way. this means developing data processing routines to format contents exactly to requirements. 
 
+Issues:
+https://gitlab.com/cdli/framework/issues/51  
+https://gitlab.com/cdli/framework/issues/52  
 
 Outcomes:
+Expanded view of search results, compact search results for all 3 display formats, and downloads all set up properly and thoroughly tested. 
 
-
-
-Skills required/preferred:
-
-
+Skills required/preferred: PHP, CakePHP, HTML, data formats, data conversion
 
 
 ## Translating the whole Ur III corpus 
-issue:
+We have developed NMT for Sumerian but we require a full translation pipeline which will integrate NER and rules to perfect the results so we can provide a full set of translations for the texts we have. 
 
+Outcomes: Translation pipeline and all Ur III texts translations.
 
-Outcomes:
+Skills required/preferred: ML, NLP, Python
 
-
-
-Skills required/preferred:
 
 ## Sumerian - English Machine Translation (HARD)
 
@@ -149,16 +148,18 @@ Visualize the attention activity of the model.
 Better accuracy than the previous year model.
 
 ## Image processing pipeline: from raw to archival and web
-- Create a scripted pipeline for processing of raw scans of artifacts and scans of line art to the final version images for archival storage and web display.
+Create a scripted pipeline for processing of raw scans of artifacts and scans of line art to the final version images for archival storage and web display. Some scripts in Apple script and other languages exist for a part of these tasks, they can be used as models.  
 
-issue:
+This Challenge has two parts: first the processing of newly digitized artifacts assets to prepare images for archival storage in the best quality possible, and secondly, the management of images from the web interface, for storage to archival and to create and maintain images for web display.
 
+Issue: https://gitlab.com/cdli/framework/issues/87 ( for the web part )
 
 Outcomes:
+1 ) A set of scripts and instructions for scholar digitizing artifacts in collections that will assist them in producing high quality "fatcrosses"
+2 ) An image manager integrated in the CDLI Framework so editors and admins can create web images, associate images with artifacts, etc.
 
 
-
-Skills required/preferred:
+Skills required/preferred: Image data understanding, Python, PHP/CakePHP Apple script, server side image processing software
 
 ## Score generation, browsing, and display from text witnesses
 Transliterations of cuneiform texts that are witnesses to literary compositions have encoded line numbers for the associated composition. Based on those line numbers, it it possible to generate "scores" or list of the same line of a composition but from different documents in which they appear.
@@ -169,13 +170,6 @@ https://cdli.ucla.edu/tools/scores/partitur-index.html
 This task entails preparing a main index page of compositions and a single composition view page which will display the score for that particular composition, and the associated translation.
 
 issue:https://gitlab.com/cdli/framework/issues/147
-
-Outcomes:
-
-
-
-Skills required/preferred:
-
 
 ## Accessibility audit and enhancement
 CDLI has been spending a lot of energy on developing it's new Framework to share its data and tools to the public. One thing we are concerned about is the overall accessibility of the information we share. The concern is to make sure we can cater do differently abled users: be it in terms of vision, steadiness of hand, cognition, etc.
