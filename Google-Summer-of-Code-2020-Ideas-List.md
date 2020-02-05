@@ -55,37 +55,31 @@ The CDLI offers catalogue and text data that are downloadable from our [Github d
 # Description of potential projects 
 
 ## Extend authorization/authentication system
-The outcome of this challenge is essential to the core of the new CDLI Framework. It encompasses authentication and authorization, including access roles and granular access outside the generic roles. Authentication with 2FA is already set up but needs to be properly configured for the roles. 
+The outcome of this challenge is essential to the core of the new CDLI Framework. It encompasses authentication and authorization, including access roles and granular access outside the generic permission roles. Authentication with 2FA is already set up but access needs to be properly configured for the roles. 
 
 issues: 
 * https://gitlab.com/cdli/framework/issues/84  
 * https://gitlab.com/cdli/framework/issues/4
 
 Outcomes:
-When this challenge is complete, authentication will be set up in full and access to pages which are already built will be set properly, and documentation will explain other programmers how to implement proper access to the new methods they will implement.
+When this challenge is complete, authentication will be set up in full and access to pages which are already built will be set properly according to the appropriate level of access, and documentation will explain how to implement proper access to the new methods and views to be built in the future. The basis of an admin / editor dashboard should display links to restricted pages.
 
-Skills required/preferred:
-- PHP & HTML
-- CakePHP
-- 2FA
+Skills required/preferred: PHP & HTML, CakePHP, 2FA
 
 
 ## Bibliography management and display
-The CDLI is moving away from its older flat database and for the occasion has designed a full model for bibliographic data management. This challenge concerns in the first place the conception of the management pages for this data, and in second the display of bibliographic data. 
+The CDLI is moving away from its older flat database and for the occasion has designed a full model for bibliographic data management. This challenge concerns in the first place the conception of the management pages for this data, and in second the display of bibliographic data. This also includes bulk import and export of the data in bibtex and flat format, and bulk association of artifacts and publications.
 
 issue: https://gitlab.com/cdli/framework/issues/122 
 
-Outcomes: Public pages should display authors, publications, associated artifacts and vice versa. Admin pages will allow add, edit, delete and the association to artifacts. 
+Outcomes: Index and individual publication views (also showing associated artifacts) should be set up, display for publication in the views for artifacts search results views and individual artifact view will display publication data properly. Admin pages will allow add, edit, delete publications and the association with artifacts. 
 
 
-Skills required/preferred:
-- Relational DBs
-- PHP & HTML
-- CakePHP
-- Bibtex format
+Skills required/preferred: ,Relational DBs, PHP & HTML, CakePHP, Bibtex format
 
 ## Journals management and display
-issue:
+
+issue: TBD
 
 
 Outcomes:
