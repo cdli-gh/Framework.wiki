@@ -44,6 +44,7 @@ The CDLI offers catalogue and text data that are downloadable from our [Github d
 * [Finalizing main search and developing the advanced search](#finalizing-main-search-and-developing-the-advanced-search)
 * [Prepare the search results display, expanded and compact](#prepare-the-search-results-display-expanded-and-compact)
 * [Translating the whole Ur III corpus ](#translating-the-whole-ur-iii-corpus)
+* [Sumerian - English Machine Translation](#) 
 * [Image processing pipeline: from raw to archival and web](#image-processing-pipeline-from-raw-to-archival-and-web)
 * [Score generation, browsing, and display from text witnesses](#score-generation-browsing-and-display-from-text-witnesses)
 * [Accessibility audit and enhancement](#accessibility-audit-and-enhancement)
@@ -105,8 +106,6 @@ Outcomes:
 Skills required/preferred:
 
 
-Possible mentors:
-Émilie Pagé-Perron
 
 ## Finalizing main search and developing the advanced search
 issue:
@@ -144,8 +143,7 @@ Skills required/preferred:
 
 ## Sumerian - English Machine Translation (HARD)
 
-As part of the MTAAC project, the organization host a lot of Sumerian data comprising 1.5 million transliteration lines and 10K parallel lines corpus (approx). We already developed a neural network-based encode-decoder architecture for English-Sumerian Machine Translation, but that leverages the parallel dataset only, which is not sufficient to achieve state of the art results.
-Your task is to learn cross-lingual language models using the monolingual data and train the above language model using the parallel data. 
+As part of the MTAAC project, the organization host a lot of Sumerian data comprising 1.5 million transliteration lines and 10K parallel lines corpus (approx). We already developed a neural network-based encode-decoder architecture for English-Sumerian Machine Translation, but that leverages the parallel dataset only, which is not sufficient to achieve state of the art results. Your task is to learn cross-lingual language models using the monolingual data and train the above language model using the parallel data. 
 
 Getting started:
 Cross-lingual Language Model [https://arxiv.org/pdf/1901.07291.pdf]
@@ -158,7 +156,6 @@ Experiment with all possible hyperparameter settings to obtain the best performa
 Perform a quantitative and qualitative evaluation of the translations.
 Visualize the attention activity of the model.
 Better accuracy than the previous year model.
-
 
 ## Image processing pipeline: from raw to archival and web
 - Create a scripted pipeline for processing of raw scans of artifacts and scans of line art to the final version images for archival storage and web display.
