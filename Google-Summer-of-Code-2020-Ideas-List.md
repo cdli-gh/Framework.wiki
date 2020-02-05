@@ -30,7 +30,7 @@ The CDLI offers catalogue and text data that are downloadable from our [Github d
 * Laura Hawkins Domain specialist /journals
 * Gábor Zólyomi  Domain specialist /scores management
 * Szilvia Sovegjarto Domain specialist /scores management
-
+* David Wong Web Design
 
 # List of potential project ideas
 
