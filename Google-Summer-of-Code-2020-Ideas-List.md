@@ -34,6 +34,7 @@ The CDLI offers catalogue and text data that are downloadable from our [Github d
 * Ravneet Punia NLP / ML
 * Sagar Sehgal NLP / LOD / Web design (front end)
 * Aman Biswas Web design (front end)
+* Kate Kelly Domain specialist
 
 # List of potential project ideas
 
