@@ -151,9 +151,9 @@ Your Tasks & Desired (Minimum) Outcomes:
 6. Students with a research background will be preferred.
 
 Getting started:
-1. Cross-lingual Language Model [https://arxiv.org/pdf/1901.07291.pdf]
-2. Dual Learning [https://papers.nips.cc/paper/6469-dual-learning-for-machine-translation]
-3. Back-Translation for Unsupervised NMT []
+1. [Cross-lingual Language Model](https://arxiv.org/pdf/1901.07291.pdf)
+2. [Dual Learning](https://papers.nips.cc/paper/6469-dual-learning-for-machine-translation)
+3. Back-Translation for Unsupervised NMT
 
 ## Image processing pipeline: from raw to archival and web
 Create a scripted pipeline for processing of raw scans of artifacts and scans of line art to the final version images for archival storage and web display. Some scripts in Apple script and other languages exist for a part of these tasks, they can be used as models.  
