@@ -76,7 +76,7 @@ issue: https://gitlab.com/cdli/framework/issues/122
 Outcomes: Index and individual publication views (also showing associated artifacts) should be set up, display for publication in the views for artifacts search results views and individual artifact view will display publication data properly. Admin pages will allow add, edit, delete publications and the association with artifacts. 
 
 
-Skills required/preferred: ,Relational DBs, PHP & HTML, CakePHP, Bibtex format
+Skills required/preferred: Relational DBs, PHP & HTML, CakePHP, Bibtex format
 
 ## Journals management and display
 The CDLI hosts four journals, two peer-reviewed journals (CDL Journal and CDL Bulletin), the CDL Pre-prints repository and the CDL Notes. The journals are currently handled in Drupal, we need to develop the required controllers and views to manage and display the contents of the journals. We will be using latex templates for the CDLJ and CDLB soo. The bibliography must be link with the general bibliography of the cdli. 
@@ -218,10 +218,18 @@ Skills required/preferred:
 - Experience with UI/UX
 - Loves beautiful design and immersive experiences
 
+## Crowdsourcing API & Admin pipeline
+
+Crowdsourcing infrastructure would enhance CDLI with direct contributions from the cuneiform research community. On the framework's side, the task requires creating an API capable of handling external HTTP(S) requests in a format appropriate for suggesting edits and new entries. Pending suggestions are to stand on the admin dashboard for review and approval or rejection and be available on the public website. Finally, upon the editor's action a response is to be sent back to the user and, if approved, corresponding changes are to be made in the database.
+
+Skills required/preferred: PHP, CakePHP, HTML, HTTP(S) (e.g. with Curl)
+
+### Outcomes:
+The API and pipeline should be integrated in CDLI's framework. The task involves developing a simple client server application for sending contributions and getting responses upon status update.
+
 ## Other ideas
 - A converter to C-ATF format from multiple other formats such as ORACC-ATF, BDTNS format, etc.  
 - Develop the browsing pages
-
 
 ## Your own project (bring 'em on!)
 We are interested in expanding our technological capabilities in processing, analyzing and distributing (including visualization and accessibility) our catalogue and textual derived data. If you have an idea that could be reused either to reproduce your research or enhance further developments in the disciplines of Assyriology, Computational Linguistics or Computer Science, reach out to us and we can work together on preparing a project suitable for you, CDLI and GSoC.
