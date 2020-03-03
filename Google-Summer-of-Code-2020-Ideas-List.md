@@ -230,6 +230,16 @@ Skills required/preferred: PHP, CakePHP, HTML, HTTP(S) (e.g. with Curl)
 ### Outcomes:
 The API and pipeline should be integrated in CDLI's framework. The task involves developing a simple client server application for sending contributions and getting responses upon status update.
 
+## ML Visualizations
+
+For some of the early material in the project's corpus translation efforts are still in the early stages.  Efforts to understand the material via ML-techniques are ongoing and significant value has been derived from various forms of visualization whether at the single token level, n-grams, or higher levels of analysis.  This project would attempt to create a standardized visualization pipeline to enable the selection of a corpus with the project and the application of models and output convenient interactive pages to explore the selected corpus.  This fits within a broader framework of reproducible scholarship within the humanities.
+
+Skills required/preferred: ML, Python, JS
+
+### Outcomes:
+This project would result in a module that could be added to the framework that would allow for the selection and processing of groups of text within the CDLI.  The output of this module would consist of interactive visualizations based on standard methods of ML analysis.
+
+
 ## Other ideas
 - A converter to C-ATF format from multiple other formats such as ORACC-ATF, BDTNS format, etc.  
 - Develop the browsing pages
