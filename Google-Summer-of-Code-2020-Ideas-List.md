@@ -53,6 +53,7 @@ The CDLI offers catalogue and text data that are downloadable from our [Github d
 * [Accessibility audit and enhancement](#accessibility-audit-and-enhancement)
 * [Revamp CDLI tablet apps (Apple and Android)](#revamp-cdli-tablet-apps-apple-and-android)
 * [Crowdsourcing API & Admin pipeline](#crowdsourcing-api--admin-pipeline)
+* [ML-visualization](#ml-visualization)
 * [Other Ideas](#sumerian---english-machine-translation-hard)
 * [Your own project](#your-own-project-bring-em-on)
 
@@ -230,7 +231,7 @@ Skills required/preferred: PHP, CakePHP, HTML, HTTP(S) (e.g. with Curl)
 ### Outcomes:
 The API and pipeline should be integrated in CDLI's framework. The task involves developing a simple client server application for sending contributions and getting responses upon status update.
 
-## ML Visualizations
+## ML Visualization
 
 For some of the early material in the project's corpus translation efforts are still in the early stages.  Efforts to understand the material via ML-techniques are ongoing and significant value has been derived from various forms of visualization whether at the single token level, n-grams, or higher levels of analysis.  This project would attempt to create a standardized visualization pipeline to enable the selection of a corpus with the project and the application of models and output convenient interactive pages to explore the selected corpus.  This fits within a broader framework of reproducible scholarship within the humanities.
 
