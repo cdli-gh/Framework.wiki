@@ -43,14 +43,14 @@ The CDLI offers catalogue and text data that are downloadable from our [Github d
 * [Finalizing main search and developing the advanced search](#finalizing-main-search-and-developing-the-advanced-search)
 * [Prepare the search results display, expanded and compact](#prepare-the-search-results-display-expanded-and-compact)
 * [Translating the whole Ur III corpus ](#translating-the-whole-ur-iii-corpus)
-* [Sumerian - English Machine Translation](#) 
+* [Sumerian - English Machine Translation](#sumerian---english-machine-translation-hard) 
 * [Image processing pipeline: from raw to archival and web](#image-processing-pipeline-from-raw-to-archival-and-web)
 * [Score generation, browsing, and display from text witnesses](#score-generation-browsing-and-display-from-text-witnesses)
 * [Accessibility audit and enhancement](#accessibility-audit-and-enhancement)
 * [Revamp CDLI tablet apps (Apple and Android)](#revamp-cdli-tablet-apps-apple-and-android)
 * [Crowdsourcing API & Admin pipeline](#crowdsourcing-api--admin-pipeline)
 * [ML-visualization](#ml-visualization)
-* [Other Ideas](#sumerian---english-machine-translation-hard)
+* [Other Ideas](#other-ideas)
 * [Your own project](#your-own-project-bring-em-on)
 
 # Description of potential projects 
