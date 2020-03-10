@@ -36,7 +36,7 @@ The CDLI offers catalogue and text data that are downloadable from our [Github d
 * Aman Biswas Web design (front end)
 * Kate Kelly Domain specialist
 * Rune Rattenborg Domain specialist / GIS
-
+* Sara Brumfield Domain specialist / Data science
 
 # List of potential project ideas
 
