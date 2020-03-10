@@ -25,15 +25,11 @@ The CDLI offers catalogue and text data that are downloadable from our [Github d
 * Max Ionov NLP / ML
 * Amaan Iqbal Web design (front end)
 * Willis Monroe Domain specialist/ NLP 
-* Klaus Wagensonner Domain specialist / visual assets management
-* Adam Anderson Domain specialist / bibliography
-* Laura Hawkins Domain specialist /journals
 * Gábor Zólyomi  Domain specialist /scores management
 * Szilvia Sovegjarto Domain specialist /scores management
 * David Wong Web Design (full stack)
 * Ravneet Punia NLP / ML
 * Sagar Sehgal NLP / LOD / Web design (front end)
-* Aman Biswas Web design (front end)
 * Kate Kelly Domain specialist
 * Rune Rattenborg Domain specialist / GIS
 * Sara Brumfield Domain specialist / Data science
