@@ -128,8 +128,8 @@ Skills required/preferred: PHP, CakePHP, HTML, data formats, data conversion
 The organization build an NMT model for Sumerian to English Translation, using a cleaned parallel dataset. But still around 1.5M raw untranslated data is available. The project aims a full translation pipeline, which will integrate NER and POS tagging of URIII languages, either using Neural Networks of Rule-Based approach to perfect the results and provide a full set of translations for the texts. 
 
 Possible Mentors:
-Ravneet Punia
-Niko Schenk
+1. Ravneet Punia
+2. Niko Schenk
 
 [Project Repository](https://github.com/cdli-gh/Sumerian-NER)
 
