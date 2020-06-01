@@ -16,6 +16,9 @@ The CDLI offers catalogue and text data that are downloadable from our [Github d
 
 
 # List of potential project ideas
+[Prepare a universal translations converter](#prepare-a-universal-translations-converter)
+[Expanding our management of the journals with an open review system](#expanding-our-management-of-the-journals-with-an-open-review-system)
+[Your own project (bring 'em on!)](#your-own-project-bring-em-on)
 
 
 # Description of potential projects 
@@ -35,7 +38,7 @@ Skills required/preferred: Python, NLP
 ## Expanding our management of the journals with an open review system
 
 
-issue: https://gitlab.com/cdli/framework/issues/122 
+issue: https://gitlab.com/cdli/framework/issues/
 
 Outcomes: 
 
