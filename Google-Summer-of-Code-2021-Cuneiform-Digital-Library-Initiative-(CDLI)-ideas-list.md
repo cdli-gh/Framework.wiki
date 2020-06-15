@@ -16,14 +16,14 @@ The CDLI offers catalogue and text data that are downloadable from our [Github d
 
 
 # List of potential project ideas
-* [Prepare a universal translations converter](#prepare-a-universal-translations-converter)
+* [Prepare a universal transliterations converter](#prepare-a-universal-transliterations-converter)
 * [Expanding our management of the journals with an open review system](#expanding-our-management-of-the-journals-with-an-open-review-system)
 * [Your own project (bring 'em on!)](#your-own-project-bring-em-on)
 
 
 # Description of potential projects 
 
-## Prepare a universal translations converter
+## Prepare a universal transliterations converter
 
 issue: 
 * https://gitlab.com/cdli/framework/issues/  
