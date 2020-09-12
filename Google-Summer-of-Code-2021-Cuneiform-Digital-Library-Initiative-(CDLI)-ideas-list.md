@@ -13,6 +13,14 @@ The CDLI offers catalogue and text data that are downloadable from our [Github d
 
 # Potential mentors
 * Émilie Pagé-Perron Domain specialist / Web design (full stack) / NLP
+* Jacob L. Dahl Domain specialist
+* Nisheal John
+* Willis Monroe Domain specialist / Python
+* Logan Born
+* Vedant Wakalkar
+* Rune Rattenborg Domain specialist
+* Max Ionov NLP / LOD
+* Aman Singh
 
 
 # List of potential project ideas
