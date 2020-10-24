@@ -29,7 +29,8 @@ The CDLI offers catalogue and text data that are downloadable from our [Github d
 # List of potential project ideas
 * [Prepare a universal transliterations converter](#prepare-a-universal-transliterations-converter)
 * [Expanding our management of the journals with an open review system](#expanding-our-management-of-the-journals-with-an-open-review-system)
-* [Images management 2](images-management-2)
+* [Images management 2](#images-management-2)
+* [Search added features](#search-added-features)
 * [Your own project (bring 'em on!)](#your-own-project-bring-em-on)
 
 
@@ -54,16 +55,22 @@ issue: https://gitlab.com/cdli/framework/issues/
 
 Outcomes: 
 
-# Images management 2
+## Images management 2
 This project has two major objectives : 
 1) Prepare an image management dashboard for cdli artifacts
 2) Set up the collections download feature
 
-## Prepare an image management dashboard for cdli artifacts
+### Prepare an image management dashboard for cdli artifacts
 We need a dashboard which can show an admin which assets we have for each artifacts but also add, edit, delete, images using our archival images server. Access to images should also be managed there (some images are not public)
 
-## Set up the collections download feature
+### Set up the collections download feature
 We have a feature on the current cdli where collections owners can get a package of their images generated and a link sent by email to download the packages of images. We need to implement this feature in Framework. 
+
+
+## Search added features
+- Search per sign name / try all sign reading for each sign in search query
+- Search for artifacts with transliterations only
+- Search for artifacts with images only
 
 
 ## Your own project (bring 'em on!)
