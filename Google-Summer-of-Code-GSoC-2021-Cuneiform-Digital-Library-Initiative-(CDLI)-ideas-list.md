@@ -29,7 +29,7 @@ The CDLI offers catalogue and text data that are downloadable from our [Github d
 # List of potential project ideas
 * [Prepare a universal transliterations converter](#prepare-a-universal-transliterations-converter)
 * [Expanding our management of the journals with an open review system](#expanding-our-management-of-the-journals-with-an-open-review-system)
-* [Images management 2]
+* [Images management 2](images-management-2)
 * [Your own project (bring 'em on!)](#your-own-project-bring-em-on)
 
 
