@@ -31,6 +31,8 @@ The CDLI offers catalogue and text data that are downloadable from our [Github d
 * [Expanding our management of the journals with an open review system](#expanding-our-management-of-the-journals-with-an-open-review-system)
 * [Images management 2](#images-management-2)
 * [Search added features](#search-added-features)
+* [Aggregating components into a phrase-based MT system - Apertium]()
+* [Dependency parser for Sumerian]()
 * [Your own project (bring 'em on!)](#your-own-project-bring-em-on)
 
 
@@ -71,6 +73,10 @@ We have a feature on the current cdli where collections owners can get a package
 - Search per sign name / try all sign reading for each sign in search query
 - Search for artifacts with transliterations only
 - Search for artifacts with images only
+
+## Aggregating components into a phrase-based MT system - Apertium
+
+## Dependency parser for Sumerian
 
 
 ## Your own project (bring 'em on!)
