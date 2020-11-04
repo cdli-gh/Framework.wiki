@@ -31,8 +31,8 @@ The CDLI offers catalogue and text data that are downloadable from our [Github d
 * [Expanding our management of the journals with an open review system](#expanding-our-management-of-the-journals-with-an-open-review-system)
 * [Images management 2](#images-management-2)
 * [Search added features](#search-added-features)
-* [Aggregating components into a phrase-based MT system - Apertium]()
-* [Dependency parser for Sumerian]()
+* [Aggregating components into a phrase-based MT system - Apertium](#aggregating-components-into-a-phrase-based-mt-system---apertium)
+* [Dependency parser for Sumerian](#dependency-parser-for-sumerian)
 * [Your own project (bring 'em on!)](#your-own-project-bring-em-on)
 
 
