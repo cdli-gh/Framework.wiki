@@ -76,7 +76,94 @@ We have a feature on the current cdli where collections owners can get a package
 
 ## Aggregating components into a phrase-based MT system - Apertium
 
-## Dependency parser for Sumerian
+## Integrated syntactic parser for Sumerian
+
+As a result of the MTAAC project, we have morphological annotations and syntactic dependencies (and baseline parsers ["pre-annotators"] for them), but morphological analysis is performed independently from (before) syntactic parsing. However, case markers are sensitive to the phrase structure so that both should be predicted in a joint fashion.
+
+Goal is to develop a parser that performs joint morphological and syntactic parsing.
+
+Steps:
+- Take current MTAAC dependencies and transform them to phrase structures. Create an `NP` node for every noun that has a dependent and a `CL` node for every verb that has a dependent. Mark the head with the relation `HD`, link all dependencies to the newly created phrase by means of their dependency relation.
+
+	Example:
+
+		# tr.en: ruler of Lagasz built his E-dura
+		1       ...-x-x _[_]    u       u       7       dep     _
+		2       ensi2   ensi2[ruler]    N       N       7       ERG     _
+		3       lagasz{ki}-ke4  lagasz{ki}[1]   SN      SN.GEN.ERG      2       GEN     _
+		4       e2      e2[house]       N       N       6       nmod       _
+		5       ansze   _       N       N       6       nmod       _
+		6       dur9{ur3}-ka-ni e2-{ansze}du24-ur3[1]   TN      TN.3-SG-H-POSS.ABS      7       ABS     _
+		7       mu-na-du3       du3[build]      V       VEN.3-SG-H.DAT.3-SG-H-A.V.3-SG-P        0       root    _
+
+	Expected result:
+
+		# tr.en: ruler of Lagasz built his E-dura
+		(CL
+		  (u-dep       ...-x-x)
+		  (NP-ERG
+		    (N-HD      ensi2)
+		    (SN-GEN    lagasz{ki}-ke4) )
+		  (NP-ABS
+		    (N-nmod    e2)
+		    (N-nmod    ansze)
+		    (TN-HD     dur9{ur3}-ka-ni) )
+		  (V-HD        mu-na-du3) )
+
+- Integrate the morphosyntactic analysis into the tree structure. Every `.`-separated element of the morphological analysis should become a separate node in the phrase node that represents the original token. The word itself is treated like an opaque string and positioned in accordance with its POS tag in the morphological analysis and marked as the head. All other morphology nodes receive the empty string (`*`).
+
+	Expected result:
+
+		# tr.en: ruler of Lagasz built his E-dura
+		(CL
+		  (u-dep          ...-x-x)
+		  (NP-ERG
+		    (N-HD          ensi2)
+		    (SN-GEN                           # phrase = original word 
+		      (SN-HD       lagasz{ki}-ke4)	# insert token to the position of its POS
+		      (GEN         *) 
+		      (ERG         *) ) )             # segmentation follows original annotation 
+		  (NP-ABS
+		    (N-nmod
+		      (N-HD         e2) )              # no additional morphology given
+		    (N-nmod    
+		      (N-HD         ansze) )           # no additional morphology given
+		    (TN-HD
+		      (TN-HD        dur9{ur3}-ka-ni)   # insert token into the position of its POS
+		      (3-SG-H       *
+		      (POSS         *)
+		      (ABS          *) ) )
+		  (V-HD
+		    (VEN            *)
+		    (3-SG-H         *)
+		    (DAT            *) 
+		    (3-SG-H-A       *)
+		    (V-HD           mu-na-du3)          # insert token into the position of its POS
+		    (3-SG-P         *) ) )
+
+	Remark: This transformation should *strictly mirror* the original format. A more correct analysis would be to attach the `ERG` node to `NP-ERG`, but such linguistically informed interpretation is beyond the scope of this task. 
+- Convert to a dependency representation, with `HD`-marked nodes as heads and terminal nodes as tokens
+
+	Expected result
+	
+		1  ...-x-x         u        16 dep
+		2  ensi2           N        16 ERG
+		3  lagasz{ki}-ke4  SN       2  GEN
+		4  *               GEN      3  _
+		5  *               ERG      3  _
+		6  e2              N        8  nmod
+		7  ansze           N        8  nmod
+		8  dur9{ur3}-ka-ni TN       16 ABS
+		9  *               3-SG-H   8  _
+		10 *               POSS     8  _
+		11 *               ABS      8  _
+		12 *               VEN      16 _
+		13 *               3-SG-H   16 _
+		14 *               DAT      16 _ 
+		15 *               3-SG-H-A 16 _
+		16 mu-na-du3       V        0  root
+		17 *               3-SG-P   16 _
+- Replicate (and possibly, improve) a state-of-the-art approach on dependency parsing with empy categories (see https://www.aclweb.org/anthology/K17-1035/) on the resulting parses.
 
 
 ## Your own project (bring 'em on!)
