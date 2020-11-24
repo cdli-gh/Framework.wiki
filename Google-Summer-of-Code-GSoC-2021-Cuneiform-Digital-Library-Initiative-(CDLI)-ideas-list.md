@@ -22,6 +22,7 @@ The CDLI offers catalogue and text data that are downloadable from our [Github d
 * Logan Born
 * Vedant Wakalkar
 * Rune Rattenborg Domain specialist
+* Christian Chiarcos NLP / LOD
 * Max Ionov NLP / LOD
 * Aman Singh
 
@@ -76,11 +77,11 @@ We have a feature on the current cdli where collections owners can get a package
 
 ## Aggregating components into a phrase-based MT system - Apertium
 
-## Integrated syntactic parser for Sumerian
+## Dependency parser for Sumerian
 
 As a result of the MTAAC project, we have morphological annotations and syntactic dependencies (and baseline parsers ["pre-annotators"] for them), but morphological analysis is performed independently from (before) syntactic parsing. However, case markers are sensitive to the phrase structure so that both should be predicted in a joint fashion.
 
-Goal is to develop a parser that performs joint morphological and syntactic parsing.
+Goal is to develop a parser that performs joint morphological and syntactic parsing. Because characters in the transliteration do not directly correspond to morphemes, morphological annotations are addes as empty nodes in the syntactic parse. This has the advantage of supporting the annotation of texts where morphology is systematically omitted.
 
 Steps:
 - Take current MTAAC dependencies and transform them to phrase structures. Create an `NP` node for every noun that has a dependent and a `CL` node for every verb that has a dependent. Mark the head with the relation `HD`, link all dependencies to the newly created phrase by means of their dependency relation.
@@ -163,8 +164,7 @@ Steps:
 		15 *               3-SG-H-A 16 _
 		16 mu-na-du3       V        0  root
 		17 *               3-SG-P   16 _
-- Replicate (and possibly, improve) a state-of-the-art approach on dependency parsing with empy categories (see https://www.aclweb.org/anthology/K17-1035/) on the resulting parses.
-
+- Replicate (and possibly, improve) a state-of-the-art approach on dependency parsing with empty categories (see https://www.aclweb.org/anthology/K17-1035/) on the resulting parses.
 
 ## Your own project (bring 'em on!)
 We are interested in expanding our technological capabilities in processing, analyzing and distributing (including visualization and accessibility) our catalogue and textual derived data. If you have an idea that could be reused either to reproduce your research or enhance further developments in the disciplines of Assyriology, Computational Linguistics or Computer Science, reach out to us and we can work together on preparing a project suitable for you, CDLI and GSoC.
