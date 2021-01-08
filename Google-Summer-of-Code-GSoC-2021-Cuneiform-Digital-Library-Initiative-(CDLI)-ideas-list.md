@@ -77,11 +77,37 @@ We have a feature on the current cdli where collections owners can get a package
 
 ## Aggregating components into a phrase-based MT system - Apertium
 
+Current statistical and neural models face sparsity issues. For low-resource languages, symbolic machine translation is a viable alternative, and with annotations and annotation tools for Sumerian developed in the last years by CDLI/MTAAC, this becomes now a realistic possibility. 
+
+Proposal: Develop a Sumerian-English language pair of the Apertium machine translation platform (https://www.apertium.org/). 
+
+Apertium is relatively widely used for this purpose, it is free software and released under the terms of the GNU General Public License.
+
+Starting points:
+
+- https://wiki.apertium.org/wiki/Apertium_New_Language_Pair_HOWTO 
+- https://wiki.apertium.org/wiki/How_to_bootstrap_a_new_pair
+
+For this project, it is possible to reach out to the Apertium community, as well (also active on GSoC): 
+
+- http://wiki.apertium.org/wiki/IRC
+
+Requirements:
+- background in NLP or linguistics
+- programming in Python, Java or Perl
+- XML
+
 ## Dependency parser for Sumerian
 
 As a result of the MTAAC project, we have morphological annotations and syntactic dependencies (and baseline parsers ["pre-annotators"] for them), but morphological analysis is performed independently from (before) syntactic parsing. However, case markers are sensitive to the phrase structure so that both should be predicted in a joint fashion.
 
-Goal is to develop a parser that performs joint morphological and syntactic parsing. Because characters in the transliteration do not directly correspond to morphemes, morphological annotations are addes as empty nodes in the syntactic parse. This has the advantage of supporting the annotation of texts where morphology is systematically omitted.
+Proposal: Create a dependency parser that performs syntactic and morphological annotation in parallel. This involves two main tasks: Data preparation and machine learning.
+
+Requirements:
+- programming in Python or Java
+
+Detailed description:
+Goal is to develop a parser that performs joint morphological and syntactic parsing. Because characters in the transliteration do not directly correspond to morphemes, morphological annotations are added as empty nodes in the syntactic parse. This has the advantage of supporting the annotation of texts where morphology is systematically omitted.
 
 Steps:
 - Take current MTAAC dependencies and transform them to phrase structures. Create an `NP` node for every noun that has a dependent and a `CL` node for every verb that has a dependent. Mark the head with the relation `HD`, link all dependencies to the newly created phrase by means of their dependency relation.
