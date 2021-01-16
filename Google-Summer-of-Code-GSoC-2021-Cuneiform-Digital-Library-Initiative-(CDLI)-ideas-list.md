@@ -14,18 +14,16 @@ CDLI is a collaboration of developers, language scientists, machine learning eng
 
 The CDLI offers catalogue and text data that are downloadable from our [Github data repository](https://github.com/cdli-gh/data), image files that can be simply harvested online or obtained on demand (including higher resolution images, for research purposes only), and textual annotations that are currently being prepared by the [MTAAC research team](https://cdli-gh.github.io/mtaac/about/).  
 
-# Potential mentors
+# Mentors
 * Émilie Pagé-Perron Domain specialist / Web design (full stack) / NLP
 * Jacob L. Dahl Domain specialist
 * Nisheal John
 * Willis Monroe Domain specialist / Python
 * Logan Born
 * Vedant Wakalkar
-* Rune Rattenborg Domain specialist
-* Christian Chiarcos NLP / LOD
+* Christian Chiarcos NLP / ML / LOD 
 * Max Ionov NLP / LOD
 * Aman Singh
-
 
 # List of potential project ideas
 * [Prepare a universal transliterations converter](#prepare-a-universal-transliterations-converter)
