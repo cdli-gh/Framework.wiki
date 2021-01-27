@@ -16,14 +16,11 @@ The CDLI offers catalogue and text data that are downloadable from our [Github d
 
 # Mentors
 * Émilie Pagé-Perron Domain specialist / Web design (full stack) / NLP
-* Jacob L. Dahl Domain specialist
-* Nisheal John
-* Willis Monroe Domain specialist / Python
 * Logan Born
 * Vedant Wakalkar
-* Christian Chiarcos NLP / ML / LOD 
-* Max Ionov NLP / LOD
-* Aman Singh
+* Erica Scarpa
+* Laura 
+* Samarth 
 
 # List of potential project ideas
 * [Prepare a universal transliterations converter](#prepare-a-universal-transliterations-converter)
@@ -32,24 +29,25 @@ The CDLI offers catalogue and text data that are downloadable from our [Github d
 * [Search added features](#search-added-features)
 * [Aggregating components into a phrase-based MT system - Apertium](#aggregating-components-into-a-phrase-based-mt-system---apertium)
 * [Dependency parser for Sumerian](#dependency-parser-for-sumerian)
+* Data Curation Challenge
 * [Your own project (bring 'em on!)](#your-own-project-bring-em-on)
 
 
 # Description of potential projects 
 
-## Prepare a universal transliterations converter
+## Transliterations editor and API (NLP)
+Mentor(s): Ilya Khait  
 
 issue: 
 * https://gitlab.com/cdli/framework/issues/  
 
 Outcomes:
-The deliverable for this project is a piece of software which can be used as a standalone, although it should also me implemented in the cdli framework as a service, through API call and through a form for users. THe tool should be written in Python. 
 
 
 Skills required/preferred: Python, NLP
 
-
 ## Expanding our management of the journals with an open review system
+Mentor(s): Nisheal, Laura
 
 
 issue: https://gitlab.com/cdli/framework/issues/
@@ -57,6 +55,8 @@ issue: https://gitlab.com/cdli/framework/issues/
 Outcomes: 
 
 ## Images management 2
+Mentor(s): Jacob L. Dahl  
+
 This project has two major objectives : 
 1) Prepare an image management dashboard for cdli artifacts
 2) Set up the collections download feature
@@ -69,6 +69,8 @@ We have a feature on the current cdli where collections owners can get a package
 
 
 ## Search added features
+Mentor(s): Vedant Wakalkar  
+
 - Search per sign name / try all sign reading for each sign in search query
 - Search for artifacts with transliterations only
 - Search for artifacts with images only
@@ -96,6 +98,7 @@ Requirements:
 - XML
 
 ## Dependency parser for Sumerian
+Mentor(s): Christian Chiarcos  
 
 As a result of the MTAAC project, we have morphological annotations and syntactic dependencies (and baseline parsers ["pre-annotators"] for them), but morphological analysis is performed independently from (before) syntactic parsing. However, case markers are sensitive to the phrase structure so that both should be predicted in a joint fashion.
 
@@ -189,6 +192,9 @@ Steps:
 		16 mu-na-du3       V        0  root
 		17 *               3-SG-P   16 _
 - Replicate (and possibly, improve) a state-of-the-art approach on dependency parsing with empty categories (see https://www.aclweb.org/anthology/K17-1035/) on the resulting parses.
+
+## Data Curation Challenge
+Mentor(s): Émilie Pagé-Perron  
 
 ## Your own project (bring 'em on!)
 We are interested in expanding our technological capabilities in processing, analyzing and distributing (including visualization and accessibility) our catalogue and textual derived data. If you have an idea that could be reused either to reproduce your research or enhance further developments in the disciplines of Assyriology, Computational Linguistics or Computer Science, reach out to us and we can work together on preparing a project suitable for you, CDLI and GSoC.
