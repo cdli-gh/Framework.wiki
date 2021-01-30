@@ -69,6 +69,8 @@ Mentor(s): Vedant Wakalkar
 
 ## Aggregating components into a phrase-based MT system - Apertium
 
+Mentor(s): Rachit Bansal, supported by Christian Chiarcos
+
 Current statistical and neural models face sparsity issues. For low-resource languages, symbolic machine translation is a viable alternative, and with annotations and annotation tools for Sumerian developed in the last years by CDLI/MTAAC, this becomes now a realistic possibility. 
 
 Proposal: Develop a Sumerian-English language pair of the Apertium machine translation platform (https://www.apertium.org/). 
@@ -90,7 +92,7 @@ Requirements:
 - XML
 
 ## Dependency parser for Sumerian
-Mentor(s): Christian Chiarcos  
+Mentor(s): Christian Chiarcos, Max Ionov
 
 As a result of the MTAAC project, we have morphological annotations and syntactic dependencies (and baseline parsers ["pre-annotators"] for them), but morphological analysis is performed independently from (before) syntactic parsing. However, case markers are sensitive to the phrase structure so that both should be predicted in a joint fashion.
 
