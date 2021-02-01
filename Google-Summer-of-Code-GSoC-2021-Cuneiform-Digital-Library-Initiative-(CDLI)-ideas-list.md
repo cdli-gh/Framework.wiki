@@ -27,16 +27,37 @@ The CDLI offers catalogue and text data that are downloadable from our [Github d
 
 # Description of potential projects 
 
-## Transliterations editor and API (NLP)
+## Transliterations editor and API
 Mentor(s): Ilya Khait  
 
-issue: 
-* https://gitlab.com/cdli/framework/issues/  
+JTF is a new JSON-based format for transliterations that aims to make cuneiform textual data easily accessible for processing and modifications. It comes with a NodeJS API to provide an [ATF format](http://oracc.ub.uni-muenchen.de/doc/help/editinginatf/) parser and converter, a CRUD interface and a module for sign list operations. A React web application is being developed to import transliterations from files, check format, edit, export etc.
+
+The task is to integrate this infrastructure into CDLI's framework and allow crowdsourcing and individual work on texts.
 
 Outcomes:
+- Framework integration:
+  - The JTF API and web application run in a framework docker container.
+  - The web application is accessible via a framework URL.
+- Web application:
+  - Users can add / modify transliterations data and send them for approval directly from the application.
+  - Admins (CDLI Autorisation required) can use the application to check and approve changes.
+- CDLI database:
+  - Stores JTF data.
+  - Has a version control system that efficiently stores changes to transliterations.
 
+Bonus:
+- Framework API integration:
+  - JTF API integration with the framework's public API.
+- JTF API & Web application:
+  - Plugins and addons, e.g. to annotate linguistic features / images, to compare and highlight changes etc.
+  - Standalone desktop / mobile version for different platforms.
 
-Skills required/preferred: Python, NLP
+Skills required: 
+- CakePHP
+- Docker
+- NodeJS
+- Webpack
+- React & Redux
 
 ## Expanding our management of the journals with an open review system
 Mentor(s): Nisheal, Laura
