@@ -15,7 +15,7 @@ CDLI is a collaboration of developers, language scientists, machine learning eng
 The CDLI offers catalogue and text data that are downloadable from our [Github data repository](https://github.com/cdli-gh/data), image files that can be simply harvested online or obtained on demand (including higher resolution images, for research purposes only), and textual annotations that are currently being prepared by the [MTAAC research team](https://cdli-gh.github.io/mtaac/about/).  
 
 # List of potential project ideas
-* [Prepare a universal transliterations converter](#prepare-a-universal-transliterations-converter)
+* [Transliterations editor and API](#transliterations-editor-and-api)
 * [Expanding our management of the journals with an open review system](#expanding-our-management-of-the-journals-with-an-open-review-system)
 * [Images management 2](#images-management-2)
 * [Search added features](#search-added-features)
