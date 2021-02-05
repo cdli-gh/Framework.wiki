@@ -16,12 +16,8 @@ The CDLI offers catalogue and text data that are downloadable from our [Github d
 
 # List of potential project ideas
 * [Transliterations editor and API](#transliterations-editor-and-api)
-* [Expanding our management of the journals with an open review system](#expanding-our-management-of-the-journals-with-an-open-review-system)
-* [Images management 2](#images-management-2)
-* [Search added features](#search-added-features)
 * [Aggregating components into a phrase-based MT system - Apertium](#aggregating-components-into-a-phrase-based-mt-system---apertium)
 * [Dependency parser for Sumerian](#dependency-parser-for-sumerian)
-* Data Curation Challenge
 * [Your own project (bring 'em on!)](#your-own-project-bring-em-on)
 
 
@@ -58,35 +54,6 @@ Skills required:
 - NodeJS
 - Webpack
 - React & Redux
-
-## Expanding our management of the journals with an open review system
-Mentor(s): Nisheal, Laura
-
-
-issue: https://gitlab.com/cdli/framework/issues/
-
-Outcomes: 
-
-## Images management 2
-Mentor(s): Jacob L. Dahl  
-
-This project has two major objectives : 
-1) Prepare an image management dashboard for cdli artifacts
-2) Set up the collections download feature
-
-### Prepare an image management dashboard for cdli artifacts
-We need a dashboard which can show an admin which assets we have for each artifacts but also add, edit, delete, images using our archival images server. Access to images should also be managed there (some images are not public)
-
-### Set up the collections download feature
-We have a feature on the current cdli where collections owners can get a package of their images generated and a link sent by email to download the packages of images. We need to implement this feature in Framework. 
-
-
-## Search added features
-Mentor(s): Vedant Wakalkar  
-
-- Search per sign name / try all sign reading for each sign in search query
-- Search for artifacts with transliterations only
-- Search for artifacts with images only
 
 ## Aggregating components into a phrase-based MT system - Apertium
 
@@ -207,9 +174,6 @@ Steps:
 		16 mu-na-du3       V        0  root
 		17 *               3-SG-P   16 _
 - Replicate (and possibly, improve) a state-of-the-art approach on dependency parsing with empty categories (see https://www.aclweb.org/anthology/K17-1035/) on the resulting parses.
-
-## Data Curation Challenge
-Mentor(s): Émilie Pagé-Perron  
 
 ## Your own project (bring 'em on!)
 We are interested in expanding our technological capabilities in processing, analyzing and distributing (including visualization and accessibility) our catalogue and textual derived data. If you have an idea that could be reused either to reproduce your research or enhance further developments in the disciplines of Assyriology, Computational Linguistics or Computer Science, reach out to us and we can work together on preparing a project suitable for you, CDLI and GSoC.
