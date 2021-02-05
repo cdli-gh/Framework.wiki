@@ -34,17 +34,18 @@ Outcomes:
 - Framework integration:
   - The JTF API and web application run in a framework docker container.
   - The web application is accessible via a framework URL.
-- Web application:
-  - Users can add / modify transliterations data and send them for approval directly from the application.
-  - Admins (CDLI Autorisation required) can use the application to check and approve changes.
 - CDLI database:
   - Stores JTF data.
   - Has a version control system that efficiently stores changes to transliterations.
-
-Bonus:
 - Framework API integration:
   - JTF API integration with the framework's public API.
-- JTF API & Web application:
+  - JTF output function in the API.
+
+Bonus:
+- CDLI Crowdsourcing functions:
+  - Users can add / modify transliterations data and send them for approval directly from the application.
+  - Admins (CDLI Autorisation required) can use the application to check and approve changes.
+- Application development:
   - Plugins and addons, e.g. to annotate linguistic features / images, to compare and highlight changes etc.
   - Standalone desktop / mobile version for different platforms.
 
