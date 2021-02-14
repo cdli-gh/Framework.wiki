@@ -19,7 +19,7 @@ The CDLI offers catalogue and text data that are downloadable from our [Github d
 * [Aggregating components into a phrase-based MT system - Apertium](#aggregating-components-into-a-phrase-based-mt-system---apertium)
 * [Dependency parser for Sumerian](#dependency-parser-for-sumerian)
 * [Journals Open Review Workflow and Integration](#journals-open-review-workflow-and-integration)
-* [Digital Library Management](#)
+* [Digital Library Management](#digital-library-management)
 
 
 # Description of potential projects 
@@ -199,34 +199,36 @@ Do we also want public comments from logged in individuals?  See https://arxiv.o
 The software we intend to use: https://pkp.sfu.ca/ojs/ojs_download/  
 
 ## Digital Library Management
-Mentor(s): Jacob L. Dahl  
-Topics: Full stack, PHP, images management  
+Mentor(s): Jacob L. Dahl    
+Topics: Full stack, PHP, images management    
 
-This project is about preparing a dashboard which can show an admin the visual assets of the digital library for each artifact but also add, edit, delete, images using our archival images server as a source of better quality images to prepare their web counterpart. Access to images should also be managed there (some images are not public).
+This project is about preparing a dashboard which can show an admin the visual assets of the digital library for each artifact but also add, edit, delete, images using our archival images server as a source of better quality images to prepare their web counterpart. Access to images should also be managed there (some images are not public).  
+
 **Objectives**
-_Primary_
-Develop a dashboard and a series of workflows so admins can manage the digital library (dl)
-Populate the tables with information from the current dl 
-Keep the system flexible so we can create an extension for crowdsourcing of images in the future
-_Secondary_
-Assist in setting up an automated grab of archival and raw images from the VM, to the archival server. These images will have been uploaded through the images manager or the minio interface. 
-Set up a granular access to images at the image level (instead of at the artifact level)
+_Primary_  
+* Develop a dashboard and a series of workflows so admins can manage the digital library (dl)
+* Populate the tables with information from the current dl 
+* Keep the system flexible so we can create an extension for crowdsourcing of images in the future
 
-Operations handled by the images manager
-Create web version of images for an artifact using the archival version
-Change the type for an image (main, detail, envelope, lineart, lineart detail, etc)
-Associate existing images with a different artifact (when an error was made)
-Associate images with artifacts, images which are currently associated with no artifact
-Overview of assets for one artifact
-Overview of assets for all artifacts (stats, also per collection)
-Granular access for images management
+_Secondary_  
+* Assist in setting up an automated grab of archival and raw images from the VM, to the archival server. These images will have been uploaded through the images manager or the minio interface.   
+* Set up a granular access to images at the image level (instead of at the artifact level)  
 
-**Skills**
-Familiarity with tiff / jpg  and vector handling libraries
-Familiarity with managing larger sets of files
-Understanding of Docker, linux
-PHP / CakePHP/HTML/CSS
-Able to communicate complex ideas to non-specialists
+**Operations handled by the images manager**
+* Create web version of images for an artifact using the archival version
+* Change the type for an image (main, detail, envelope, lineart, lineart detail, etc)
+* Associate existing images with a different artifact (when an error was made)
+* Associate images with artifacts, images which are currently associated with no artifact
+* Overview of assets for one artifact
+* Overview of assets for all artifacts (stats, also per collection)
+* Granular access for images management
+
+**Skills**  
+* Familiarity with tiff / jpg  and vector handling libraries
+* Familiarity with managing larger sets of files
+* Understanding of Docker, linux
+* PHP / CakePHP/HTML/CSS
+* Able to communicate complex ideas to non-specialists
 
 
 <!--
