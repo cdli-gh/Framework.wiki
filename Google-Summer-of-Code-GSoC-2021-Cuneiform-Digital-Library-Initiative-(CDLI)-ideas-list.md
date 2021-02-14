@@ -18,7 +18,8 @@ The CDLI offers catalogue and text data that are downloadable from our [Github d
 * [Transliterations editor and API](#transliterations-editor-and-api)
 * [Aggregating components into a phrase-based MT system - Apertium](#aggregating-components-into-a-phrase-based-mt-system---apertium)
 * [Dependency parser for Sumerian](#dependency-parser-for-sumerian)
-* [Your own project (bring 'em on!)](#your-own-project-bring-em-on)
+* [Journals Open Review Workflow and Integration](#)
+* [Digital Library Management](#)
 
 
 # Description of potential projects 
@@ -176,7 +177,59 @@ Steps:
 		17 *               3-SG-P   16 _
 - Replicate (and possibly, improve) a state-of-the-art approach on dependency parsing with empty categories (see https://www.aclweb.org/anthology/K17-1035/) on the resulting parses.
 
-## Your own project (bring 'em on!)
-We are interested in expanding our technological capabilities in processing, analyzing and distributing (including visualization and accessibility) our catalogue and textual derived data. If you have an idea that could be reused either to reproduce your research or enhance further developments in the disciplines of Assyriology, Computational Linguistics or Computer Science, reach out to us and we can work together on preparing a project suitable for you, CDLI and GSoC.
+## Journals Open Review Workflow and Integration
+Mentor(s): Nisheal John
+Topics: Full Stack, PHP, Docker & Integrations, Publishing, Reviewing.
 
+This project concerns the CDLI journals workflow before we are ready to publish an article. Open Journals should be implemented in our stack as a standalone app or integrated into the framework. 
+
+**The workflow should handle:**
+Submission of articles for the journals
+All steps of the (open) review (author and reviewers known to each other) process
+Document and publish “article history”, listing original submission date (possible access to submitted version), review date, major revisions, first publication date, any later revisions. (See for example https://www.springer.com/gp/livingreviews?countryChanged=true)
+
+For a true open access open review journal see <https://www.solid-earth.net/5/425/2014/se-5-425-2014.html>
+
+Additionally, further integration with the framework is required:
+Reviewers should be linked with their author profile
+Integrating endorsement of reviewers with published articles
+Integrating (some) review comments and final reviewer comments with published articles entries
+
+Do we also want public comments from logged in individuals?  See https://arxiv.org/ 
+The software we intend to use: https://pkp.sfu.ca/ojs/ojs_download/  
+
+## Digital Library Management
+Mentor(s): Jacob L. Dahl  
+Topics: Full stack, PHP, images management  
+
+This project is about preparing a dashboard which can show an admin the visual assets of the digital library for each artifact but also add, edit, delete, images using our archival images server as a source of better quality images to prepare their web counterpart. Access to images should also be managed there (some images are not public).
+**Objectives**
+_Primary_
+Develop a dashboard and a series of workflows so admins can manage the digital library (dl)
+Populate the tables with information from the current dl 
+Keep the system flexible so we can create an extension for crowdsourcing of images in the future
+_Secondary_
+Assist in setting up an automated grab of archival and raw images from the VM, to the archival server. These images will have been uploaded through the images manager or the minio interface. 
+Set up a granular access to images at the image level (instead of at the artifact level)
+
+Operations handled by the images manager
+Create web version of images for an artifact using the archival version
+Change the type for an image (main, detail, envelope, lineart, lineart detail, etc)
+Associate existing images with a different artifact (when an error was made)
+Associate images with artifacts, images which are currently associated with no artifact
+Overview of assets for one artifact
+Overview of assets for all artifacts (stats, also per collection)
+Granular access for images management
+
+**Skills**
+Familiarity with tiff / jpg  and vector handling libraries
+Familiarity with managing larger sets of files
+Understanding of Docker, linux
+PHP / CakePHP/HTML/CSS
+Able to communicate complex ideas to non-specialists
+
+
+<!--
+## Your own project (bring 'em on!)
+We are interested in expanding our technological capabilities in processing, analyzing and distributing (including visualization and accessibility) our catalogue and textual derived data. If you have an idea that could be reused either to reproduce your research or enhance further developments in the disciplines of Assyriology, Computational Linguistics or Computer Science, reach out to us and we can work together on preparing a project suitable for you, CDLI and GSoC.-->
 epp@ucla.edu
