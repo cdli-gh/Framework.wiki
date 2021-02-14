@@ -18,7 +18,7 @@ The CDLI offers catalogue and text data that are downloadable from our [Github d
 * [Transliterations editor and API](#transliterations-editor-and-api)
 * [Aggregating components into a phrase-based MT system - Apertium](#aggregating-components-into-a-phrase-based-mt-system---apertium)
 * [Dependency parser for Sumerian](#dependency-parser-for-sumerian)
-* [Journals Open Review Workflow and Integration](#)
+* [Journals Open Review Workflow and Integration](#journals-open-review-workflow-and-integration)
 * [Digital Library Management](#)
 
 
