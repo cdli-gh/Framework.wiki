@@ -178,25 +178,25 @@ Steps:
 - Replicate (and possibly, improve) a state-of-the-art approach on dependency parsing with empty categories (see https://www.aclweb.org/anthology/K17-1035/) on the resulting parses.
 
 ## Journals Open Review Workflow and Integration
-Mentor(s): Nisheal John
-Topics: Full Stack, PHP, Docker & Integrations, Publishing, Reviewing.
+Mentor(s): Nisheal John  
+Topics: Full Stack, PHP, Docker & Integrations, Publishing, Reviewing.  
 
 This project concerns the CDLI journals workflow before we are ready to publish an article. Open Journals should be implemented in our stack as a standalone app or integrated into the framework. 
 
-**The workflow should handle:**
-Submission of articles for the journals
-All steps of the (open) review (author and reviewers known to each other) process
-Document and publish “article history”, listing original submission date (possible access to submitted version), review date, major revisions, first publication date, any later revisions. (See for example https://www.springer.com/gp/livingreviews?countryChanged=true)
+**The workflow should handle:**  
+* Submission of articles for the journals
+* All steps of the (open) review (author and reviewers known to each other) process
+* Document and publish “article history”, listing original submission date (possible access to submitted version), review date, major revisions, first publication date, any later revisions. (See for example https://www.springer.com/gp/livingreviews?countryChanged=true)
+  
+For a true open access open review journal see <https://www.solid-earth.net/5/425/2014/se-5-425-2014.html>  
+   
+**Additionally, further integration with the framework is required:**
+* Reviewers should be linked with their author profile
+* Integrating endorsement of reviewers with published articles
+* Integrating (some) review comments and final reviewer comments with published articles entries
 
-For a true open access open review journal see <https://www.solid-earth.net/5/425/2014/se-5-425-2014.html>
-
-Additionally, further integration with the framework is required:
-Reviewers should be linked with their author profile
-Integrating endorsement of reviewers with published articles
-Integrating (some) review comments and final reviewer comments with published articles entries
-
-Do we also want public comments from logged in individuals?  See https://arxiv.org/ 
-The software we intend to use: https://pkp.sfu.ca/ojs/ojs_download/  
+Do we also want public comments from logged in individuals?  See https://arxiv.org/   
+The software we intend to use: https://pkp.sfu.ca/ojs/ojs_download/    
 
 ## Digital Library Management
 Mentor(s): Jacob L. Dahl    
@@ -204,7 +204,8 @@ Topics: Full stack, PHP, images management
 
 This project is about preparing a dashboard which can show an admin the visual assets of the digital library for each artifact but also add, edit, delete, images using our archival images server as a source of better quality images to prepare their web counterpart. Access to images should also be managed there (some images are not public).  
 
-**Objectives**
+**Objectives**  
+
 _Primary_  
 * Develop a dashboard and a series of workflows so admins can manage the digital library (dl)
 * Populate the tables with information from the current dl 
