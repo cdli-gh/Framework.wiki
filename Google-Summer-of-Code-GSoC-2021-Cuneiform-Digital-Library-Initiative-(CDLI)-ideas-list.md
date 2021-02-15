@@ -22,7 +22,7 @@ The CDLI offers catalogue and text data that are downloadable from our [Github d
 * [Dependency parser for Sumerian](#dependency-parser-for-sumerian)
 * [Journals Open Review Workflow and Integration](#journals-open-review-workflow-and-integration)
 * [Digital Library Management](#digital-library-management)
-* [Discovery search and advanced search features]()
+* [Discovery search and advanced search features](#discovery-search-and-advanced-search-features)
 
 
 # Description of potential projects 
