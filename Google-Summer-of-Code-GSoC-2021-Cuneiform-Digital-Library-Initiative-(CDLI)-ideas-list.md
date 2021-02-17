@@ -23,6 +23,7 @@ The CDLI offers catalogue and text data that are downloadable from our [Github d
 * [Journals Open Review Workflow and Integration](#journals-open-review-workflow-and-integration)
 * [Digital Library Management](#digital-library-management)
 * [Discovery search and advanced search features](#discovery-search-and-advanced-search-features)
+* [Design challenge](#design-challenge)
 
 
 # Description of potential projects 
@@ -270,6 +271,33 @@ Skills : CakePHP, ElasticSearch, JS, HTML.
 * https://gitlab.com/cdli/framework/-/merge_requests/169
 * https://gitlab.com/cdli/framework/-/issues/348 
 
+## Design challenge
+Mentor(s): Samarth Sharma, Amaan Iqbal  
+
+We have implemented parts of our new design (see Figma link below) but our full stack developers have prepared modules for which the design of the implementation diverges. We need to re-unify the design and simplify the interface overall. You can decide on  your own objectives for this project, keeping in mind that our goal this summer is getting as close as possible to a beta version of the framework. Think about how to use your 175 hours wisly for maximum enhancements. The public facing interface has to be as accessible (AA WCAG) as possible and fallbacks for those without javascript need to be designed. In the administrative pages, JS can be used freely to increase functionality. 
+### Objectives
+* Plan and implement the admin dashboard (https://gitlab.com/cdli/framework/-/issues/75)
+* Not all logged in users have access to the admin dashboard
+* Not all with access to dashboard can see and use all admin functionalities
+* Merge the admin and public templates 
+* we are having menu discrepancies problems
+* Unify the presentation of all pages
+* View / Edit / Index pages for all entities should be similar
+* Remove the related actions block and add a local sub-menu instead
+* Enhance the display of a single artifact & expanded search results
+* Design the add and edit artifact pages (front end only, back end bonus)
+### Skills
+* Pro at HTML and CSS
+* Bootstrap
+* Accessibility
+* Javascript
+
+On Zeplin: https://zpl.io/2GGKPwm  
+On Figma: https://www.figma.com/file/LA1138Ao8EqY1YcG5NLKhiZy/CDLI?node-id=0%3A1 
+Issues : https://gitlab.com/cdli/framework/-/issues?label_name%5B%5D=dev%3Afront+end 
+
+Try these issues while preparing your proposal:  
+https://gitlab.com/cdli/framework/-/issues?scope=all&utf8=%E2%9C%93&state=opened&label_name[]=good%20first%20issue&label_name[]=dev%3Afront%20end 
 
 <!--
 ## Your own project (bring 'em on!)
