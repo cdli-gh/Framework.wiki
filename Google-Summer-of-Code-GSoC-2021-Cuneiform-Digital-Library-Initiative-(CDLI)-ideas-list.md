@@ -24,6 +24,7 @@ The CDLI offers catalogue and text data that are downloadable from our [Github d
 * [Digital Library Management](#digital-library-management)
 * [Discovery search and advanced search features](#discovery-search-and-advanced-search-features)
 * [Design challenge](#design-challenge)
+* [Ancient compositions scores management](#ancient-compositions-scores-management)
 
 
 # Description of potential projects 
@@ -298,6 +299,24 @@ Issues : https://gitlab.com/cdli/framework/-/issues?label_name%5B%5D=dev%3Afront
 
 Try these issues while preparing your proposal:  
 https://gitlab.com/cdli/framework/-/issues?scope=all&utf8=%E2%9C%93&state=opened&label_name[]=good%20first%20issue&label_name[]=dev%3Afront%20end 
+
+
+## Ancient compositions scores management
+Mentor(s): Christie Carr  
+Technical mentor: Émilie Pagé-Perron  
+
+Transliterations of cuneiform texts that are witnesses to literary compositions have encoded line numbers for the associated composition. Based on those line numbers, it is possible to generate "scores" or list of the same line of a composition but from different documents in which they appear.  
+
+The current system can be found here: https://cdli.ucla.edu/tools/scores/partitur-index.html    
+
+This task entails preparing a main index page of compositions and a single composition view page which will display the score for that particular composition, and the associated translation. This requires writing a parser wich will assemble composite scores based on individual texts which are marked with associated line numbers for the composite version of the text.
+
+Description of the challenge in technical terms: https://gitlab.com/cdli/framework/issues/147  
+
+**Skills & Knowledge**
+Full stack development
+CakePHP conventions and practice
+
 
 <!--
 ## Your own project (bring 'em on!)
