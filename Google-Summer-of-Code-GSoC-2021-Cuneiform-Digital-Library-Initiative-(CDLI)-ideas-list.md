@@ -314,8 +314,9 @@ This task entails preparing a main index page of compositions and a single compo
 Description of the challenge in technical terms: https://gitlab.com/cdli/framework/issues/147  
 
 **Skills & Knowledge**
-Full stack development
-CakePHP conventions and practice
+* Full stack development
+* CakePHP conventions and practice
+* Interest in ancient world literature
 
 
 <!--
