@@ -25,6 +25,7 @@ The CDLI offers catalogue and text data that are downloadable from our [Github d
 * [Discovery search and advanced search features](#discovery-search-and-advanced-search-features)
 * [Design challenge](#design-challenge)
 * [Ancient compositions scores management](#ancient-compositions-scores-management)
+* [Meta data and linguistic data processing and curation](#meta-data-and-linguistic-data-processing-and-curation)
 
 
 # Description of potential projects 
@@ -316,6 +317,44 @@ Description of the challenge in technical terms: https://gitlab.com/cdli/framewo
 * Full stack development
 * CakePHP conventions and practice
 * Interest in ancient world literature
+
+## Meta data and linguistic data processing and curation
+Mentor(s): Émilie Pagé-Perron
+### Description
+This project consists in finalizing the Cuneiform Digital Library data migration to the new framework. From flat data to complex relational data, the task entails mapping programmatically the data from the previous model to the new and ensuring we can convert the dataset currently in use once we are ready to move to the new framework.   
+
+In the new framework, we are using a partially automated and partially manual converted version of the data. There is no way to update all the data from the flat database if needed, although the work does not start from scratch.  
+
+Here you can find the python scripts that were used to migrate data in the first place:
+https://gitlab.com/cdli/framework/-/tree/phoenix/feature/dbscripts/dev/db_scripts     
+
+The two databases to work from are not public, please ask on Slack for the download links.   
+For a csv dump of the public current database and have a look at the data, see here: https://github.com/cdli-gh/data   
+
+The first step would be to reverse engineer the new database and start looking at the model. The mentor will be available from now to the proposal submission deadline to answer questions.  
+
+### Objectives
+* Prepare conversion scripts in PHP or Python
+* Prepare clean up rules (using regex and more complex processing)
+* Prepare mapping lists
+* Clean and convert all the data
+* Reuse our API to prepare bulk import export in the "new" flat format
+* Check that indexes & FKs are all set and that the DB is compliant to standards
+* Bonus: prepare an add and edit forms for artifacts
+* Bonus: prepare a bulk edit form for artifacts
+
+### Skills
+* MySQL & database modelisation
+* Python
+* PHP  / CakePHP
+* Familiarity with data types
+* String manipulation pro
+* Regex pro
+
+### Mapping 
+* Prospective students can look at this outdated map https://docs.google.com/spreadsheets/d/1HL5hXRGd6GqpXch6NiTvvNZ2x7R638tqR_kCaP0Jsy8/edit?usp=sharing to get a better understanding of the data
+* Some entities in the new database will have to remain the same as they have been curated/ cleaned; eg.: collections, authors, names. In those cases, the link between entities and artifacts must be updated, based on matching entity name in the new db and text field in the old database. 
+* The main entities, artifacts, and inscriptions, should be overwritten or updated in the new framework. 
 
 
 <!--
