@@ -194,12 +194,21 @@ This project concerns the CDLI journals workflow before we are ready to publish 
 * All steps of the (open) review (author and reviewers known to each other) process
 * Document and publish “article history”, listing original submission date (possible access to submitted version), review date, major revisions, first publication date, any later revisions. (See for example https://www.springer.com/gp/livingreviews?countryChanged=true)
   
-For a true open access open review journal see <https://www.solid-earth.net/5/425/2014/se-5-425-2014.html>  
+For a true open access open review journal see <https://www.solid-earth.net/5/425/2014/se-5-425-2014.html> and <https://www.bmj.com/content/372/bmj.m4903> (which also has “responses” and a long peer-review process).
    
 **Additionally, further integration with the framework is required:**
 * Reviewers should be linked with their author profile
 * Integrating endorsement of reviewers with published articles
 * Integrating (some) review comments and final reviewer comments with published articles entries
+
+**Also look into**
+* DOI, ORCHID, and PUBLONS integration
+* Citation index (metrics)
+
+**Our schedule for moving to Open Peer Reviews**
+* Make first submission available
+* Then either make anonymised reviews public but not names of reviewers, or make names of reviewers public but not reviews
+* Make full trail of peer review public
 
 Do we also want public comments from logged in individuals?  See https://arxiv.org/   
 The software we intend to use: https://pkp.sfu.ca/ojs/ojs_download/    
