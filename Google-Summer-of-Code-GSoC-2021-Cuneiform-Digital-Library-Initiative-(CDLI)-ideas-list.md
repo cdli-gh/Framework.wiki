@@ -26,6 +26,7 @@ The CDLI offers catalogue and text data that are downloadable from our [Github d
 * [Design challenge](#design-challenge)
 * [Ancient compositions scores management](#ancient-compositions-scores-management)
 * [Meta data and linguistic data processing and curation](#meta-data-and-linguistic-data-processing-and-curation)
+* [Data Visualization](#data-visualization)
 
 
 # Description of potential projects 
@@ -364,6 +365,22 @@ The first step would be to reverse engineer the new database and start looking a
 * Prospective students can look at this outdated map https://docs.google.com/spreadsheets/d/1HL5hXRGd6GqpXch6NiTvvNZ2x7R638tqR_kCaP0Jsy8/edit?usp=sharing to get a better understanding of the data
 * Some entities in the new database will have to remain the same as they have been curated/ cleaned; eg.: collections, authors, names. In those cases, the link between entities and artifacts must be updated, based on matching entity name in the new db and text field in the old database. 
 * The main entities, artifacts, and inscriptions, should be overwritten or updated in the new framework. 
+
+## Data Visualization
+Mentor(s): Erica Scarpa
+**Description**
+The project aims at designing interactive visualizations based on the data available from the Cuneiform Digital Library. Data refers to ancient cuneiform tablets and their formal characteristics, such as their origin, chronology, or typology: the high number of documents (300.000+), however, prevents a human-friendly approach to the data itself. The intersection of variables such as chronology and provenience, for example, would provide invaluable insight on trends and long-term phenomena which otherwise could hardly be appreciated. This kind of intersection can be displayed, for example, with a hierarchical part-to-whole data visualization (a sunburst): such visualization would offer a new perspective on the quantities and typologies of documents that have been produced in specific historical periods and geographical areas. Similarly, a project can also tackle the complexity of the epigraphical record, showing the quantitative distribution of different textual typologies (poems, administrative documents, literary compositions) in different historical periods and geographical areas: this objective can be achieved with a dot plot showing how many and which textual typologies are attested in different places at different times.   
+Likewise, a bubble map can be designed to visualize not only the original geographical distribution of the ancient documents according to a quantitative perspective, but also the distribution in modern times of the same documents in different museums and collections. Using JavaScript libraries such as d3.js or chart.js, the goal of the project is to design and deploy a visualization capable of transforming non-visual and abstract data into a dynamic representation providing insight into specific historical problematics.
+**The project shall thus consist into three phases:**
+1. project design: purpose and objective of the visualization; definition of appropriate chart type (i.e. sunburst, dot plot, bubble chart, etc.);
+1. data preparation: once purpose and objective have been defined, data must be cleaned and prepared;
+1. creation of the data viz: from design to interactive aspects, the final step aims at preparing a completely functional data visualization.
+**Skills**
+JavaScript
+HTML
+SVG
+CSS
+
 
 
 <!--
