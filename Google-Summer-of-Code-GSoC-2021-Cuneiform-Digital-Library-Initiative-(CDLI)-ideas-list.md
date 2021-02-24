@@ -27,6 +27,7 @@ The CDLI offers catalogue and text data that are downloadable from our [Github d
 * [Ancient compositions scores management](#ancient-compositions-scores-management)
 * [Meta data and linguistic data processing and curation](#meta-data-and-linguistic-data-processing-and-curation)
 * [Data Visualization](#data-visualization)
+* [3D Viewer Integration](#3d-viewer-integration)
 
 
 # Description of potential projects 
@@ -380,6 +381,25 @@ JavaScript
 HTML
 SVG
 CSS
+
+## 3D Viewer Integration
+Mentor(s): Tim Collins, Sandra Woolley  
+ 
+https://github.com/virtualcuneiform  
+
+**Description:**
+* The project will involve the integration of a 3D viewer to present .ply 3D models of CDLI database items. The implementation will be based on an existing viewer coded in JavaScript using the Three.js library.
+* A test implementation of a first version of the viewer is demonstrated here: https://cdli.ucla.edu/search/vc3d/3d_view.html?ObjectID=P331185  for the CDLI item:  https://cdli.ucla.edu/P331185
+* Source code for an updated version of the 3D viewer is available here: https://github.com/virtualcuneiform/3DModelWebViewer 
+* A different version of the viewer is currently implemented in The Virtual Cuneiform Tablet Reconstruction project webpage here: https://virtualcuneiform.org/gallery.html?model=U30072  and examples of 3D .ply files are available at the bottom of the page here: https://virtualcuneiform.org/tellohModels.html. 
+* The project will involve the integration and refinement of an updated 3D viewer, together with usability testing. Sample 3D models of CDLI tablets will be provided for testing.
+* Extended phase: If time allows, the existing CDLI RTI viewer interface could be harmonised for consistent UX with the 3D viewer.
+
+**Skills & Knowledge:**
+* JavaScript
+* Three.js
+* PHP
+* Usability testing
 
 
 
