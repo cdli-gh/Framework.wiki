@@ -187,14 +187,17 @@ Steps:
 
 ## Journals Open Review Workflow and Integration
 Mentor(s): Nisheal John  
-Topics: Full Stack, PHP, Docker & Integrations, Publishing, Reviewing.  
-
+Topics: Full Stack, PHP, Docker & Integrations, Publishing, Reviewing, Journals.  
+ 
 This project concerns the CDLI journals workflow before we are ready to publish an article. Open Journals should be implemented in our stack as a standalone app or integrated into the framework. 
+
+The student should understand the work of the overall journal and contribute to the open issues w.r.t journals dashboard. 
 
 **The workflow should handle:**  
 * Submission of articles for the journals
 * All steps of the (open) review (author and reviewers known to each other) process
 * Document and publish “article history”, listing original submission date (possible access to submitted version), review date, major revisions, first publication date, any later revisions. (See for example https://www.springer.com/gp/livingreviews?countryChanged=true)
+* Needed docker implementation for the project. 
   
 For a true open access open review journal see <https://www.solid-earth.net/5/425/2014/se-5-425-2014.html> and <https://www.bmj.com/content/372/bmj.m4903> (which also has “responses” and a long peer-review process).
    
@@ -208,18 +211,25 @@ For a true open access open review journal see <https://www.solid-earth.net/5/42
 * Citation index (metrics)
 
 **Our schedule for moving to Open Peer Reviews**
-* Make first submission available
+* Make the first submission available
 * Then either make anonymised reviews public but not names of reviewers, or make names of reviewers public but not reviews
-* Make full trail of peer review public
+* Make a full trail of peer review public
 
-Do we also want public comments from logged in individuals?  See https://arxiv.org/   
+Do we also want public comments from logged-in individuals?  See https://arxiv.org/   
 The software we intend to use: https://pkp.sfu.ca/ojs/ojs_download/    
+
+**Skills**  
+* Fullstack PHP & Javascript.
+* Understanding of Docker, linux.
+* Understanding article publishing & review.
+
+Initial contribution to the project and framework is required, please feel free to ping the mentors via #journals slack.
 
 ## Digital Library Management
 Mentor(s): Jacob L. Dahl    
 Topics: Full stack, PHP, images management    
 
-This project is about preparing a dashboard which can show an admin the visual assets of the digital library for each artifact but also add, edit, delete, images using our archival images server as a source of better quality images to prepare their web counterpart. Access to images should also be managed there (some images are not public).  
+This project is about preparing a dashboard that can show an admin the visual assets of the digital library for each artifact but also add, edit, delete, images using our archival images serve as a source of better quality images to prepare their web counterpart. Access to images should also be managed there (some images are not public).  
 
 **Objectives**  
 
