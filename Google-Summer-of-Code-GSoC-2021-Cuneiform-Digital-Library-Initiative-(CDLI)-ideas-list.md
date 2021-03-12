@@ -227,7 +227,7 @@ The software we intend to use: https://pkp.sfu.ca/ojs/ojs_download/
 Initial contribution to the project and framework is required, please feel free to ping the mentors via #journals slack.
 
 ## Digital Library Management
-Mentor(s): [Jacob L. Dahl ](jacob.dahl@orinst.ox.ac.uk)   
+Mentor(s): [Jacob L. Dahl ](mailto:jacob.dahl@orinst.ox.ac.uk)   
 Topics: Full stack, PHP, images management    
 
 This project is about preparing a dashboard that can show an admin the visual assets of the digital library for each artifact but also add, edit, delete, images using our archival images serve as a source of better quality images to prepare their web counterpart. Access to images should also be managed there (some images are not public).  
@@ -325,7 +325,7 @@ https://gitlab.com/cdli/framework/-/issues?scope=all&utf8=%E2%9C%93&state=opened
 
 ## Ancient compositions scores management
 Mentor(s): Christie Carr  
-Technical mentor: [Émilie Pagé-Perron](emilie.page-perron@wolfson.ox.ac.uk)  
+Technical mentor: [Émilie Pagé-Perron](mailto:emilie.page-perron@wolfson.ox.ac.uk)  
 
 Transliterations of cuneiform texts that are witnesses to literary compositions have encoded line numbers for the associated composition. Based on those line numbers, it is possible to generate "scores" or list of the same line of a composition but from different documents in which they appear.  
 
@@ -341,7 +341,7 @@ Description of the challenge in technical terms: https://gitlab.com/cdli/framewo
 * Interest in ancient world literature
 
 ## Meta data and linguistic data processing and curation
-Mentor(s): [Émilie Pagé-Perron](emilie.page-perron@wolfson.ox.ac.uk) 
+Mentor(s): [Émilie Pagé-Perron](mailto:emilie.page-perron@wolfson.ox.ac.uk) 
 ### Description
 This project consists in finalizing the Cuneiform Digital Library data migration to the new framework. From flat data to complex relational data, the task entails mapping programmatically the data from the previous model to the new and ensuring we can convert the dataset currently in use once we are ready to move to the new framework.   
 
