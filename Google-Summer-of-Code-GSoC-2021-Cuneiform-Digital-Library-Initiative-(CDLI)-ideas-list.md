@@ -35,7 +35,9 @@ The CDLI offers catalogue and text data that are downloadable from our [Github d
 ## Transliterations editor and API
 Mentor(s): Ilya Khait  
 
-JTF is a new JSON-based format for transliterations that aims to make cuneiform textual data easily accessible for processing and modifications. It comes with a NodeJS API to provide an [ATF format](http://oracc.ub.uni-muenchen.de/doc/help/editinginatf/) parser and converter, a CRUD interface and a module for sign list operations. A React web application is being developed to import transliterations from files, check format, edit, export etc.
+JTF is a new JSON-based format for transliterations that aims to make cuneiform textual data easily accessible for processing and modifications. It comes with a NodeJS API, `jtf-lib`,to provide an [ATF format](http://oracc.ub.uni-muenchen.de/doc/help/editinginatf/) parser and converter, a CRUD interface and a module for sign list operations, `jtf-signlist`. A React web application, `uqnu`, is being developed to import transliterations from files, validate, edit, export etc.
+
+For motivation and further details, check [this IDCS blog post](https://idcs.hypotheses.org/234).
 
 The task is to integrate this infrastructure into CDLI's framework and allow crowdsourcing and individual work on texts.
 
@@ -64,6 +66,11 @@ Skills required:
 - NodeJS
 - Webpack
 - React & Redux
+
+Github links:
+- https://github.com/cdli-gh/jtf-lib (main API)
+- https://github.com/cdli-gh/jtf-signlist (sign list API, dependency of jtf-lib)
+- https://github.com/cdli-gh/uqnu (web application)
 
 ## Aggregating components into a phrase-based MT system - Apertium
 
