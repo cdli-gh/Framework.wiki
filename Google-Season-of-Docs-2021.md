@@ -10,6 +10,7 @@ About CDLI documentation
 
 ### Administrators and Editors guide
 
+#### Contributing and managing catalogue data
 
 #### Inscriptions: Transliterations, transcriptions and translations
 
