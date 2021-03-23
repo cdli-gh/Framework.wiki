@@ -7,6 +7,17 @@ About CDLI documentation
 
 ## Guides
 ### Developpers guide
+Some of the Framework features have very well organized and useful readmes, maybe we can keep those as is but we should centralize access to all those readmes somewhere so it's easy to fid the appropriate documentation for each cdli framework feature.
+
+#### Framework Features 
+
+##### Brat
+
+##### Morphological annotator
+
+##### Minio server and fatcrossing feature
+
+##### 
 
 ### Administrators and Editors guide
 
