@@ -19,6 +19,11 @@ Some of the Framework features have very well organized and useful readmes, mayb
 
 ##### 
 
+#### Framework core
+##### Search
+##### Journals
+##### Bibliographic data management
+
 ### Administrators and Editors guide
 
 #### Contributing and managing catalogue data
