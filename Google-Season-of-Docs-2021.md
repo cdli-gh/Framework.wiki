@@ -43,7 +43,7 @@ The current state of our documentation is partial, it is not well organized and 
 ### Developpement of a documentation workflow
 Workflows should be put in place so we can preserve and evolve the new documentation structure, while growing and improving our documentation in an organic and useful way.
 
-### Guides
+### Guides and Documentation
 Our various existing guides need to be refactored and some need to be written from scratch.
 
 #### Developper guides
@@ -53,37 +53,7 @@ Some of the Framework features have very well organized and useful readmes, mayb
 We have two main readmes with information about installing the cdli framework locally for development. Most developers cannot install the stack without facing a problem or another so this shows how important the update of this documentation is. Some features of the platform have installation and configuration instructions but in separate documents, they should be linked together and checked for accuracy. For instance, it needs to be clear how to deploy the search indexes or the sparql server.
 
 ##### Framework core and features
-There is currently no guide on where are things in the codebase
-
-##### Framework Features 
-
-##### Brat
-
-##### Morphological annotator
-
-##### Minio server and fatcrossing feature
-
-
-
-
-##### Search
-##### Journals
-##### Bibliographic data management
-
-### Administrators and Editors guide
-
-#### Contributing and managing catalogue data
-
-#### Inscriptions: Transliterations, transcriptions and translations
-
-#### Textual annotations
-
-##### Morphology
-
-##### Syntax
-
-
-
+There is currently no guide on where things are in the codebase and how things work other than the readmes. We need to have a more detailed documentation which can help developers get started. Maybe a FAQ would be useful. 
 
 
 #### User guides
@@ -95,18 +65,32 @@ Consolidate existing user guide documentation under the new documentation organi
 * Expanded results
 * Compact results
 * Browse
-
-
-
-### Code base
-
-#### Readmes
-
-#### Installation guide
+* Heatmap
+* Data entities and attributes
+* Data formats for download or to consume
+* Downloading data (single artifacts or based on search results)
+* How to report errors or give feedback
+* Using the multilayer annotations search tool
+* Using the commodity visualizer
+* Using the cts data service
 
 #### Editor guides
-Write up the editor guide for the management of CDLI data on the framework (website) 
-
+Write up the editor guide for the management of CDLI data on the framework (website). Editors are individuals that have a very high knowledge about the information cdli treats but they are not necessarily very technical people so they need very clear instructions on how to prepare and upload data, and how to use the administrative features of the web platform. In the case of preparing linguistic annotations we have extensive documentation on the "why" but not on the "how". 
+* Capturing a digital surrogate of artifacts
+* Preparing catalogue data
+* Preparing transliterations, transcriptions and translations
+* Preparing linguistic annotations 
+* prepering a bibliopgraphy and links between references and artifacts or other entities
+* Uploading bulk data
+* Using the ATF editor
+* Adding or editing artifacts
+* Adding or editing other entities
+* Adding or editing references
+* Minio server and fatcrossing feature
+* Preparing web images
+* Managing users
+* Managing the journals
+* Managing cdli tablet app data
 
 
 ## Metrics of evaluation 
@@ -115,14 +99,7 @@ To track the project metrics we hope we can integrate a form of automated feedba
 
 Before the start of the writing process, after the audit of the documentation, we will expect the technical writer to thoroughly plan their work to make sure the scope is reasonable and achievable. We will also work out personalized measures of success with them. 
 
-
-
 ## Additional Information
 CDLI has been part of the Google Summer of Code for 4 years now but this would be our first year with Google Season of Docs. About 30% of our participants have been able to produce good quality documentation and about 10% excellent documentation. 
 
 We hope to be able to rely on an experienced technical writer to help us organize our documentation and it's workflow so we can follow in their steps to write better documentation in the future. 
-
-
-
-
-
