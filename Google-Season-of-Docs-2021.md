@@ -5,88 +5,48 @@ At the heart of CDLI is a group of developers, language scientists, machine lear
 
 Our tools are available as standalone software but at the core of our services to the community is a web platform which we are actively developing as we hope to phase out our current web platform in the next 12-18 months.
 
+## About our documentation
 
-## Project: Documenting features, user & editor guides.
+CDLI has a large version controlled codebase on Github & Gitlab with more than all time 100+ contributing members (about 10 active), cdli operates in different technical areas like full-stack development, natural language processing, machine translation, machine learning, databases, and data science. 
 
-CDLI has a huge codebase version controlled at Github & Gitlab with more than 100+ contributing members, cdli operates in different technical areas like full-stack development, machine translations/learning & databases. With the growing codebase, we are interested in documenting the fundamental features and write guides for users and editors. This project involves documenting the latest features of the CDLI framework, re-structuring current documents, and make guides for users & editors.
-The existing documents can be found at
-* https://cdli.ox.ac.uk/wiki/
-* https://cdli-gh.github.io/
-* https://cdli-gh.github.io/annodoc/
-* https://cdli.ucla.edu/?q=cdli-user-information
-* https://cdli.ucla.edu/?q=support-cdli
-* https://cdli.ucla.edu/?q=cdli-search-information
-* http://oracc.museum.upenn.edu/doc/help/editinginatf/cdliatf/index.html
+Programmers and scholars have been documenting their work in developing and enhancing the cdli framework and it's tools and all have contributed at least some minimal form of documentation. 
 
-## Project’s Scope
+Overall, the cdli documentation covers areas like software documentation for developers in the form of readme and install guides, tools guides explaining why (more scholarly)  and how (more practical) to use certain features for example like our morphological annotator. We also have user guides from our current platform which contain information that can be adapted to the new framework. 
 
-* Audit current documentation, and organize existing and future documentation
-* Consolidate existing user guide documentation under the new documentation organization
-* Write up remaining user guides for the CDLI framework (website) core features and additional features
-* Write up the editor guide for the management of CDLI data on the framework (website)
+https://cdli.ox.ac.uk/wiki/
+Mostly a knowledge wiki about Mesopotamia but contains some guides on digitization of artifacts (scanning, turntable for photographing seals, etc) 
 
-## Project’s Metrics
+https://cdli-gh.github.io/
+Our main documentation site, sadly incomplete, contains extensive explanations on how Sumerian grammar was formalized so we could annotate textual data but also some practical guides on annotation with tools like Brat
 
-To track the project metrics we will take the necessary feedback from the users and editors based on how the guides helped them in understanding/using the project features. We will examine the documents based on the quantity and reach of the document whereas the document is expected to have good coverage of project features. 
+https://cdli-gh.github.io/annodoc/
+Extensive documentation on the annotation of syntax and the manipulation of such data using various tools
 
-## Project’s Budget
-|**Budget Item** | **Amount** | **Running Total** | **Notes** |
-| ------------- | ------------- | ------------- | ------------- |
-| Technical writer’s stipend | 6000 USD | 6000 USD | A technical writer to document, review and publish the needed project |
-| Mentor’s stipend | 500 USD | 7500 USD | 3 Volunteers into 500 USD Each |
-| Organization Merchandise | 200 USD | 7700 USD | Designing, printing & shipping CDLI t-shirts & stickers |
-| **TOTAL** |  | **7700 USD** |  |
+https://cdli.ucla.edu/?q=cdli-user-information, https://cdli.ucla.edu/?q=support-cdli, https://cdli.ucla.edu/?q=cdli-search-information
+Current web platform documentation on how to use search, on the meaning of the various data fields attached to artifacts and other information concerning the transliterations conventions. 
+
+http://oracc.museum.upenn.edu/doc/help/editinginatf/
+Explanations on how to prepare transliterations in the C-ATF format. 
+
+
+## Projects 
+
+
+
+## Metrics of evaluation 
+
+To track the project metrics we hope we can integrate a form of automated feedback directly in the documentation. As part of this project, we will systematize feedback collection from users and editors while and after they read the guides. We will also ask our GSoC participants to tell us about how the guides mirror their understanding of the core and peripheral features of the site. We will examine the documents based on the quantity and reach of the document whereas the document is expected to have good coverage of project features. 
+
+Before the start of the writing process, after the audit of the documentation, we will expect the technical writer to thoroughly plan their work to make sure the scope is reasonable and achievable. We will also work out personalized measures of success with them. 
 
 
 
 ## Additional Information
+CDLI has been part of the Google Summer of Code for 4 years now but this would be our first year with Google Season of Docs. About 30% of our participants have been able to produce good quality documentation and about 10% excellent documentation. 
 
-* No coding is required but the writer is expected to have a basic understanding of cataloging, and NLP principles.
-* We use WIKI and Github pages, knowledge of git is required.
-
-
-## Guides
-### Developpers guide
-Some of the Framework features have very well organized and useful readmes, maybe we can keep those as is but we should centralize access to all those readmes somewhere so it's easy to fid the appropriate documentation for each cdli framework feature.
-
-#### Framework Features 
-
-##### Brat
-
-##### Morphological annotator
-
-##### Minio server and fatcrossing feature
-
-##### 
-
-#### Framework core
-##### Search
-##### Journals
-##### Bibliographic data management
-
-### Administrators and Editors guide
-
-#### Contributing and managing catalogue data
-
-#### Inscriptions: Transliterations, transcriptions and translations
-
-#### Textual annotations
-
-##### Morphology
-
-##### Syntax
+We hope to be able to rely on an experienced technical writer to help us organize our documentation and it's workflow so we can follow in their steps to write better documentation in the future. 
 
 
 
 
 
-### User guide
-
-
-## Code base
-
-### Readmes
-
-### Installation guide
-
-### 
