@@ -1,4 +1,5 @@
 ## About CDLI
+**If you are interested in working as a technical writer with us, please write to cdli@ucla.edu**
 <img src="https://cdli.ucla.edu/dl/photo/P411917.jpg" width="250" align="right" /> CDLI is an international digital library of ancient artifacts inscribed with cuneiform writing. The mission of CDLI is to collect, preserve and make available images, text, and metadata of all artifacts inscribed with the cuneiform script. It is the sole project with this mission and we estimate that our 335,000 catalog entries cover some two-thirds of all sources in collections around the world. Our data are available publicly at https://cdli.ucla.edu and our audiences comprise primarily scholars and students, but with growing numbers of informal learners.
 
 At the heart of CDLI is a group of developers, language scientists, machine learning engineers, and cuneiform specialists who develop software infrastructure to process and analyze curated data. To this effect, we are actively wrapping up two projects: CDLI Framework Update https://cdli.ucla.edu/?q=news/cdli-core-update and Machine Translation and Automated Analysis of Cuneiform Languages https://cdli-gh.github.io/mtaac/. As part of these projects, we have been building a natural language processing platform to empower specialists of ancient languages for undertaking automated annotation and translation of Sumerian language texts thus enabling the data-driven study of languages, culture, history, economy, and politics of ancient Near Eastern civilizations. As part of this platform, we are focusing on data standardization using Linked Open Data to foster best practices in data exchange and integration with other digital humanities and computational philology projects.
@@ -46,7 +47,13 @@ Our various existing guides need to be refactored and some need to be written fr
 #### Developper guides
 Some of the Framework features have very well organized and useful readmes, maybe we can keep those as is but we should centralize access to all those readmes somewhere so it's easy to fid the appropriate documentation for each cdli framework feature.
 
-#### Framework Features 
+##### Framework installation guide
+We have two main readmes with information about installing the cdli framework locally for development. Most developers cannot install the stack without facing a problem or another so this shows how important the update of this documentation is. Some features of the platform have installation and configuration instructions but in separate documents, they should be linked together and checked for accuracy. For instance, it needs to be clear how to deploy the search indexes or the sparql server.
+
+##### Framework core and features
+There is currently no guide on where are things in the codebase
+
+##### Framework Features 
 
 ##### Brat
 
@@ -54,9 +61,9 @@ Some of the Framework features have very well organized and useful readmes, mayb
 
 ##### Minio server and fatcrossing feature
 
-##### 
 
-#### Framework core
+
+
 ##### Search
 ##### Journals
 ##### Bibliographic data management
