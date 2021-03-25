@@ -30,6 +30,69 @@ Explanations on how to prepare transliterations in the C-ATF format.
 
 
 ## Projects 
+### Audit and restructuring of our documentation 
+The current state of our documentation is partial, it is not well organized and for the past 15 years has been especially difficult for users and editors to follow. We first need to make it easy to find specific documentation, whichever audience the person searching is part of, and whatever sort of information they are looking for.
+
+### Developpement of a documentation workflow
+Workflows should be put in place so we can preserve and evolve the new documentation structure, while growing and improving our documentation in an organic and useful way.
+
+### Guides
+Our various existing guides need to be refactored and some need to be written from scratch.
+
+#### Developper guides
+Some of the Framework features have very well organized and useful readmes, maybe we can keep those as is but we should centralize access to all those readmes somewhere so it's easy to fid the appropriate documentation for each cdli framework feature.
+
+#### Framework Features 
+
+##### Brat
+
+##### Morphological annotator
+
+##### Minio server and fatcrossing feature
+
+##### 
+
+#### Framework core
+##### Search
+##### Journals
+##### Bibliographic data management
+
+### Administrators and Editors guide
+
+#### Contributing and managing catalogue data
+
+#### Inscriptions: Transliterations, transcriptions and translations
+
+#### Textual annotations
+
+##### Morphology
+
+##### Syntax
+
+
+
+
+
+#### User guides
+Consolidate existing user guide documentation under the new documentation organization and write up remaining user guides for the CDLI framework (website) core features and additional features
+* Main web interface 
+* Simple Search
+* Advanced Search
+* Search Filter
+* Expanded results
+* Compact results
+* Browse
+
+
+
+### Code base
+
+#### Readmes
+
+#### Installation guide
+
+#### Editor guides
+Write up the editor guide for the management of CDLI data on the framework (website) 
 
 
 
