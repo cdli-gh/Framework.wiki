@@ -29,7 +29,11 @@ http://oracc.museum.upenn.edu/doc/help/editinginatf/
 Explanations on how to prepare transliterations in the C-ATF format. 
 
 
-## Projects 
+## Chosen project
+For this year, in concert with the active developers, we have chosen to focus on the documentation restructuring and user guides consolidation and writing. CDLI has been putting a lot of efforts into making its new web interface as accessible as possible, but those efforts cannot be complete without proper documentation to accompany the interface. 
+
+
+## All Projects 
 ### Audit and restructuring of our documentation 
 The current state of our documentation is partial, it is not well organized and for the past 15 years has been especially difficult for users and editors to follow. We first need to make it easy to find specific documentation, whichever audience the person searching is part of, and whatever sort of information they are looking for.
 
