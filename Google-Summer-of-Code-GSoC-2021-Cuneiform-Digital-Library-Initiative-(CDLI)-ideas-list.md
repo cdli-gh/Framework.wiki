@@ -1,3 +1,4 @@
+
 On this page you will find project ideas for applications to the Google Summer of Code 2021. We encourage creativity; applicants are welcome to propose their own ideas in CDLI realm.
 
 See our issues tracker for tasks: https://gitlab.com/cdli/framework/issues   
@@ -191,6 +192,15 @@ Steps:
 		16 mu-na-du3       V        0  root
 		17 *               3-SG-P   16 _
 - Replicate (and possibly, improve) a state-of-the-art approach on dependency parsing with empty categories (see https://www.aclweb.org/anthology/K17-1035/) on the resulting parses.
+
+### Update on available training and test data
+
+We now provide training, development and test data for the GSoC 2021 task for conjoint morphological and syntactic parsing under [https://github.com/cdli-gh/conjoint-parsing](https://github.com/cdli-gh/conjoint-parsing). Note that the expanded data (with one morpheme per line) is slightly different from the format described above:
+- Instead of creating empty nodes, we repeat the full word for every morpheme.
+- We  include placeholders for all morphemes ("slots") that are *possible* for a given part of speech, including those that are empty. These are marked by the entry in their part-of-speech column (`N1`..`N6` for nouns and proper nouns, `V1`..`V16` for verbs), the morphological head carries the original part of speech (in place of `N1` and `V12`) and the syntactic dependencies. 
+- The motivation for providing the data also in this way is that we can experiment with standard dependency parsers (in addition to those that support empty category parsing). Again, this setting is slightly different from the one sketched above, as off-the-shelf parsers can be directly applied.
+
+Proposals can either start either from the [original task description above](https://github.com/cdli-gh/Framework/wiki/Google-Summer-of-Code-GSoC-2021-Cuneiform-Digital-Library-Initiative-(CDLI)-ideas-list#dependency-parser-for-sumerian) (and work along these lines, including expanding the data) or with the data and instructions in this GitHub directory (e.g., also using [its expanded version](https://github.com/cdli-gh/conjoint-parsing/tree/main/data/expanded)). In either case, the base data for three subcorpora is now under [data/classical](https://github.com/cdli-gh/Framework/wiki/Google-Summer-of-Code-GSoC-2021-Cuneiform-Digital-Library-Initiative-(CDLI)-ideas-list#dependency-parser-for-sumerian) and [the associated Readme](https://github.com/cdli-gh/conjoint-parsing/blob/main/data/Readme.md) contains some instructions on evaluation and how this data was compiled. Feel free to reach out to us via Slack channel #annotation.
 
 ## Journals Open Review Workflow and Integration
 Mentor(s): [Nisheal John](https://github.com/NishealJ)
