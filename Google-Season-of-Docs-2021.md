@@ -12,7 +12,7 @@ Our tools are available as standalone software but at the core of our services t
 
 CDLI has a large version controlled codebase on Github & Gitlab with more than all time 100+ contributing members (about 10 active), cdli operates in different technical areas like full-stack development, natural language processing, machine translation, machine learning, databases, and data science. 
 
-Programmers and scholars have been documenting their work in developing and enhancing the cdli framework and it's tools and all have contributed at least some minimal form of documentation. 
+Programmers and scholars have been documenting their work in developing and enhancing the cdli framework and its tools and all have contributed at least some minimal form of documentation. 
 
 Overall, the cdli documentation covers areas like software documentation for developers in the form of readme and install guides, tools guides explaining why (more scholarly)  and how (more practical) to use certain features for example like our morphological annotator. We also have user guides from our current platform which contain information that can be adapted to the new framework. 
 
@@ -47,7 +47,7 @@ Workflows should be put in place so we can preserve and evolve the new documenta
 Our various existing guides need to be refactored and some need to be written from scratch.
 
 #### Developper guides
-Some of the Framework features have very well organized and useful readmes, maybe we can keep those as is but we should centralize access to all those readmes somewhere so it's easy to fid the appropriate documentation for each cdli framework feature.
+Some of the Framework features have very well organized and useful readmes, maybe we can keep those as is but we should centralize access to all those readmes somewhere so it's easy to find the appropriate documentation for each cdli framework feature.
 
 ##### Framework installation guide
 We have two main readmes with information about installing the cdli framework locally for development. Most developers cannot install the stack without facing a problem or another so this shows how important the update of this documentation is. Some features of the platform have installation and configuration instructions but in separate documents, they should be linked together and checked for accuracy. For instance, it needs to be clear how to deploy the search indexes or the sparql server.
