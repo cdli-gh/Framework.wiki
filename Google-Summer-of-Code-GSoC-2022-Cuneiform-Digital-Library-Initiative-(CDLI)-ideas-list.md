@@ -190,37 +190,3 @@ _Secondary_
 * PHP / CakePHP/HTML/CSS
 * Able to communicate complex ideas to non-specialists
 
-## Discovery search and advanced search features
-Mentors(s): [Vedant Wakalkar](https://www.linkedin.com/in/karna98/)  
-Skills : CakePHP, ElasticSearch, JS, HTML.  
-
-### Objectives
-
-#### Main objectives
-* Enable search inscription with sign value permutation
-* Add the "IDs" search field to both Simple & Advanced Search.
-* “Keywords” in Simple (default) & Advanced Search
-* Filter search result by RTI, Image, Transliterations, 3D data.
-
-#### Secondary objectives
-* Improve backend core
-    1. Port elasticsearch to the cakephp elasticsearch plugin
-    1. On Successful implementation of plugin, pagination implementation can be updated by using \Cake\Datasource\Paginator.
-    1. Port request to ElasticSearch from cURL to HttpClient.
-
-* Search inscription with sign value permutation
-    1. Provide a switch for the user to enable the feature
-    1. Restrict sign values list to values with no periods associated and with the period(s) selected by the user
-    1. On add or edit, save a sanitized version of an inscription as a list of sign names without word boundaries
-    1. Sanitize search input to remove word boundaries and convert to sign names, to search against sign name list in inscriptions
-    1. In search results, match sign name with sign value and highlight sign values in atf display  
-
-* Input flexibility enhancement
-    1. Convert inscription search input to C-ATF
-    1. Convert metadata fields search input to UTF-8
-
-### Reference Links
-(Refer comments for more clarity)   
-* https://gitlab.com/cdli/framework/-/merge_requests/156
-* https://gitlab.com/cdli/framework/-/merge_requests/169
-* https://gitlab.com/cdli/framework/-/issues/348 
