@@ -1,5 +1,5 @@
 
-On this page you will find project ideas for applications to the Google Summer of Code 2021. We encourage creativity; applicants are welcome to propose their own ideas in CDLI realm.
+On this page you will find project ideas for applications to the Google Summer of Code 2022. We encourage creativity; applicants are welcome to propose their own ideas in CDLI realm.
 
 See our issues tracker for tasks: https://gitlab.com/cdli/framework/issues   
 See our codebase here: https://gitlab.com/cdli/framework  
