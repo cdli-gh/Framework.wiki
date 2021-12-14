@@ -22,6 +22,7 @@ The CDLI offers catalogue and text data that are downloadable from our [Github d
 * [Dependency parser for Sumerian](#dependency-parser-for-sumerian)
 * [Digital Library Management](#digital-library-management)
 
+MORE TO COME ;-)
 
 # Description of potential projects 
 
