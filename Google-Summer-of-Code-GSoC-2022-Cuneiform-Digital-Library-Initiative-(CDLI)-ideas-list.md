@@ -1,4 +1,5 @@
 
+
 On this page you will find project ideas for applications to the Google Summer of Code 2022. We encourage creativity; applicants are welcome to propose their own ideas in CDLI realm.
 
 See our issues tracker for tasks: https://gitlab.com/cdli/framework/issues   
@@ -117,9 +118,9 @@ Mentor(s): Christian Chiarcos
 
 *Detailed description*:
 - Morphological parsing for Sumerian is challenging because it requires three (rather than conventional) two levels of morphological analysis, i.e.,
-   - morphological rules (features <-> morphemes), e.g., *ruler<N><ERG>* <-> *ensik-e*, *ruler<N><ABS>* <-> *ensik-0*
-   - morphophonological rules (morphemes <-> transcription), e.g., *ensik-e* <-> *ensike*, *ensik-0* <-> *ensik*
-   - transliteration rules (transcription <-> transliteration), e.g., *ensike* <-> *ensi2-ke*, *ensik* <-> *ensi2* 
+   - morphological rules (features <-> morphemes), e.g., `ruler<N><ERG>` <-> `ensik-e`, `ruler<N><ABS>` <-> `ensik-0`
+   - morphophonological rules (morphemes <-> transcription), e.g.,  `ensik-e` <-> `ensike`, `ensik-0` <-> `ensik`
+   - transliteration rules (transcription <-> transliteration), e.g., `ensike` <-> *ensi2-ke*, `ensik` <-> *ensi2* 
 - Available solutions for Sumerian morphology so far are lookup-based (e.g., in ORACC) or statistical (e.g., in CDLI). A rule-based system does not exist yet. 
 - Given a textbook grammar such as [Jagersma (2010)](https://scholarlypublications.universiteitleiden.nl/handle/1887/16107).
   - Implement grammatical rules in an FST system
