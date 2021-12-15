@@ -56,20 +56,26 @@ Mentor(s): Christian Chiarcos, Max Ionov
 
 As a result of the MTAAC project, we have morphological annotations and syntactic dependencies (and baseline parsers ["pre-annotators"] for them), but morphological analysis is performed independently from (before) syntactic parsing. However, case markers are sensitive to the phrase structure so that both should be predicted in a joint fashion.
 
-Proposal: Create a dependency parser that performs syntactic and morphological annotation in parallel. Primarily, this involves the application and evaluation of existing machine learning-based parsers.
+*Proposal*: 
+- Create a dependency parser that performs syntactic and morphological annotation in parallel. 
+- At its most elementary level, this involves the application and evaluation of existing machine learning-based parsers.
 
-Requirements:
+*Detailed description*:
+- Train and evaluate parsers that performs *joint* morphological and syntactic parsing. 
+- Because characters in the Sumerian transliteration do not directly correspond to morphemes, morphological annotations are added as empty nodes in the syntactic parse. This has the advantage of supporting the annotation of texts where morphology is systematically omitted. 
+- Corpus and additional description can be found in [a designated GitHub repository](https://github.com/cdli-gh/conjoint-parsing/).
+- Proposals should start from the data and instructions in this GitHub directory (e.g., also using [its expanded version](https://github.com/cdli-gh/conjoint-parsing/tree/main/data/expanded)). 
+
+*Pre-requisites*:
 - robust programming experience in Python and/or Java
+- some background on NLP, machine learning or syntactic parsing
+- passing our introductory test: To be considered a candidate, we would ask you to get one parser running on the provided training data and share your evaluation results. Because of its simplicity, we recommend [UDpipe](https://github.com/ufal/udpipe) for this purpose. For UDpipe v.1, see instructions at the [Apertium wiki](https://wiki.apertium.org/wiki/UDPipe).
 
-Detailed description:
-Goal is to develop a parser that performs *joint* morphological and syntactic parsing. Because characters in the transliteration do not directly correspond to morphemes, morphological annotations are added as empty nodes in the syntactic parse. This has the advantage of supporting the annotation of texts where morphology is systematically omitted. Corpus and detailed description can be found in [a designated GitHub repository](https://github.com/cdli-gh/conjoint-parsing/).
+*Materials*:
+- We provide training, development and test data for the GSoC 2022 task for conjoint morphological and syntactic parsing under [https://github.com/cdli-gh/conjoint-parsing](https://github.com/cdli-gh/conjoint-parsing). 
+- The format is designed to be processable by standard dependency parsers. The goal is to apply, adjust and evaluate an ensemble of 4-6 off-the-shelf parsers of your choice.
 
-We provide training, development and test data for the GSoC 2021 task for conjoint morphological and syntactic parsing under [https://github.com/cdli-gh/conjoint-parsing](https://github.com/cdli-gh/conjoint-parsing). The format is designed to be processable by standard dependency parsers. The goal is to apply, adjust and evaluate an ensemble of 4-6 off-the-shelf parsers of your choice.
-
-Proposals should start from the data and instructions in this GitHub directory (e.g., also using [its expanded version](https://github.com/cdli-gh/conjoint-parsing/tree/main/data/expanded)). For preparation, we would ask you to get one parser running on that data and share your evaluation results. Because of its simplicity, we recommend [UDpipe](https://github.com/ufal/udpipe). For UDpipe v.1, see instructions at the [Apertium wiki](https://wiki.apertium.org/wiki/UDPipe).
-
-Note that this is not officially release data but specifically designed for this task. The base data for three subcorpora is now under [data/classical](https://github.com/cdli-gh/Framework/wiki/Google-Summer-of-Code-GSoC-2021-Cuneiform-Digital-Library-Initiative-(CDLI)-ideas-list#dependency-parser-for-sumerian) and [the associated Readme](https://github.com/cdli-gh/conjoint-parsing/blob/main/data/Readme.md) contains some instructions on evaluation and how this data was compiled. Feel free to reach out to us via Slack channel #annotation. Also, please get in touch if you want to propose other projects related to parsing.
-
+Feel free to reach out to us via Slack channel `#annotation`. Also, please get in touch if you want to propose another topic related to parsing.
 
 ## Digital Library Management
 Mentor(s): [Jacob L. Dahl ](mailto:jacob.dahl@orinst.ox.ac.uk)   
@@ -104,3 +110,4 @@ _Secondary_
 * PHP / CakePHP/HTML/CSS
 * Able to communicate complex ideas to non-specialists
 
+## Morphological Parser for Sumerian
