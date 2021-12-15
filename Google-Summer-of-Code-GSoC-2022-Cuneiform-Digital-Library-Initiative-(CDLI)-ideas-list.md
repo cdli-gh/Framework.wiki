@@ -137,5 +137,6 @@ Mentor(s): Christian Chiarcos
 
 *Materials*:
 - recommended textbook: [Jagersma (2010)](https://scholarlypublications.universiteitleiden.nl/handle/1887/16107)
+- SFST prototype: (SuMor)[https://github.com/cdli-gh/sumor]
 
 Feel free to reach out to us via Slack channel `#annotation`. Also, please get in touch if you want to propose another topic related to morphology or parsing.
