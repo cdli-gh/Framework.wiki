@@ -18,17 +18,16 @@ CDLI is a collaboration of developers, language scientists, machine learning eng
 The CDLI offers catalogue and text data that are downloadable from our [Github data repository](https://github.com/cdli-gh/data), image files that can be simply harvested online or obtained on demand (including higher resolution images, for research purposes only), and textual annotations that are currently being prepared by the [MTAAC research team](https://cdli-gh.github.io/mtaac/about/).  
 
 # List of potential project ideas
-* [Aggregating components into a phrase-based MT system - Apertium](#aggregating-components-into-a-phrase-based-mt-system---apertium)
+* [Apertium - Phrase-based MT system](#apertium---phrase-based-mt-system)
 * [Dependency parser for Sumerian](#dependency-parser-for-sumerian)
 * [Digital Library Management](#digital-library-management)
+* [Morphological Parser for Sumerian](#morphological-parser-for-sumerian)
 
 MORE TO COME ;-)
 
 # Description of potential projects 
 
-
-
-## Aggregating components into a phrase-based MT system - Apertium
+## Apertium - Phrase-based MT system
 
 Mentor(s): Rachit Bansal, supported by Christian Chiarcos
 
@@ -57,105 +56,19 @@ Mentor(s): Christian Chiarcos, Max Ionov
 
 As a result of the MTAAC project, we have morphological annotations and syntactic dependencies (and baseline parsers ["pre-annotators"] for them), but morphological analysis is performed independently from (before) syntactic parsing. However, case markers are sensitive to the phrase structure so that both should be predicted in a joint fashion.
 
-Proposal: Create a dependency parser that performs syntactic and morphological annotation in parallel. This involves two main tasks: Data preparation and machine learning.
+Proposal: Create a dependency parser that performs syntactic and morphological annotation in parallel. Primarily, this involves the application and evaluation of existing machine learning-based parsers.
 
 Requirements:
-- programming in Python or Java
+- robust programming experience in Python and/or Java
 
 Detailed description:
-Goal is to develop a parser that performs joint morphological and syntactic parsing. Because characters in the transliteration do not directly correspond to morphemes, morphological annotations are added as empty nodes in the syntactic parse. This has the advantage of supporting the annotation of texts where morphology is systematically omitted.
+Goal is to develop a parser that performs *joint* morphological and syntactic parsing. Because characters in the transliteration do not directly correspond to morphemes, morphological annotations are added as empty nodes in the syntactic parse. This has the advantage of supporting the annotation of texts where morphology is systematically omitted. Corpus and detailed description can be found in [a designated GitHub repository](https://github.com/cdli-gh/conjoint-parsing/).
 
-Steps:
-- Take current MTAAC dependencies and transform them to phrase structures. Create an `NP` node for every noun that has a dependent and a `CL` node for every verb that has a dependent. Mark the head with the relation `HD`, link all dependencies to the newly created phrase by means of their dependency relation.
+We provide training, development and test data for the GSoC 2021 task for conjoint morphological and syntactic parsing under [https://github.com/cdli-gh/conjoint-parsing](https://github.com/cdli-gh/conjoint-parsing). The format is designed to be processable by standard dependency parsers. The goal is to apply, adjust and evaluate an ensemble of 4-6 off-the-shelf parsers of your choice.
 
-	Example:
+Proposals should start from the data and instructions in this GitHub directory (e.g., also using [its expanded version](https://github.com/cdli-gh/conjoint-parsing/tree/main/data/expanded)). For preparation, we would ask you to get one parser running on that data and share your evaluation results. Because of its simplicity, we recommend [UDpipe](https://github.com/ufal/udpipe). For UDpipe v.1, see instructions at the [Apertium wiki](https://wiki.apertium.org/wiki/UDPipe).
 
-		# tr.en: ruler of Lagasz built his E-dura
-		1       ...-x-x _[_]    u       u       7       dep     _
-		2       ensi2   ensi2[ruler]    N       N       7       ERG     _
-		3       lagasz{ki}-ke4  lagasz{ki}[1]   SN      SN.GEN.ERG      2       GEN     _
-		4       e2      e2[house]       N       N       6       nmod       _
-		5       ansze   _       N       N       6       nmod       _
-		6       dur9{ur3}-ka-ni e2-{ansze}du24-ur3[1]   TN      TN.3-SG-H-POSS.ABS      7       ABS     _
-		7       mu-na-du3       du3[build]      V       VEN.3-SG-H.DAT.3-SG-H-A.V.3-SG-P        0       root    _
-
-	Expected result:
-
-		# tr.en: ruler of Lagasz built his E-dura
-		(CL
-		  (u-dep       ...-x-x)
-		  (NP-ERG
-		    (N-HD      ensi2)
-		    (SN-GEN    lagasz{ki}-ke4) )
-		  (NP-ABS
-		    (N-nmod    e2)
-		    (N-nmod    ansze)
-		    (TN-HD     dur9{ur3}-ka-ni) )
-		  (V-HD        mu-na-du3) )
-
-- Integrate the morphosyntactic analysis into the tree structure. Every `.`-separated element of the morphological analysis should become a separate node in the phrase node that represents the original token. The word itself is treated like an opaque string and positioned in accordance with its POS tag in the morphological analysis and marked as the head. All other morphology nodes receive the empty string (`*`).
-
-	Expected result:
-
-		# tr.en: ruler of Lagasz built his E-dura
-		(CL
-		  (u-dep          ...-x-x)
-		  (NP-ERG
-		    (N-HD          ensi2)
-		    (SN-GEN                           # phrase = original word 
-		      (SN-HD       lagasz{ki}-ke4)	# insert token to the position of its POS
-		      (GEN         *) 
-		      (ERG         *) ) )             # segmentation follows original annotation 
-		  (NP-ABS
-		    (N-nmod
-		      (N-HD         e2) )              # no additional morphology given
-		    (N-nmod    
-		      (N-HD         ansze) )           # no additional morphology given
-		    (TN-HD
-		      (TN-HD        dur9{ur3}-ka-ni)   # insert token into the position of its POS
-		      (3-SG-H       *
-		      (POSS         *)
-		      (ABS          *) ) )
-		  (V-HD
-		    (VEN            *)
-		    (3-SG-H         *)
-		    (DAT            *) 
-		    (3-SG-H-A       *)
-		    (V-HD           mu-na-du3)          # insert token into the position of its POS
-		    (3-SG-P         *) ) )
-
-	Remark: This transformation should *strictly mirror* the original format. A more correct analysis would be to attach the `ERG` node to `NP-ERG`, but such linguistically informed interpretation is beyond the scope of this task. 
-- Convert to a dependency representation, with `HD`-marked nodes as heads and terminal nodes as tokens
-
-	Expected result
-	
-		1  ...-x-x         u        16 dep
-		2  ensi2           N        16 ERG
-		3  lagasz{ki}-ke4  SN       2  GEN
-		4  *               GEN      3  _
-		5  *               ERG      3  _
-		6  e2              N        8  nmod
-		7  ansze           N        8  nmod
-		8  dur9{ur3}-ka-ni TN       16 ABS
-		9  *               3-SG-H   8  _
-		10 *               POSS     8  _
-		11 *               ABS      8  _
-		12 *               VEN      16 _
-		13 *               3-SG-H   16 _
-		14 *               DAT      16 _ 
-		15 *               3-SG-H-A 16 _
-		16 mu-na-du3       V        0  root
-		17 *               3-SG-P   16 _
-- Replicate (and possibly, improve) a state-of-the-art approach on dependency parsing with empty categories (see https://www.aclweb.org/anthology/K17-1035/) on the resulting parses.
-
-### Update on available training and test data
-
-We now provide training, development and test data for the GSoC 2021 task for conjoint morphological and syntactic parsing under [https://github.com/cdli-gh/conjoint-parsing](https://github.com/cdli-gh/conjoint-parsing). Note that the expanded data (with one morpheme per line) is slightly different from the format described above:
-- Instead of creating empty nodes, we repeat the full word for every morpheme.
-- We  include placeholders for all morphemes ("slots") that are *possible* for a given part of speech, including those that are empty. These are marked by the entry in their part-of-speech column (`N1`..`N6` for nouns and proper nouns, `V1`..`V16` for verbs), the morphological head carries the original part of speech (in place of `N1` and `V12`) and the syntactic dependencies. 
-- The motivation for providing the data also in this way is that we can experiment with standard dependency parsers (in addition to those that support empty category parsing). Again, this setting is slightly different from the one sketched above, as off-the-shelf parsers can be directly applied.
-
-Proposals can either start either from the [original task description above](https://github.com/cdli-gh/Framework/wiki/Google-Summer-of-Code-GSoC-2021-Cuneiform-Digital-Library-Initiative-(CDLI)-ideas-list#dependency-parser-for-sumerian) (and work along these lines, including expanding the data) or with the data and instructions in this GitHub directory (e.g., also using [its expanded version](https://github.com/cdli-gh/conjoint-parsing/tree/main/data/expanded)). In either case, the base data for three subcorpora is now under [data/classical](https://github.com/cdli-gh/Framework/wiki/Google-Summer-of-Code-GSoC-2021-Cuneiform-Digital-Library-Initiative-(CDLI)-ideas-list#dependency-parser-for-sumerian) and [the associated Readme](https://github.com/cdli-gh/conjoint-parsing/blob/main/data/Readme.md) contains some instructions on evaluation and how this data was compiled. Feel free to reach out to us via Slack channel #annotation.
+Note that this is not officially release data but specifically designed for this task. The base data for three subcorpora is now under [data/classical](https://github.com/cdli-gh/Framework/wiki/Google-Summer-of-Code-GSoC-2021-Cuneiform-Digital-Library-Initiative-(CDLI)-ideas-list#dependency-parser-for-sumerian) and [the associated Readme](https://github.com/cdli-gh/conjoint-parsing/blob/main/data/Readme.md) contains some instructions on evaluation and how this data was compiled. Feel free to reach out to us via Slack channel #annotation. Also, please get in touch if you want to propose other projects related to parsing.
 
 
 ## Digital Library Management
