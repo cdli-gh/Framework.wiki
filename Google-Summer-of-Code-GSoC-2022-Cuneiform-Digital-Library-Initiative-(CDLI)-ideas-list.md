@@ -33,20 +33,18 @@ Mentor(s): Rachit Bansal, supported by Christian Chiarcos
 
 Current statistical and neural models face sparsity issues. For low-resource languages, symbolic machine translation is a viable alternative, and with annotations and annotation tools for Sumerian developed in the last years by CDLI/MTAAC, this becomes now a realistic possibility. 
 
-Proposal: Develop a Sumerian-English language pair of the Apertium machine translation platform (https://www.apertium.org/). 
+*Proposal:*
+- Develop a Sumerian-English language pair of the Apertium machine translation platform (https://www.apertium.org/). 
+- Apertium is relatively widely used for this purpose, it is free software and released under the terms of the GNU General Public License.
 
-Apertium is relatively widely used for this purpose, it is free software and released under the terms of the GNU General Public License.
-
-Starting points:
-
+*Starting points:*
 - https://wiki.apertium.org/wiki/Apertium_New_Language_Pair_HOWTO 
 - https://wiki.apertium.org/wiki/How_to_bootstrap_a_new_pair
 
 For this project, it is possible to reach out to the Apertium community, as well (also active on GSoC): 
-
 - http://wiki.apertium.org/wiki/IRC
 
-Requirements:
+*Requirements:*
 - background in NLP or linguistics
 - programming in Python, Java or Perl
 - XML
@@ -111,3 +109,33 @@ _Secondary_
 * Able to communicate complex ideas to non-specialists
 
 ## Morphological Parser for Sumerian
+Mentor(s): Christian Chiarcos
+
+*Proposal*: 
+- Create an FST-parser that performs morphological annotation 
+- At its most elementary level, this requires fleshing out the existing [SFST prototype](https://github.com/cdli-gh/sumor), but depending on choice, any FST framework can be used. 
+
+*Detailed description*:
+- Morphological parsing for Sumerian is challenging because it requires three (rather than conventional) two levels of morphological analysis, i.e.,
+   - morphological rules (features <-> morphemes), e.g., *ruler<N><ERG>* <-> *ensik-e*, *ruler<N><ABS>* <-> *ensik-0*
+   - morphophonological rules (morphemes <-> transcription), e.g., *ensik-e* <-> *ensike*, *ensik-0* <-> *ensik*
+   - transliteration rules (transcription <-> transliteration), e.g., *ensike* <-> *ensi2-ke*, *ensik* <-> *ensi2* 
+- Available solutions for Sumerian morphology so far are lookup-based (e.g., in ORACC) or statistical (e.g., in CDLI). A rule-based system does not exist yet. 
+- Given a textbook grammar such as [Jagersma (2010)](https://scholarlypublications.universiteitleiden.nl/handle/1887/16107).
+  - Implement grammatical rules in an FST system
+  - Bootstrap a lexicon from existing CDLI resources
+  - Implement morphophological and orthographic rules
+  - Evaluate against textbook glosses, optionally also against CDLI corpora
+- In the end, you should aim to provide a grammar that can analyze and generate basic nominal and verbal forms. You should support full nominal morphology including [case stacking](https://en.wikipedia.org/wiki/Suffixaufnahme#Sumerian) and document the remaining gaps.
+
+*Pre-requisites*:
+- basic programming experience
+- some background on NLP or linguistics
+- passing our introductory test: 
+   - *Either* clone the [sumor repository](https://github.com/cdli-gh/sumor) and extend it with one additional example from Jagersma (2010) 
+   - *or* (if you prefer) write a similarly small-scale generator (3-5 forms) in an FST engine of your choice, e.g., [HFST](https://wiki.apertium.org/wiki/Starting_a_new_language_with_HFST), [FOMA](https://wiki.apertium.org/wiki/Foma), etc.
+
+*Materials*:
+- recommended textbook: [Jagersma (2010)](https://scholarlypublications.universiteitleiden.nl/handle/1887/16107)
+
+Feel free to reach out to us via Slack channel `#annotation`. Also, please get in touch if you want to propose another topic related to morphology or parsing.
