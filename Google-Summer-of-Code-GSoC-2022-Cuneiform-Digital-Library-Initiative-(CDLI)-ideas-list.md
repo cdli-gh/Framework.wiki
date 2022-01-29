@@ -30,7 +30,7 @@ MORE TO COME ;-)
 
 # Description of potential projects 
 
-## Apertium - Phrase-based MT system
+## Apertium - Phrase-based MT system (Difficult)
 
 Mentor(s): Rachit Bansal, supported by Christian Chiarcos
 
@@ -52,7 +52,7 @@ For this project, it is possible to reach out to the Apertium community, as well
 - programming in Python, Java or Perl
 - XML
 
-## Dependency parser for Sumerian
+## Dependency parser for Sumerian (Difficult)
 Mentor(s): Christian Chiarcos, Max Ionov
 
 As a result of the MTAAC project, we have morphological annotations and syntactic dependencies (and baseline parsers ["pre-annotators"] for them), but morphological analysis is performed independently from (before) syntactic parsing. However, case markers are sensitive to the phrase structure so that both should be predicted in a joint fashion.
@@ -79,7 +79,7 @@ As a result of the MTAAC project, we have morphological annotations and syntacti
 Feel free to reach out to us via Slack channel `#annotation`. Also, please get in touch if you want to propose another topic related to parsing.
 
 
-## Morphological Parser for Sumerian
+## Morphological Parser for Sumerian (Difficult)
 Mentor(s): Christian Chiarcos
 
 *Proposal*: 
